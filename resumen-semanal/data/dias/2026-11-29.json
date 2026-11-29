@@ -1,18 +1,9 @@
 {
  "id": "2026-11-29",
  "titulo": "domingo, 29 de noviembre",
- "publicado": "2026-11-29T05:54:33.014Z",
+ "publicado": "2026-11-29T06:59:23.684Z",
  "secciones": {
   "mundo": [
-   {
-    "id": "f1a0801a3e92",
-    "tema": "Personalidades",
-    "titular": "The Beach Boys co-founder Mike Love dies aged 85",
-    "resumen": "The Beach Boys co-founder and singer Mike Love has died at the age of 85, his publicist has confirmed. He died on Saturday evening surrounded by family, according to a statement from Katie Altman. No ...",
-    "medio": "BBC",
-    "fecha": "2026-11-28T21:27:00.000Z",
-    "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo"
-   },
    {
     "id": "badf51ee0d72",
     "tema": "Premios",
@@ -21,15 +12,6 @@
     "medio": "El Confidencial",
     "fecha": "2026-11-28T18:00:00.000Z",
     "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-11-29/bertrand-russell-premio-nobel-de-literatura_4474319/"
-   },
-   {
-    "id": "72c4f4848f5c",
-    "tema": "Premios",
-    "titular": "'The Times' dedica su portada a este actor protagonista de 'La bola negra': «La estrella española que podría hacer historia en los Oscar»",
-    "resumen": "El fenómeno de 'La bola negra' sigue creciendo dentro y fuera de España. La película dirigida por Javier Calvo y Javier Ambrossi no solo se ha convertido en la producción más taquillera de 2026 en ...",
-    "medio": "ABC",
-    "fecha": "2026-11-28T16:00:00.000Z",
-    "url": "https://www.abc.es/play/cine/noticias/the-times-dedica-portada-actor-protagonista-bola-20261129063000-nt.html"
    },
    {
     "id": "ffc7cee7d6c4",
@@ -50,22 +32,22 @@
     "url": "https://www.bbc.com/sport/formula1/live/c80m5ymrzevt"
    },
    {
-    "id": "43053f0fd5d3",
+    "id": "c977fd99bcbd",
     "tema": "Deporte",
-    "titular": "Bernard Hinault (72 años), leyenda del ciclismo: \"Pogacar puede ganar otras tres ediciones del Tour de Francia y llegar a ocho. Me parece difícil que Vingegaard pueda ...",
-    "resumen": "En una entrevista para el portal italiano Bicisport, Hinault habló sobre la situación del ciclismo actual y la superioridad de Pogacar respecto al resto de integrantes del pelotón ...",
-    "medio": "Sport",
-    "fecha": "2026-11-28T07:21:00.000Z",
-    "url": "https://www.sport.es/es/noticias/ciclismo/bernard-hinault-leyenda-ciclismo-pogacar-ganar-ocho-tours-136957604"
+    "titular": "Marc Márquez’s bike catches fire to delay final sprint of MotoGP career",
+    "resumen": "Marc Márquez had⁠ to leap off his smoking Ducati before the Valencia ⁠MotoGP ​sprint, and came 13th in a race won by Aprilia’s Marco Bezzecchi ...",
+    "medio": "The Guardian",
+    "fecha": "2026-11-28T07:18:00.000Z",
+    "url": "https://www.theguardian.com/sport/2026/nov/28/marc-marquezs-bike-fire-delay-final-sprint-motogp-ducati"
    },
    {
-    "id": "d383ef38a75e",
-    "tema": "Cine y series",
-    "titular": "La nueva serie que nadie vio venir: lleva 30 millones y obliga a Netflix a tomar una decisión",
-    "resumen": "La nueva serie de Netlix que nadie vio venir: 'Anestesia', un drama médico muy real que ya es la serie no inglesa más vista, renueva para una temporada 2 ...",
-    "medio": "AS",
-    "fecha": "2026-11-28T01:45:00.000Z",
-    "url": "https://as.com/meristation/series/la-nueva-serie-que-nadie-vio-venir-lleva-30-millones-y-obliga-a-netflix-a-tomar-una-decision-f202611-n/"
+    "id": "f30a2e5f7537",
+    "tema": "Personalidades",
+    "titular": "Actor and comedian PJ Gallagher dies aged 51",
+    "resumen": "PJ Gallagher appeared on Irish television for more than two decades with shows including Naked Camera and The Young Offenders.",
+    "medio": "BBC",
+    "fecha": "2026-11-28T00:33:00.000Z",
+    "url": "https://www.bbc.com/news/articles/cwp83j2k31g3o"
    },
    {
     "id": "60b2707860ae",
@@ -75,6 +57,15 @@
     "medio": "Mundo Deportivo",
     "fecha": "2026-11-27T22:00:00.000Z",
     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261128/1004256429/amarillo-marco-gol-eurovision.html"
+   },
+   {
+    "id": "4f5f6faf37a9",
+    "tema": "Premios",
+    "titular": "Ingrid Alexandra sustituirá a Mette-Marit en los actos del Nobel de la Paz en un año complicado para la familia real noruega",
+    "resumen": "La princesa heredera asumirá parte de las funciones de su madre en la ceremonia del próximo 10 de diciembre, mientras la reina continúa recuperándose del trasplante de pulmón y afronta las consecuenci ...",
+    "medio": "El Confidencial",
+    "fecha": "2026-11-27T09:34:00.000Z",
+    "url": "https://www.vanitatis.elconfidencial.com/casas-reales/2026-11-27/ingrid-alexandra-sustituye-mette-marit-nobel-paz-salud-polemicas_4474474/"
    }
   ],
   "espana": [
@@ -97,31 +88,22 @@
     "url": "https://as.com/meristation/libros/criticas/sergio-hernandez-finalista-del-premio-planeta-la-historia-de-espana-en-el-siglo-xx-es-la-historia-de-cain-contra-abel-f202611-n/"
    },
    {
-    "id": "5a2991123ead",
-    "tema": "Deporte",
-    "titular": "Elche 2-3 Atlético de Madrid: resumen, resultado y goles del partido de la jornada 14 de LaLiga",
-    "resumen": "El encuentro arrancó de la mejor manera posible para los visitantes. En el minuto 3, Grimaldo transformó un penalti señalado por una entrada de Redondo y adelantó al Atlético. Apenas cuatro minutos ...",
-    "medio": "Cadena SER",
-    "fecha": "2026-11-28T11:25:00.000Z",
-    "url": "https://cadenaser.com/nacional/2026/11/28/elche-2-3-atletico-de-madrid-resumen-resultado-y-goles-del-partido-de-la-jornada-14-de-laliga-cadena-ser/"
+    "id": "869e3cf4f893",
+    "tema": "Música",
+    "titular": "De la duquesa de Alba a Rosalía, la Hispanic Society reúne la primera exposición dedicada a la mantilla",
+    "resumen": "El joven investigador sevillano Carlos Usabiaga comisaria esta muestra en Nueva York que pone en diálogo la pintura histórica, la fotografía y los textiles con la moda contemporánea ...",
+    "medio": "ABC",
+    "fecha": "2026-11-28T16:00:00.000Z",
+    "url": "https://www.abc.es/sevilla/cultura/duquesa-alba-rosalia-hispanic-society-reune-primera-20261129074340-nts.html"
    },
    {
-    "id": "2ae8e45b2a9d",
-    "tema": "Deporte",
-    "titular": "España se lleva la victoria frente a Chile (3-0) y mira hacia el Mundial de 2027",
-    "resumen": "La selección de Sonia Bermúdez arrolló a Chile en el Reino de León junto con las nuevas caras de la plantilla | Cadena SER ...",
-    "medio": "Cadena SER",
-    "fecha": "2026-11-28T11:05:00.000Z",
-    "url": "https://cadenaser.com/nacional/2026/11/28/espana-se-lleva-la-victoria-frente-a-chile-3-0-y-mira-hacia-el-mundial-de-2027-cadena-ser/"
-   },
-   {
-    "id": "a56419dc78c6",
-    "tema": "Deporte",
-    "titular": "Russell conquista la pole en Catar y Sainz y Alonso caen eliminados en la Q1",
-    "resumen": "La clasificación del Gran Premio de Catar dejó una jornada complicada para los pilotos españoles. Carlos Sainz y Fernando Alonso no consiguieron superar el primer corte y se quedaron fuera de la lucha ...",
-    "medio": "Cadena SER",
-    "fecha": "2026-11-28T11:02:00.000Z",
-    "url": "https://cadenaser.com/nacional/2026/11/28/russell-conquista-la-pole-en-catar-y-sainz-y-alonso-caen-eliminados-en-la-q1-cadena-ser/"
+    "id": "528bdf47938e",
+    "tema": "Música",
+    "titular": "El motor musical de Sevilla: del festival que más vende en España a un calendario repleto",
+    "resumen": "Las programaciones del estadio de la Cartuja, Icónica y Cartuja Center impulsan cultural y económicamente a la capital hispalense ...",
+    "medio": "ABC",
+    "fecha": "2026-11-28T16:00:00.000Z",
+    "url": "https://www.abc.es/sevilla/cultura/motor-musical-sevilla-festival-vende-espana-calendario-20261129071742-nts.html"
    },
    {
     "id": "4fcde2671b52",
@@ -131,24 +113,6 @@
     "medio": "ABC",
     "fecha": "2026-11-28T03:26:00.000Z",
     "url": "https://www.abc.es/espana/comunidad-valenciana/alicante/corto-alicantino-pordentro-mejores-goya-shortlist-20261128122439-nt.html"
-   },
-   {
-    "id": "4637b9f6d258",
-    "tema": "Premios",
-    "titular": "Eduard Fernández (62 años), sobre la paternidad: \"Se trata de cortar esos hilos familiares chungos, esas herencias, de cara a tu hijo o tu hija\"",
-    "resumen": "El actor, que revela que su padre 'era un poco déspota', confiesa: 'Por mucho que te mentalices, llega un momento en que te preguntas: '¿Qué tiene que ver esta criatura indefensa conmigo?'' ...",
-    "medio": "El Periódico",
-    "fecha": "2026-11-28T00:10:00.000Z",
-    "url": "https://www.elperiodico.com/es/gente/20261128/eduard-fernandez-actor-paternidad-hija-greta-dv-136800788"
-   },
-   {
-    "id": "8c1332e4dcae",
-    "tema": "Música",
-    "titular": "The Strokes y Tame Impala encabezan el primer avance del cartel del Mad Cool by Zurich 2027",
-    "resumen": "Faith No More, Placebo, The xx y The Neighbourhood se suman a un avance que incluye fechas únicas en España de sus principales cabezas de cartel. Más información: Nueva etapa en Mad Cool: pasa a llama ...",
-    "medio": "El Español",
-    "fecha": "2026-11-26T11:31:00.000Z",
-    "url": "https://www.elespanol.com/el-cultural/escenarios/musica/20261126/the-strokes-tame-impala-encabezan-primer-avance-cartel-mad-cool-by-zurich/1003744474108_0.html"
    }
   ],
   "belgica": [
@@ -171,13 +135,13 @@
     "url": "https://www.lalibre.be/culture/cinema/films/2026/11/28/yoann-zimmer-lacteur-belge-que-lon-croise-de-plus-en-plus-souvent-a-lecran-PUWGSFCXLBBUBLSN4GJ3QS4NOU/"
    },
    {
-    "id": "48d4c6ea95d1",
-    "tema": "Arte y libros",
-    "titular": "Retour en images sur l’ouverture des Plaisirs d’Hiver à Bruxelles ce week-end (vidéo)",
-    "resumen": "La Grand-Place de Bruxelles a lancé vendredi soir la 25e édition des Plaisirs d’Hiver avec l’illumination du sapin de Noël et un spectacle de marionnettes, danseurs et acrobates.",
-    "medio": "Le Soir",
-    "fecha": "2026-11-28T00:11:00.000Z",
-    "url": "https://www.lesoir.be/785420/article/2026-11-28/retour-en-images-sur-louverture-des-plaisirs-dhiver-bruxelles-ce-week-end-video"
+    "id": "d4e684162e26",
+    "tema": "Premios",
+    "titular": "Clap de fin pour Be TV : retour sur 37 ans d'audace et de création à la belge",
+    "resumen": "L’arrivée de Netflix en Belgique, en 2014, marque un tournant dans l’histoire de la télévision payante. Les habitudes évoluent, le téléspectateur s’affranchit progressivement de la grille des ...",
+    "medio": "RTBF",
+    "fecha": "2026-11-27T16:00:00.000Z",
+    "url": "https://www.rtbf.be/article/be-tv-la-fin-du-canal-a-la-belge-11822643"
    },
    {
     "id": "6d38ae354760",
@@ -196,71 +160,17 @@
     "medio": "RTBF",
     "fecha": "2026-11-26T22:00:00.000Z",
     "url": "https://www.rtbf.be/article/c-est-historique-ca-faisait-depuis-10-ans-bentayeb-et-anderlecht-mettent-fin-a-une-serie-en-europa-league-11821913"
-   },
-   {
-    "id": "f37d3748ef9e",
-    "tema": "País",
-    "titular": "Belgium in Brief: With great fun comes great traffic disruption",
-    "resumen": "It’s very cold out, but at least the sun is shining – making it the perfect day to spend at Brussels’ very own Christmas market.",
-    "medio": "The Brussels Times",
-    "fecha": "2026-11-26T16:00:00.000Z",
-    "url": "https://www.brusselstimes.com/belgium/2426253/belgium-in-brief-with-great-fun-comes-great-traffic-disruption-tbtb/"
    }
   ],
   "marcas": [
    {
-    "id": "61a08ab53b78",
+    "id": "288ecac7a0ca",
     "tema": "Marcas en España",
-    "titular": "Paula Blasi, con MARCA tras triunfar en el Vélo d’Or: “Quiero ser la mejor de todas”",
-    "resumen": "La ciclista española recibe el reconocimiento a la 'rookie' del año por su espectacular irrupción en la élite mundial y confiesa a este medio su ambición de conquistar algún día el máximo galardón del ...",
-    "medio": "Marca",
-    "fecha": "2026-11-28T11:08:00.000Z",
-    "url": "https://www.marca.com/ciclismo/2026/11/28/paula-blasi-marca-triunfar-velo-d-or-quiero-mejor-todas.html"
-   },
-   {
-    "id": "9d839b0c1b05",
-    "tema": "Marcas en España",
-    "titular": "Así es la nueva 'Tienda 9' que Mercadona ha abierto en Sevilla: 9,8 millones de inversión y una superficie de 1.920 metros cuadrados",
-    "resumen": "Este nuevo formato de tienda ofrece más espacio a los productos frescos y cuenta con mejoras en la experiencia de compra del cliente.",
-    "medio": "20minutos",
-    "fecha": "2026-11-28T10:36:00.000Z",
-    "url": "https://www.20minutos.es/andalucia/sevilla/asi-es-nueva-tienda-9-que-mercadona-ha-abierto-sevilla-9-8-millones-inversion-una-superficie-1-920-metros-cuadrados_7066919_0.html"
-   },
-   {
-    "id": "ab67271a2224",
-    "tema": "Marcas en España",
-    "titular": "Jamie Woon lleva su regreso a los escenarios al formato 360º de SON Estrella Galicia el 4 de diciembre en Madrid",
-    "resumen": "Diez años después de su último disco, Jamie Woon ha vuelto a la música con nuevas canciones y una gira que el próximo viernes 4 de diciembre hará parada en Madrid ...",
-    "medio": "Mundo Deportivo",
-    "fecha": "2026-11-27T06:43:00.000Z",
-    "url": "https://www.mundodeportivo.com/elotromundo/musica/20261127/1004256292/jamie-woon-lleva-regreso-escenarios-formato-360-son-estrella-galicia-4-diciembre-madrid-dct.html"
-   },
-   {
-    "id": "f5f1ce7f08ff",
-    "tema": "Campañas y eventos",
-    "titular": "The Marketing Week Podcast: Exploring B2B’s age of emotion",
-    "resumen": "In the latest episode, we ask why B2B marketing is becoming more emotional and the part influencers have to play in the mix.",
-    "medio": "Marketing Week",
-    "fecha": "2026-11-26T23:45:00.000Z",
-    "url": "https://www.marketingweek.com/podcast-b2b-emotion/"
-   },
-   {
-    "id": "94543f0c95a8",
-    "tema": "Campañas y eventos",
-    "titular": "McDonald’s Christmas ad scores highest for ‘brand link’, data finds",
-    "resumen": "M&S remains one of the strongest performers overall for the second week running, according to Ipsos data. M&S remains one of the strongest performers overall for the second week running, according to ...",
-    "medio": "Marketing Week",
-    "fecha": "2026-11-26T23:30:00.000Z",
-    "url": "https://www.marketingweek.com/mcdonalds-christmas-brand-link/"
-   },
-   {
-    "id": "0d50294129c4",
-    "tema": "Campañas y eventos",
-    "titular": "6 Brands Going Big at the 2026 Macy’s Thanksgiving Day Parade: Planters, Levi’s and More",
-    "resumen": "With last year’s event the most-watched American entertainment program of the year, drawing a record 35.7 million viewers, brands like Levi’s, DoorDash, and Geico are now joining the celebrations for ...",
-    "medio": "Adweek",
-    "fecha": "2026-11-25T02:20:00.000Z",
-    "url": "https://www.adweek.com/brand-marketing/6-brands-going-big-at-the-2026-macys-thanksgiving-day-parade-planters-levis-and-more/"
+    "titular": "Santa Eulalia, la histórica sastrería de Barcelona, lanzará una segunda colección con Zara en primavera",
+    "resumen": "Tras el éxito de su colaboración, ambas firmas volverán a unirse en una nueva colección cápsula de camisas, esta vez también con diseños para la mujer Zara se alía con Santa Eulalia, la histórica sast ...",
+    "medio": "El Español",
+    "fecha": "2026-11-28T16:00:00.000Z",
+    "url": "https://metropoliabierta.elespanol.com/eixample/20261129/santa-eulalia-historica-sastreria-barcelona-lanzara-segunda-coleccion-zara-primavera/1003742815642_0.html"
    }
   ],
   "comunicacion": [
@@ -292,15 +202,6 @@
     "url": "https://prnoticias.com/2026/11/27/quironsalud-recibe-el-premio-los-mejores-de-pr-2026-por-su-apuesta-por-la-marca-y-la-comunicacion/"
    },
    {
-    "id": "aeda950b9abc",
-    "tema": "Comunicación",
-    "titular": "Dircom Aragón presenta la Agenda de la Comunicación de Aragón y el Anuario Dircom 2026",
-    "resumen": "Dircom Aragón presenta el 3 de diciembre la Agenda de la Comunicación en Aragón y el Anuario Dircom 2026, en un encuentro abierto al sector.",
-    "medio": "Dircom",
-    "fecha": "2026-11-27T03:47:00.000Z",
-    "url": "https://www.dircom.org/evento/dircom-aragon-presenta-la-agenda-de-la-comunicacion-de-aragon-y-el-anuario-dircom-2026/"
-   },
-   {
     "id": "3931736aae01",
     "tema": "Comunicación",
     "titular": "Edelman Spain consigue dos platas y el primer galardón NEXTGEN PR LEADER en los Premios W!N 2026",
@@ -308,6 +209,15 @@
     "medio": "PRNoticias",
     "fecha": "2026-11-27T03:28:00.000Z",
     "url": "https://prnoticias.com/2026/11/27/edelman-spain-consigue-dos-platas-y-el-primer-galardon-nextgen-pr-leader-en-los-premios-wn-2026/"
+   },
+   {
+    "id": "7bbd2c260228",
+    "tema": "Comunicación",
+    "titular": "Corporate Excellence reclama un nuevo contrato social entre empresas y sociedad",
+    "resumen": "Las empresas necesitan recuperar la confianza de la sociedad. Para conseguirlo, no basta con mantener su licencia social para operar: ...",
+    "medio": "PRNoticias",
+    "fecha": "2026-11-27T02:46:00.000Z",
+    "url": "https://prnoticias.com/2026/11/27/corporate-excellence-reclama-un-nuevo-contrato-social-entre-empresas-y-sociedad/"
    }
   ]
  }
