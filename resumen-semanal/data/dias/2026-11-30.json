@@ -1,0 +1,323 @@
+{
+ "id": "2026-11-30",
+ "titulo": "lunes, 30 de noviembre",
+ "publicado": "2026-11-30T06:09:10.783Z",
+ "secciones": {
+  "mundo": [
+   {
+    "id": "c7c71bb44856",
+    "tema": "Deporte",
+    "titular": "How to follow Abu Dhabi Grand Prix on the BBC",
+    "resumen": "The final round of the 2026 Formula 1 season heads to the Yas Marina circuit for the Abu Dhabi Grand Prix, from 4-6 December. World champion Kimi Antonelli topped the podium at the last race in Qatar ...",
+    "medio": "BBC",
+    "fecha": "2026-11-29T12:50:00.000Z",
+    "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o"
+   },
+   {
+    "id": "729eb67fe6eb",
+    "tema": "Personalidades",
+    "titular": "Muere Mike Love, el último cantante de los Beach Boys",
+    "resumen": "No ha muerto con las botas puestas, sobre el escenario tal como parecía desear, pero ha estado todo lo cerca que ha podido. Apenas unas semanas después de dar sus últimos conciertos postrado en una ...",
+    "medio": "ABC",
+    "fecha": "2026-11-29T02:34:00.000Z",
+    "url": "https://www.abc.es/cultura/musica/muere-mike-love-ultimo-cantante-beach-boys-20261129113307-nt.html"
+   },
+   {
+    "id": "b09bb098462f",
+    "tema": "Deporte",
+    "titular": "Seixas, la mayor amenaza de Pogacar, agita el tablero de las grandes: “Es posible que lo haga en 2027\"",
+    "resumen": "El fenómeno francés, doblemente premiado en el Vélo d’Or de Mónaco, atiende brevemente a MARCA junto a BiciPro, desvela que su gran prioridad para 2027 será el Mundial de casa y elogia el ciclismo esp ...",
+    "medio": "Marca",
+    "fecha": "2026-11-29T02:15:00.000Z",
+    "url": "https://www.marca.com/ciclismo/2026/11/29/seixas-mayor-amenaza-pogacar-agita-tablero-grandes-posible-haga-2027.html"
+   },
+   {
+    "id": "97ca3e193aaa",
+    "tema": "Premios",
+    "titular": "Milton Friedman, Nobel de Economía: “Uno de los más grandes errores es juzgar a los políticos y sus programas por sus intenciones, en vez que por sus resultados\"",
+    "resumen": "Milton Friedman era fiel creyente de esta idea: “Uno de los más grandes errores es juzgar a los políticos y sus programas por sus intenciones, en vez que por sus resultados”. Los políticos pueden ...",
+    "medio": "Marca",
+    "fecha": "2026-11-29T01:00:00.000Z",
+    "url": "https://www.marca.com/tiramillas/politica/2026/11/29/milton-friedman-nobel-economia-grandes-errores-juzgar-politicos-programas-intenciones-vez-resultados.html"
+   },
+   {
+    "id": "72c4f4848f5c",
+    "tema": "Premios",
+    "titular": "'The Times' dedica su portada a este actor protagonista de 'La bola negra': «La estrella española que podría hacer historia en los Oscar»",
+    "resumen": "El fenómeno de 'La bola negra' sigue creciendo dentro y fuera de España. La película dirigida por Javier Calvo y Javier Ambrossi no solo se ha convertido en la producción más taquillera de 2026 en ...",
+    "medio": "ABC",
+    "fecha": "2026-11-28T21:30:00.000Z",
+    "url": "https://www.abc.es/play/cine/noticias/the-times-dedica-portada-actor-protagonista-bola-20261129063000-nt.html"
+   },
+   {
+    "id": "5170f73db3f4",
+    "tema": "Deporte",
+    "titular": "Canada, Mexico clinch Women's World Cup berths, qualify for Olympics",
+    "resumen": "Canada and Mexico clinched berths in the 2027 Women's World Cup and the 2028 Olympics with wins over Panama and Haiti.",
+    "medio": "ESPN",
+    "fecha": "2026-11-28T17:41:00.000Z",
+    "url": "https://www.espn.com/soccer/story/_/id/50627958/canada-mexico-clinch-women-world-cup-olympic-berths"
+   },
+   {
+    "id": "d383ef38a75e",
+    "tema": "Cine y series",
+    "titular": "La nueva serie que nadie vio venir: lleva 30 millones y obliga a Netflix a tomar una decisión",
+    "resumen": "La nueva serie de Netlix que nadie vio venir: 'Anestesia', un drama médico muy real que ya es la serie no inglesa más vista, renueva para una temporada 2 ...",
+    "medio": "AS",
+    "fecha": "2026-11-28T01:45:00.000Z",
+    "url": "https://as.com/meristation/series/la-nueva-serie-que-nadie-vio-venir-lleva-30-millones-y-obliga-a-netflix-a-tomar-una-decision-f202611-n/"
+   },
+   {
+    "id": "591773404bdd",
+    "tema": "Premios",
+    "titular": "The Guardian view on the Children’s Booker prize: everyone is a winner",
+    "resumen": "Editorial: In a landscape dominated by the same names and celebrity authors, this new award shines a spotlight on great books that might have been overlooked ...",
+    "medio": "The Guardian",
+    "fecha": "2026-11-27T11:11:00.000Z",
+    "url": "https://www.theguardian.com/commentisfree/2026/nov/27/the-guardian-view-on-the-childrens-booker-prize-everyone-is-a-winner"
+   }
+  ],
+  "espana": [
+   {
+    "id": "c82b8aeaace8",
+    "tema": "Deporte",
+    "titular": "España en la derrota, de las lágrimas de Granollers al europop y la proclama de Alcaraz: \"A los españoles nos tiran piedras, pero al final siempre volvemos\"",
+    "resumen": "Justo después de que un 'ace' de Andrea Vavassori confirmara la victoria de Italia de la final de la Copa Davis ante España, cientos de espectadores enfilaban",
+    "medio": "El Mundo",
+    "fecha": "2026-11-29T18:20:00.000Z",
+    "url": "https://www.elmundo.es/deportes/tenis/copa-davis/2026/11/30/6b0cb3c1e9cf4a7c228b4588.html"
+   },
+   {
+    "id": "458a9c6373d2",
+    "tema": "Deporte",
+    "titular": "Así está la clasificación de LaLiga EA Sports tras los resultados de los partidos de la Jornada 14 disputados hoy, domingo 29 de noviembre",
+    "resumen": "LaLiga EA Sports sigue al rojo vivo y tras los partidos de la Jornada 14 disputados hoy, domingo 29 de noviembre , así queda la clasificación. Los equipos de la zona noble de la clasificación siguen l ...",
+    "medio": "La Vanguardia",
+    "fecha": "2026-11-29T15:01:00.000Z",
+    "url": "https://www.lavanguardia.com/deportes/futbol/20261129/0/laliga-primera-division-2026-2027-resultado-clasificacion-ca-jornada-14-ctx.html"
+   },
+   {
+    "id": "74056d2042aa",
+    "tema": "Deporte",
+    "titular": "Sainz: \"Me gustaría ir al Dakar como Alonso, pero para mí no es viable\"",
+    "resumen": "Carlos habla de una carrera frustrante y de que el año pasado \"con un actuación como la de hoy estuve en el podio\" ...",
+    "medio": "Marca",
+    "fecha": "2026-11-29T11:25:00.000Z",
+    "url": "https://www.marca.com/motor/formula1/gp-qatar/2026/11/29/sainz-me-gustaria-dakar-alonso-mi-viable.html"
+   },
+   {
+    "id": "22a3348dc062",
+    "tema": "Música",
+    "titular": "Rosalía (34 años), sobre su infancia con las motos: \"Yo soy una motomami porque mi madre era una motomami, y su madre también lo era\"",
+    "resumen": "'Yo llevo moto desde que tenía 9 años, cuando empecé a llevar mi primera moto de trial. Iba con mi padre en moto', explica la cantante catalana ...",
+    "medio": "El Periódico",
+    "fecha": "2026-11-29T10:30:00.000Z",
+    "url": "https://www.elperiodico.com/es/gente/20261129/rosalia-infancia-motos-motomami-lux-dv-136590874"
+   },
+   {
+    "id": "24484db0afad",
+    "tema": "Premios",
+    "titular": "Maribel Verdú (56 años) recuerda el linchamiento que sufrió tras dedicar su Goya a los desahuciados: \"A mis padres les insultaban por la calle\"",
+    "resumen": "La actriz quiso dedicar el premio a todos los afectados por la grave crisis del momento y los desahucios, recibiendo así un linchamiento público tanto ella como su familia.",
+    "medio": "El Periódico",
+    "fecha": "2026-11-29T03:48:00.000Z",
+    "url": "https://www.elperiodico.com/cuore/famosos/2026/11/29/maribel-verdu-recuerda-linchamiento-discurso-goya-desahucios-vivienda-136902132"
+   },
+   {
+    "id": "4637b9f6d258",
+    "tema": "Premios",
+    "titular": "Eduard Fernández (62 años), sobre la paternidad: \"Se trata de cortar esos hilos familiares chungos, esas herencias, de cara a tu hijo o tu hija\"",
+    "resumen": "El actor, que revela que su padre 'era un poco déspota', confiesa: 'Por mucho que te mentalices, llega un momento en que te preguntas: '¿Qué tiene que ver esta criatura indefensa conmigo?'' ...",
+    "medio": "El Periódico",
+    "fecha": "2026-11-28T00:10:00.000Z",
+    "url": "https://www.elperiodico.com/es/gente/20261128/eduard-fernandez-actor-paternidad-hija-greta-dv-136800788"
+   }
+  ],
+  "belgica": [
+   {
+    "id": "14a7c43c404b",
+    "tema": "Deporte",
+    "titular": "David Hubert relativise le bilan stratosphérique de l’Union Saint-Gilloise",
+    "resumen": "L’Union navigue en tête de la Pro League et est la seule équipe européenne invaincue sur les trois fronts. Malgré ce bilan XXL, David Hubert, le coach unioniste garde les pieds sur terre. C’est un ...",
+    "medio": "RTBF",
+    "fecha": "2026-11-29T16:00:00.000Z",
+    "url": "https://www.rtbf.be/article/guillaume-hubert-relativise-le-bilan-stratospherique-de-l-union-saint-gilloise-11823070"
+   },
+   {
+    "id": "e8eabd26aadd",
+    "tema": "Deporte",
+    "titular": "Jupiler Pro League - Le Standard s'offre le scalp du Club Bruges à Sclessin",
+    "resumen": "Quatre jours après sa défaite en Ligue des Champions contre Liverpool (0-3), le Club Bruges s'est incliné en championnat au Standard de Liège ...",
+    "medio": "DH",
+    "fecha": "2026-11-29T12:26:00.000Z",
+    "url": "https://www.dhnet.be/dernieres-depeches/2026/11/29/jupiler-pro-league-le-standard-soffre-le-scalp-du-club-bruges-a-sclessin-JK3KPTYE7JBCZNGN3YEGWT7I3U/"
+   },
+   {
+    "id": "dc014a2481a3",
+    "tema": "Deporte",
+    "titular": "Léo Petrot veut poursuivre \"la bonne série\" d’Anderlecht, avant d’affronter Charleroi et le Standard",
+    "resumen": "Anderlecht poursuit sa belle série d’invincibilité. Les Bruxellois ont écarté l' Antwerp ce dimanche (0-1), et signent un bilan de 6 matchs sans défaite. De bon augure avant le match européen face à ...",
+    "medio": "RTBF",
+    "fecha": "2026-11-29T11:34:00.000Z",
+    "url": "https://www.rtbf.be/article/leo-petrot-veut-poursuivre-la-bonne-serie-d-anderlecht-avant-d-affronter-charleroi-et-le-standard-11823015"
+   },
+   {
+    "id": "24b90b8820e3",
+    "tema": "Cine y series",
+    "titular": "Séries belges francophones : après l’âge d’or, le temps du renouveau",
+    "resumen": "Dix ans après « La Trêve » et « Ennemi public », « Haemers », à voir sur La Une dès ce lundi, témoigne du chemin parcouru par la fiction belge francophone. Les séries se sont professionnalisées, mais ...",
+    "medio": "Le Soir",
+    "fecha": "2026-11-29T10:17:00.000Z",
+    "url": "https://www.lesoir.be/785600/article/2026-11-29/series-belges-francophones-apres-lage-dor-le-temps-du-renouveau"
+   },
+   {
+    "id": "dcaed5ec0d2f",
+    "tema": "País",
+    "titular": "Le top des bonnes nouvelles de la semaine : 5 infos positives pour prendre un peu de hauteur",
+    "resumen": "À Bruxelles, les Plaisirs d’Hiver ont donné le coup d’envoi d’une édition anniversaire placée sous le signe des 25 ans de l’événement, tandis qu’en Wallonie, le célèbre Village de Noël de Liège (le ...",
+    "medio": "RTBF",
+    "fecha": "2026-11-29T04:12:00.000Z",
+    "url": "https://www.rtbf.be/article/le-top-des-bonnes-nouvelles-de-la-semaine-5-infos-positives-pour-prendre-un-peu-de-hauteur-11822848"
+   },
+   {
+    "id": "0836279baec3",
+    "tema": "Cine y series",
+    "titular": "Comment la RTBF raconte le \"Mesrine belge\" à travers le regard de sa mère et de son épouse",
+    "resumen": "Longtemps dans les cartons de la RTBF, la série, tournée en 39 jours entre janvier et mars 2026 pour un budget d'un peu moins de 700 000 euros, a finalement privilégié la sphère intime et privée du tr ...",
+    "medio": "La Libre",
+    "fecha": "2026-11-28T16:00:00.000Z",
+    "url": "https://www.lalibre.be/culture/2026/11/29/comment-la-rtbf-raconte-le-mesrine-belge-a-travers-le-regard-de-sa-mere-et-de-son-epouse-BPM47PAXBZDK7NTQWYK3BOHPEU/"
+   },
+   {
+    "id": "6c832d4f29b9",
+    "tema": "País",
+    "titular": "Brussels Fashion Days returns for two Saturdays",
+    "resumen": "Brussels Fashion Days opened at Espace Vanderborght in central Brussels for the first time on Saturday, showcasing Belgian and international fashion across two dates, 28 November and 5 December. The ...",
+    "medio": "The Brussels Times",
+    "fecha": "2026-11-28T16:00:00.000Z",
+    "url": "https://www.brusselstimes.com/brussels/2428452/brussels-fashion-days-returns-for-two-saturdays"
+   },
+   {
+    "id": "1dfc47456085",
+    "tema": "País",
+    "titular": "What to do in Brussels this weekend: 27 – 30 November",
+    "resumen": "Saint Nicholas is coming to town this Sunday to visit all of Brussels naughty and good children - and adults. From 10:00-17:00, children can tell Saint Nicholas their St. Nicholas Day wishes, and ...",
+    "medio": "The Brussels Times",
+    "fecha": "2026-11-27T14:00:00.000Z",
+    "url": "https://www.brusselstimes.com/belgium/2424680/what-to-do-in-brussels-this-weekend-27-30-november-2"
+   }
+  ],
+  "marcas": [
+   {
+    "id": "faee9a2489f1",
+    "tema": "Marcas globales",
+    "titular": "Apple iPhone 18 And iPhone Air 2 Release Date: New Report Revises Schedule",
+    "resumen": "The next iPhones are on their way, but a new report claims that the releases won’t happen quite when they were expected.",
+    "medio": "Forbes",
+    "fecha": "2026-11-29T06:21:00.000Z",
+    "url": "https://www.forbes.com/sites/davidphelan/2026/11/29/apple-iphone-18-and-iphone-air-2-release-date-new-report-alters-schedule/"
+   },
+   {
+    "id": "76c07efd2844",
+    "tema": "Marcas globales",
+    "titular": "Louis Vuitton Said to Plan China CEO Change as Sales Weaken",
+    "resumen": "Louis Vuitton is preparing to part ways with its regional head for China less than two years into the job, according to people familiar with the matter, a change of guard at a time when the luxury ...",
+    "medio": "Bloomberg",
+    "fecha": "2026-11-29T05:22:00.000Z",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-29/louis-vuitton-said-to-plan-china-chief-change-after-sales-plunge"
+   },
+   {
+    "id": "bea85781abc8",
+    "tema": "Marcas en España",
+    "titular": "Con sabor a bacon y queso y relleno de conos: Mercadona arrasa con este chocolate que cuesta menos de 2 euros",
+    "resumen": "Solo por el precio que tiene este producto, merece la pena incluirlo en la cesta de la compra y llevárselo a casa para probarlo.",
+    "medio": "20minutos",
+    "fecha": "2026-11-28T23:00:00.000Z",
+    "url": "https://www.20minutos.es/gastronomia/productos/sabor-bacon-queso-relleno-conos-mercadona-arrasa-chocolate-cuesta-menos-2-euros_7058881_0.html"
+   },
+   {
+    "id": "2d521d4647fc",
+    "tema": "Marcas globales",
+    "titular": "Everything Coming To Netflix In December 2026 — The Best New Movies And TV Shows From ‘Ray Gunn’ To ‘The Further Mis-Adventures Of Cliff Booth’",
+    "resumen": "Every new movie and TV show coming to Netflix in December 2026, including ‘Pride And Prejudice,’ ‘Ray Gunn,’ ‘Trinity’ and Brad Pitt’s new Cliff Booth movie.",
+    "medio": "Forbes",
+    "fecha": "2026-11-28T21:00:00.000Z",
+    "url": "https://www.forbes.com/sites/erikkain/2026/11/29/netflix-december-2026-new-releases-what-to-watch/"
+   },
+   {
+    "id": "61a08ab53b78",
+    "tema": "Marcas en España",
+    "titular": "Paula Blasi, con MARCA tras triunfar en el Vélo d’Or: “Quiero ser la mejor de todas”",
+    "resumen": "La ciclista española recibe el reconocimiento a la 'rookie' del año por su espectacular irrupción en la élite mundial y confiesa a este medio su ambición de conquistar algún día el máximo galardón del ...",
+    "medio": "Marca",
+    "fecha": "2026-11-28T11:08:00.000Z",
+    "url": "https://www.marca.com/ciclismo/2026/11/28/paula-blasi-marca-triunfar-velo-d-or-quiero-mejor-todas.html"
+   },
+   {
+    "id": "f5f1ce7f08ff",
+    "tema": "Campañas y eventos",
+    "titular": "The Marketing Week Podcast: Exploring B2B’s age of emotion",
+    "resumen": "In the latest episode, we ask why B2B marketing is becoming more emotional and the part influencers have to play in the mix.",
+    "medio": "Marketing Week",
+    "fecha": "2026-11-26T23:45:00.000Z",
+    "url": "https://www.marketingweek.com/podcast-b2b-emotion/"
+   },
+   {
+    "id": "94543f0c95a8",
+    "tema": "Campañas y eventos",
+    "titular": "McDonald’s Christmas ad scores highest for ‘brand link’, data finds",
+    "resumen": "M&S remains one of the strongest performers overall for the second week running, according to Ipsos data. M&S remains one of the strongest performers overall for the second week running, according to ...",
+    "medio": "Marketing Week",
+    "fecha": "2026-11-26T23:30:00.000Z",
+    "url": "https://www.marketingweek.com/mcdonalds-christmas-brand-link/"
+   },
+   {
+    "id": "26d13465a6fb",
+    "tema": "Marcas en España",
+    "titular": "Iberia 1999 1 - Getafe 0: resumen, goles y resultado del partido de UEFA Conference League",
+    "resumen": "Sigue en directo el Iberia 1999 - Getafe, partido correspondiente a la jornada 4 de la Fase Liga de UEFA Conference League que se juega este jueves en el Mi ...",
+    "medio": "AS",
+    "fecha": "2026-11-26T09:46:00.000Z",
+    "url": "https://as.com/futbol/uefa/saburtalo-getafe-en-directo-uefa-conference-league-hoy-en-vivo-f202611-d/"
+   }
+  ],
+  "comunicacion": [
+   {
+    "id": "46a88971d21f",
+    "tema": "Empresa",
+    "titular": "Research: When Leaders Practice Gratitude, It Spreads Through Their Organization",
+    "resumen": "Find new ideas and classic advice on strategy, innovation and leadership, for global leaders from the world's best business and management experts.",
+    "medio": "Harvard Business Review",
+    "fecha": "2026-11-26T03:34:00.000Z",
+    "url": "https://hbr.org/?term=talkback+security"
+   },
+   {
+    "id": "48df4f163407",
+    "tema": "Comunicación",
+    "titular": "¿Y si una cámara pudiera hacer mucho más que grabar? La inteligencia artificial está transformando la supervisión de empresas e instalaciones",
+    "resumen": "Miray Consulting combina inteligencia artificial, telecomunicaciones, ciberseguridad e infraestructuras tecnológicas para desarrollar soluciones que simplifican la gestión de empresas y organismos púb ...",
+    "medio": "La Vanguardia",
+    "fecha": "2026-11-29T22:01:00.000Z",
+    "url": "https://www.lavanguardia.com/empresas-de-vanguardia/historias-de-exito/20261130/11677764/camara-pudiera-mas-grabar-inteligencia-artificial-esta-transformando-supervision-empresas-e-instalaciones.html"
+   },
+   {
+    "id": "2544a2a73e68",
+    "tema": "Comunicación",
+    "titular": "“Las empresas ya no solo compiten por estar visibles, sino por ser la opción recomendada por la IA”",
+    "resumen": "El cofundador y CFO/COO de FYNEST analiza cómo los asistentes de IA actúan como nuevo filtro de compra, obligando a ...",
+    "medio": "PRNoticias",
+    "fecha": "2026-11-29T16:00:00.000Z",
+    "url": "https://prnoticias.com/2026/11/30/las-empresas-ya-no-solo-compiten-por-estar-visibles-sino-por-ser-la-opcion-recomendada-por-la-ia/"
+   },
+   {
+    "id": "edaa88b80fff",
+    "tema": "Comunicación",
+    "titular": "Crear un podcast o videopodcast: qué medios técnicos necesitas y cuánto cuesta",
+    "resumen": "El podcast y el videopodcast permiten compartir conocimiento, dar visibilidad a los portavoces y construir relaciones con públicos estratégicos. Para las agencias de comunicación y marcas que se plantean estrenarse, las primeras decisiones pasan por definir…",
+    "medio": "Top Comunicación",
+    "fecha": "2026-11-29T01:30:00.000Z",
+    "url": "https://www.topcomunicacion.com/crear-podcast-videopodcast-cuanto-cuesta/"
+   }
+  ]
+ }
+}
