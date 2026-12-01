@@ -1,0 +1,332 @@
+{
+ "id": "2026-12-01",
+ "titulo": "martes, 1 de diciembre",
+ "publicado": "2026-12-01T07:12:10.545Z",
+ "secciones": {
+  "mundo": [
+   {
+    "id": "aafa20744e2c",
+    "tema": "Deporte",
+    "titular": "BATE Borisov went from Champions League regulars to relegation within a decade. What went wrong?",
+    "resumen": "A side that recently dominated the footballing landscape in Belarus has fallen dramatically on hard times as state aid for clubs dried up ...",
+    "medio": "The New York Times",
+    "fecha": "2026-11-30T21:07:00.000Z",
+    "url": "https://www.nytimes.com/athletic/7825251/2026/12/01/bate-borisov-champions-league-relegation/"
+   },
+   {
+    "id": "ad2bf2f6c08e",
+    "tema": "Deporte",
+    "titular": "Miami acogerá el All Star de la NBA en 2028",
+    "resumen": "La NBA anunció a Miami como sede del Juego de Estrellas de 2028 y todas las actividades de un fin de semana, poniendo fin a una sequía de casi cuatro décadas desde la última vez que el espectáculo de ...",
+    "medio": "Marca",
+    "fecha": "2026-11-30T15:08:00.000Z",
+    "url": "https://www.marca.com/baloncesto/nba/2026/12/01/miami-acogera-all-star-nba-2028.html"
+   },
+   {
+    "id": "cce59f64472c",
+    "tema": "Deporte",
+    "titular": "Los rookies de la NBA: ¿de verdad son la mejor clase de la historia o empiezan a decepcionar?",
+    "resumen": "Dybantsa, Peterson, Aday, Boozer, Meleek Thomas... los principales nombres de los mejores (y más decepcionantes) novatos, a examen con un gran experto.",
+    "medio": "AS",
+    "fecha": "2026-11-30T13:25:00.000Z",
+    "url": "https://as.com/baloncesto/nba/los-rookies-de-la-nba-de-verdad-son-la-mejor-clase-de-la-historia-o-empiezan-a-decepcionar-f202611-n/"
+   },
+   {
+    "id": "ef4ae9648d4e",
+    "tema": "Premios",
+    "titular": "Inés García conquista con su fórmula de estilo infalible en la gran noche de Lamine Yamal en Barcelona",
+    "resumen": "Inés García vuelve a apostar por la moda italiana con un minivestido de The Attico para acompañar a Lamine Yamal en los Premios MARCA, donde el futbolista ha recogido dos importantes galardones en una ...",
+    "medio": "El Confidencial",
+    "fecha": "2026-11-30T12:46:00.000Z",
+    "url": "https://www.vanitatis.elconfidencial.com/estilo/moda/2026-11-30/ines-garcia-look-premios-marca-lamine-yamal-formula-estilo-infalible_4476040/"
+   },
+   {
+    "id": "7d24c92b643c",
+    "tema": "Premios",
+    "titular": "Luke Kennard wins pig named after his novel Black Bag in Wodehouse prize",
+    "resumen": "The award for comic fiction went to Kennard’s satirical campus novel that was also shortlisted for the Booker prize ...",
+    "medio": "The Guardian",
+    "fecha": "2026-11-30T11:47:00.000Z",
+    "url": "https://www.theguardian.com/books/2026/nov/30/luke-kennard-wins-wodehouse-prize-comic-fiction-black-bag"
+   },
+   {
+    "id": "76bed58d766e",
+    "tema": "Premios",
+    "titular": "Nelson Mandela, activista y premio Nobel de la Paz en 1993: \"La educación es el arma más poderosa que puedes usar para cambiar el mundo\"",
+    "resumen": "El expresidente sudafricano defendió el acceso universal al conocimiento como una herramienta imprescindible para combatir las desigualdades sociales y garantizar un futuro mejor a las nuevas generaci ...",
+    "medio": "El Confidencial",
+    "fecha": "2026-11-30T09:45:00.000Z",
+    "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-11-30/1qrt-nelson-mandela-premio-nobel-paz-educaciona-arma-mas-poderosa_4473293/"
+   },
+   {
+    "id": "51d9d9fc4175",
+    "tema": "Personalidades",
+    "titular": "Beach Boys co-founder and singer Mike Love dies aged 85",
+    "resumen": "Love co-founded the Beach Boys in 1961 with his cousins Brian, Carl and Dennis Wilson, and friend Al Jardine ...",
+    "medio": "The Guardian",
+    "fecha": "2026-11-29T02:05:00.000Z",
+    "url": "https://www.theguardian.com/culture/2026/nov/29/beach-boys-co-founder-and-singer-mike-love-dies-aged-85"
+   }
+  ],
+  "espana": [
+   {
+    "id": "04ed82f0d985",
+    "tema": "Música",
+    "titular": "De la Rosalía celestial al John Malkovich más coqueto: 'Vogue', la 'biblia' de la moda, ya ha sacado su lista con los mejores vestidos de 2026",
+    "resumen": "¡Bendita extravagancia! La edición norteamericana de la revista de referencia publica su esperada selección anual en un año en el que la nostalgia noventera, el furor por las piezas de archivo y la ex ...",
+    "medio": "El Periódico",
+    "fecha": "2026-11-30T22:00:00.000Z",
+    "url": "https://www.elperiodico.com/es/gente/20261201/famosos-mejor-vestidos-2026-vogue-rosalia-136853825"
+   },
+   {
+    "id": "dfd80bad9b26",
+    "tema": "Deporte",
+    "titular": "“Lo que hace único a Marc Márquez son sus valores como persona”",
+    "resumen": "MARCA habla con Emilio Alzamora, quien le moldeó desde los 12 años a conseguir varios Mundiales de MotoGP",
+    "medio": "Marca",
+    "fecha": "2026-11-30T21:37:00.000Z",
+    "url": "https://www.marca.com/motor/motogp/gp-valencia/2026/12/01/unico-marc-marquez-son-valores-persona.html"
+   },
+   {
+    "id": "740ee7e9d590",
+    "tema": "Deporte",
+    "titular": "Así estaría la clasificación de LaLiga sin el VAR tras la jornada 14",
+    "resumen": "El sistema de videoarbitraje tuvo especial trabajo a lo largo del pasado fin de semana, con intervenciones sonadas que cambiaron el signo de dos partidos ...",
+    "medio": "Sport",
+    "fecha": "2026-11-30T16:00:00.000Z",
+    "url": "https://www.sport.es/es/noticias/laliga/clasificacion-laliga-sin-var-jornada-14-136989507"
+   },
+   {
+    "id": "e9425110b1e2",
+    "tema": "Deporte",
+    "titular": "Carlos Alcaraz (23 años): \"Nunca había pensado estudiar en la universidad porque mi sueño siempre ha sido ser profesional del tenis, tengo muchos amigos que han ido y me han ...",
+    "resumen": "Carlos Alcaraz se ha convertido en una de las figuras más importantes del tenis mundial a causa de su desempeño dentro de la pista, lo cual ha construido un palmarés inicial que ya quisieran muchos ...",
+    "medio": "Sport",
+    "fecha": "2026-11-30T16:00:00.000Z",
+    "url": "https://www.sport.es/es/noticias/tenis/carlos-alcaraz-23-anos-habia-137011769"
+   },
+   {
+    "id": "573e2fdb309c",
+    "tema": "Música",
+    "titular": "Angèle, la Rosalía belga quema la pista de baile: \"Empecé muy joven, era rubia con cara de niña y me daba miedo que me sexualizaran sin consentimiento\"",
+    "resumen": "«Cantaré con Rosalía cuando llegue el momento», se ríe, encantadora, Angèle Van Laeken (Uccle, Bruselas, 1995) -Angèle, simplemente, para el resto del ...",
+    "medio": "El Mundo",
+    "fecha": "2026-11-30T13:33:00.000Z",
+    "url": "https://www.elmundo.es/cultura/musica/2026/11/30/6b09b009e85eced9618b45bc.html"
+   },
+   {
+    "id": "7ca7c47feb00",
+    "tema": "Música",
+    "titular": "Avance del capítulo 535 de 'Valle Salvaje' que se puede ver este martes en RTVE: Leonor y Rosalía hablan sobre Rafael",
+    "resumen": "La corporación pública sigue volcada en la producción de series nacionales para sus tardes en Televisión Española. 'Valle Salvaje' es uno de esos proyectos ...",
+    "medio": "Mundo Deportivo",
+    "fecha": "2026-11-30T05:43:00.000Z",
+    "url": "https://www.mundodeportivo.com/elotromundo/television/20261130/1004257398/avance-capitulo-535-valle-salvaje-ver-martes-rtve-leonor-rosalia-hablan-sobre-rafael-dct.html"
+   }
+  ],
+  "belgica": [
+   {
+    "id": "bb2416937f2a",
+    "tema": "Deporte",
+    "titular": "A Anderlecht, le « break » ne sera pas le même pour tous les joueurs",
+    "resumen": "Le Sporting d’Anderlecht disputera son prochain match officiel le jeudi 10 décembre (18h45) lors de la venue de l’Hoffenheim de Nathan De Cat en Europa League.",
+    "medio": "Le Soir",
+    "fecha": "2026-11-30T22:00:00.000Z",
+    "url": "https://www.lesoir.be/785855/article/2026-12-01/anderlecht-le-break-ne-sera-pas-le-meme-pour-tous-les-joueurs"
+   },
+   {
+    "id": "18cfd62b0913",
+    "tema": "Deporte",
+    "titular": "Magic touch: Belgium triumphs in Quidditch World Cup",
+    "resumen": "The Belgian national team has won the 2025 Quidditch World Cup, becoming the first European team to win the championship. Quidditch is a team game inspired by the fictional sport invented by JK ...",
+    "medio": "The Brussels Times",
+    "fecha": "2026-11-30T16:00:00.000Z",
+    "url": "https://www.brusselstimes.com/belgium/1668197/magic-touch-belgium-triumphs-in-quidditch-world-cup"
+   },
+   {
+    "id": "055aba44cb85",
+    "tema": "País",
+    "titular": "Costly consumer credit, crypto data, drugs in prison: What changes in Belgium on 1 December?",
+    "resumen": "From changes to practical driver tests to data registration for crypto accounts and a framework for drug tests in prison, here are the latest changes.",
+    "medio": "The Brussels Times",
+    "fecha": "2026-11-30T16:00:00.000Z",
+    "url": "https://www.brusselstimes.com/2430037/costly-consumer-credit-crypto-data-hybrid-cars-what-changes-in-belgium-on-1-december"
+   },
+   {
+    "id": "eb4f793a1d4e",
+    "tema": "Deporte",
+    "titular": "Anderlecht craint une longue absence pour Tawfik Bentayeb",
+    "resumen": "L’attaquant marocain a été lourdement taclé par Mauricio Benitez dimanche au Bosuil et souffre de la cheville.",
+    "medio": "Le Soir",
+    "fecha": "2026-11-30T07:40:00.000Z",
+    "url": "https://www.lesoir.be/785763/article/2026-11-30/anderlecht-craint-une-longue-absence-pour-tawfik-bentayeb"
+   },
+   {
+    "id": "ecf5c5dc756e",
+    "tema": "Arte y libros",
+    "titular": "À ne pas manquer à Bruxelles: le peintre Daniel Fleur à l'Edji Gallery",
+    "resumen": "Que faire à Bruxelles le temps d’un week-end ou d’un séjour? Notre correspondante vous dévoile ses adresses et lieux favoris.",
+    "medio": "L'Echo",
+    "fecha": "2026-11-30T02:14:00.000Z",
+    "url": "https://www.lecho.be/sabato/general/a-ne-pas-manquer-a-bruxelles-le-peintre-daniel-fleur-a-l-edji-gallery/10675481.html"
+   },
+   {
+    "id": "a69a5d0bdd15",
+    "tema": "Cine y series",
+    "titular": "Yohann Zimmer incarne Patrick Haemers dans une série à découvrir sur La Une : « Un braqueur dandy et un peu flamboyant »",
+    "resumen": "Patrick Haemers a été l’un des plus grands truands belges dans les années 80. Cette série se plonge dans l’intimité familiale de l’ennemi public n° 1.",
+    "medio": "Le Soir",
+    "fecha": "2026-11-30T00:00:00.000Z",
+    "url": "https://soirmag.lesoir.be/785690/article/2026-11-30/yohann-zimmer-incarne-patrick-haemers-dans-une-serie-decouvrir-sur-la-une-un"
+   },
+   {
+    "id": "48df5f2b4b20",
+    "tema": "País",
+    "titular": "75,000 visit Brussels Kanal Museum during non-stop opening weekend",
+    "resumen": "Kasia Redzisz, Queen Mathilde of Belgium, Yves Goldstein pictured during a royal visit to the Kanal-Centre Pompidou museum in Brussels on Thursday 26 November 2026. The museum for modern and ...",
+    "medio": "The Brussels Times",
+    "fecha": "2026-11-29T16:00:00.000Z",
+    "url": "https://www.brusselstimes.com/brussels/2429387/75000-visit-brussels-kanal-museum-during-non-stop-opening-weekend/"
+   }
+  ],
+  "marcas": [
+   {
+    "id": "c0bce6caaaea",
+    "tema": "Marcas globales",
+    "titular": "Lewis Hamilton reveals extent of Ferrari power deficit to Mercedes and Red Bull ahead of Abu Dhabi Grand Prix",
+    "resumen": "Ferrari had their most difficult weekend of the season in Qatar and Lewis Hamilton revealed the Scuderia have a big power deficit to overcome over the winter; watch the season-ending Abu Dhabi Grand ...",
+    "medio": "Sky Sports",
+    "fecha": "2026-11-30T22:14:00.000Z",
+    "url": "https://www.skysports.com/f1/news/13618363/lewis-hamilton-reveals-extent-of-ferrari-power-deficit-to-mercedes-and-red-bull-ahead-of-abu-dhabi-grand-prix"
+   },
+   {
+    "id": "b15344ca64f0",
+    "tema": "Marcas globales",
+    "titular": "Why Louis Vuitton Changed CEOs",
+    "resumen": "Damien Bertrand has been promoted to CEO of Louis Vuitton, while Pietro Beccari will remain chairman of Vuitton and CEO of LVMH Fashion Group. Both LVMH and its biggest unit are in uncharted waters as ...",
+    "medio": "Business of Fashion",
+    "fecha": "2026-11-30T16:00:00.000Z",
+    "url": "https://www.businessoffashion.com/articles/luxury/why-louis-vuitton-changed-ceos/"
+   },
+   {
+    "id": "6338b6af54aa",
+    "tema": "Marcas globales",
+    "titular": "How Adidas earned 468m interactions from a game it didn’t build",
+    "resumen": "Football Festival on Roblox engages Gen Z and Gen Alpha through immersive soccer gameplay, exclusive rewards, and 14 partner clubs, generating 51M+ visits and 468M+ brand interactions.",
+    "medio": "The Drum",
+    "fecha": "2026-11-30T14:00:00.000Z",
+    "url": "https://www.thedrum.com/awards-case-study/468m-adidas-interactions-came-from-a-game-adidas-didn-t-build"
+   },
+   {
+    "id": "8a27a6fac371",
+    "tema": "Marcas en España",
+    "titular": "Ana Peyró Llopis hace historia al convertirse en la primera jueza española del Tribunal Penal Internacional",
+    "resumen": "La jurista valenciana ha sido elegida en La Haya con 93 votos para un mandato de nueve años en la Corte ...",
+    "medio": "Marca",
+    "fecha": "2026-11-30T12:04:00.000Z",
+    "url": "https://www.marca.com/tiramillas/sociedad/2026/11/30/ana-peyro-llopis-historia-convertirse-primera-jueza-espanola-tribunal-penal-internacional.html"
+   },
+   {
+    "id": "02d71b4de6d8",
+    "tema": "Campañas y eventos",
+    "titular": "When Your Best Marketer Isn't Right for Your Biggest Brand",
+    "resumen": "Talent committees promote the marketers who grew small brands fast — but a $2 billion brand runs on margins and distribution more than passion.",
+    "medio": "Adweek",
+    "fecha": "2026-11-30T09:08:00.000Z",
+    "url": "https://www.adweek.com/brand-marketing/when-your-best-marketer-isnt-right-for-your-biggest-brand/"
+   },
+   {
+    "id": "e9d5847780da",
+    "tema": "Campañas y eventos",
+    "titular": "OpenAI on how the boundaries between marketing specialisms are blurring",
+    "resumen": "OpenAI’s Elke Karskens on how AI gives marketers greater freedom to explore new skills, exercise their judgement and focus on the work that matters.",
+    "medio": "Marketing Week",
+    "fecha": "2026-11-30T05:39:00.000Z",
+    "url": "https://www.marketingweek.com/openai-marketing-specialisms-blurring/"
+   },
+   {
+    "id": "88b0004bad96",
+    "tema": "Campañas y eventos",
+    "titular": "Lightspeed Ventures Unveils Retrofuturist Rebrand to Court Gen Z Founders",
+    "resumen": "The tactic aims to help the venture firm improve its brand awareness among younger demographics, marking a shift in its marketing strategy.",
+    "medio": "Adweek",
+    "fecha": "2026-11-30T05:00:00.000Z",
+    "url": "https://www.adweek.com/brand-marketing/lightspeed-ventures-retrofuturist-rebrand/"
+   },
+   {
+    "id": "f6a64ce84dd1",
+    "tema": "Marcas en España",
+    "titular": "Ignacio Mendoza, nuevo Head of Legal de Coca-Cola Europacific Partners Iberia",
+    "resumen": "Ignacio Mendoza Escobar ha sido nombrado Head of Legal de Coca-Cola Europacific Partners (CCEP) Iberia. Desde su nueva responsabilidad, Mendoza aporta toda esta experiencia previa a ...",
+    "medio": "El Confidencial",
+    "fecha": "2026-11-30T03:15:00.000Z",
+    "url": "https://www.elconfidencial.com/juridico/2026-11-30/ignacio-mendoza-nuevo-head-of-legal-de-coca-cola-europacific-partners-iberia_4475540/"
+   }
+  ],
+  "comunicacion": [
+   {
+    "id": "b6554a66be1e",
+    "tema": "Empresa",
+    "titular": "The Cost of Avoiding Difficult Conversations",
+    "resumen": "The most important conversations in your organization may be the ones nobody wants to have. In this HBR Executive Masterclass, Harvard Business School’s Christina Wing explains why leaders and ...",
+    "medio": "Harvard Business Review",
+    "fecha": "2026-11-30T05:25:00.000Z",
+    "url": "https://hbr.org/2026/11/what-goes-unsaid-could-undermine-your-leadership"
+   },
+   {
+    "id": "9c730bef5501",
+    "tema": "Empresa",
+    "titular": "Most CEOs Join the Board When They Step Down. That’s a Mistake.",
+    "resumen": "When Tim Cook handed Apple’s CEO job to John Ternus and stayed on as executive chair, he chose a path that many departing CEOs take. But even with a clearly defined role and good intentions, a former ...",
+    "medio": "Harvard Business Review",
+    "fecha": "2026-11-30T05:05:00.000Z",
+    "url": "https://hbr.org/2026/11/most-ceos-join-the-board-when-they-step-down-thats-a-mistake"
+   },
+   {
+    "id": "91b8147b7579",
+    "tema": "Empresa",
+    "titular": "6 Ways to Think Like an Enterprise Leader",
+    "resumen": "As you move into senior leadership, success starts to depend on how well your part of the company helps the whole organization succeed. That demands a broader perspective on decisions, priorities, and ...",
+    "medio": "Harvard Business Review",
+    "fecha": "2026-11-29T21:01:00.000Z",
+    "url": "https://hbr.org/tip/2026/11/6-ways-to-think-like-an-enterprise-leader"
+   },
+   {
+    "id": "3219cd95de0a",
+    "tema": "Medios",
+    "titular": "How BBC News reach and trust have evolved over the past decade",
+    "resumen": "How BBC News reach and trust have evolved over the past decade eduardo.suarez… Thu, 11/26/2026 - 12:55 Jim Egan Dr Craig T. Robertson The BBC is coming to the end of the penultimate year of its current 11-year Royal Charter , and a UK government White Paper…",
+    "medio": "Reuters Institute",
+    "fecha": "2026-11-26T12:55:05.000Z",
+    "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/BBC-reach-trust-2017-2026"
+   },
+   {
+    "id": "515057c7cd56",
+    "tema": "Comunicación",
+    "titular": "La marca España gana fuerza a pesar del contexto geopolítico",
+    "resumen": "La marca España vive un buen momento a nivel mundial a pesar del complicado contexto geopolítico. En medio de la guerra comercial Estados Unidos vs. China, y también contra algunos productos europeos ...",
+    "medio": "El Confidencial",
+    "fecha": "2026-11-30T21:00:00.000Z",
+    "url": "https://www.elconfidencial.com/empresas/2026-12-01/marcas-espanolas-competitividad-internacional-1hms-bra_4475695/"
+   },
+   {
+    "id": "76b49845123b",
+    "tema": "Comunicación",
+    "titular": "Fabricar la PLV ya no basta: qué empresas en España la producen, la almacenan y la envían a cada tienda",
+    "resumen": "30 DE NOVIEMBRE DE 2026 En España hay miles de imprentas capaces de fabricar un expositor o un vinilo de escaparate, pero muy pocas pueden además guardarlo, preparar el lote de cada tienda, enviarlo y, si hace falta, instalarlo. Para una marca con cientos de…",
+    "medio": "Top Comunicación",
+    "fecha": "2026-11-30T14:44:41.000Z",
+    "url": "https://www.topcomunicacion.com/fabricar-la-plv-ya-no-basta/"
+   },
+   {
+    "id": "56ad1cd68b88",
+    "tema": "Comunicación",
+    "titular": "Virginia Knörr, fundadora de VK Comunicación: “Una buena salud laboral es una buena salud personal, y viceversa”",
+    "resumen": "La fundadora de la consultora explica las decisiones que han marcado su forma de dirigir una empresa en la que gran mayoría de la plantilla son mujeres ...",
+    "medio": "elDiario.es",
+    "fecha": "2026-11-30T12:38:00.000Z",
+    "url": "https://www.eldiario.es/euskadi/referentes-en-femenino/virginia-knorr-fundadora-vk-comunicacion-buena-salud-laboral-buena-salud-personal-viceversa_128_13680652.html"
+   }
+  ]
+ }
+}
