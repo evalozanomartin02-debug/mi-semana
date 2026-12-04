@@ -1,17 +1,62 @@
 {
  "id": "2026-12-04",
  "titulo": "viernes, 4 de diciembre",
- "publicado": "2026-12-04T05:47:37.231Z",
+ "publicado": "2026-12-04T14:31:33.844Z",
  "secciones": {
   "mundo": [
    {
-    "id": "0f2320c02d8a",
+    "id": "2ce6a0fd11b4",
+    "tema": "Deporte",
+    "titular": "Verstappen lidera primeros entrenamientos del Gran Premio de Abu Dabi de F1",
+    "resumen": "El piloto neerlandés de Red Bull Max Verstappen lideró los primeros entrenamientos libres del Gran Premio de Abu Dabi de Fórmula 1, por delante de los dos Ferrari, este viernes en el circuito Yas Mari ...",
+    "medio": "RFI",
+    "fecha": "2026-12-04T04:39:00.000Z",
+    "url": "https://www.rfi.fr/es/m%C3%A1s-noticias/20261204-verstappen-lidera-primeros-entrenamientos-del-gran-premio-de-abu-dabi-de-f1"
+   },
+   {
+    "id": "5760d12fc799",
+    "tema": "Cine y series",
+    "titular": "Netflix resucita Camera Café, la serie que revolucionó Telecinco hace 18 años: nueva oficina, nuevos protagonistas y las miserias laborales de siempre",
+    "resumen": "Cuando Jesús Quesada y Julián Palacios se dedicaban a escaquearse del trabajo delante de una máquina de café, no existía WhatsApp, nadie sabía lo que era una reunión ...",
+    "medio": "El Mundo",
+    "fecha": "2026-12-04T04:27:00.000Z",
+    "url": "https://www.elmundo.es/television/2026/12/04/6b129face4d4d88a5a8b4585.html"
+   },
+   {
+    "id": "c59463154992",
+    "tema": "Cine y series",
+    "titular": "‘Excalibur’ regresa a la gran pantalla en Tenerife 45 años después de su estreno",
+    "resumen": "El festival Haciendo Historia ofrecerá el 19 de diciembre una proyección especial, un coloquio y una exposición de carteles cinematográficos ...",
+    "medio": "El Español",
+    "fecha": "2026-12-04T04:04:00.000Z",
+    "url": "https://diariodeavisos.elespanol.com/2026/12/excalibur-santa-cruz-tenerife-festival-haciendo-historia/"
+   },
+   {
+    "id": "03b4c897bdc8",
     "tema": "Premios",
-    "titular": "YouTube pagará 415 millones de dólares por retransmitir los Oscar durante cinco años",
-    "resumen": "La plataforma de videos YouTube pagará 415 millones de dólares a la Academia de Artes y Ciencias Cinematográficas de Hollywood por retransmitir la ceremonia de los premios Oscar desde 2029 hasta 2033, ...",
-    "medio": "RTVE",
-    "fecha": "2026-12-03T19:28:00.000Z",
-    "url": "https://www.rtve.es/noticias/20261204/youtube-pagara-415-millones-dolares-retransmitir-oscar/17344017.shtml"
+    "titular": "YouTube arrebata los Oscar a la televisión: 415 millones de dólares para emitir la gala ante 2.000 millones de personas",
+    "resumen": "La Academia de Hollywood firma un acuerdo millonario con YouTube hasta 2033 y apuesta por una audiencia global con retransmisiones, entrevistas y contenidos exclusivos en varios idiomas.",
+    "medio": "20minutos",
+    "fecha": "2026-12-04T02:48:00.000Z",
+    "url": "https://www.20minutos.es/cinemania/noticias/youtube-oscar-415-millones-gala-2000-millones-personas_7069655_0.html"
+   },
+   {
+    "id": "050259d6a7b9",
+    "tema": "Premios",
+    "titular": "Las dudas sobre el futuro de Dembélé como extremo: \"Debe aprender a gestionarse\"",
+    "resumen": "Capacidades atléticas, ganas, evolución de su juego... ¿Puede Ousmane Dembélé seguir siendo un extremo de alto rendimiento en el PSG?",
+    "medio": "Marca",
+    "fecha": "2026-12-04T01:22:00.000Z",
+    "url": "https://www.marca.com/futbol/liga-francesa/2026/12/04/dudas-sobre-futuro-dembele-llegan-extremo-fragil.html"
+   },
+   {
+    "id": "5639585dec2c",
+    "tema": "Deporte",
+    "titular": "Norris fastest in Abu Dhabi Grand Prix second practice",
+    "resumen": "Follow live text updates and listen to BBC Radio 5 Sports Extra commentary of second practice for the Abu Dhabi Grand Prix.",
+    "medio": "BBC",
+    "fecha": "2026-12-04T00:17:00.000Z",
+    "url": "https://www.bbc.com/sport/formula1/live/cj408npklgkt?page=4"
    },
    {
     "id": "0343d02c4b07",
@@ -19,100 +64,64 @@
     "titular": "Luis Miguel estrena canción hoy jueves 3 de diciembre: El Sol lanza su nuevo tema rumbo, ¿con nuevo álbum?",
     "resumen": "Música. Bruno Mars CDMX 2026: Calendario de conciertos, horarios y boletos de último minuto para el Estadio GNP Seguros Música. Backstreet Boys anuncia conciertos en México en 2027: “Chavos, vamos otr ...",
     "medio": "Marca",
-    "fecha": "2026-12-03T16:00:00.000Z",
+    "fecha": "2026-12-03T16:05:00.000Z",
     "url": "https://www.marca.com/mx/trending/musica/2026/12/04/luis-miguel-estrena-cancion-hoy-jueves-3-diciembre-sol-lanza-nuevo-tema-rumbo-nuevo-album.html"
    },
    {
-    "id": "fc0dc860fb65",
+    "id": "c14acbf0b698",
     "tema": "Deporte",
-    "titular": "Deporte hoy en TV: LaLiga EA Sports, Liga Endesa, Fórmula 1 y todo lo que no te puedes perder este fin de semana",
-    "resumen": "Agenda completa polideportiva del viernes 4 al domingo 6 de diciembre, con el Gran Premio de Abu Dabi de Fórmula 1, LaLiga EA Sports y mucho más. En el campeonato ...",
-    "medio": "Mundo Deportivo",
-    "fecha": "2026-12-03T15:44:00.000Z",
-    "url": "https://www.mundodeportivo.com/horarios/20261204/1004258999/deporte-hoy-tv-laliga-ea-sports-liga-endesa-formula-1-no-te-puedes-perder-semana.html"
-   },
-   {
-    "id": "9e0da92fb7c8",
-    "tema": "Premios",
-    "titular": "Jonathan David ha sido nominado al Bidón de Oro",
-    "resumen": "Hace unos días, Kang-in Lee ganaba el Balón de Oro asiático. El segundo que gana el coreano, pero no es el único Balón de Oro que hay en el vestuario del Atlético ...",
-    "medio": "Mundo Deportivo",
-    "fecha": "2026-12-03T11:43:00.000Z",
-    "url": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261203/1004258916/jonathan-david-sido-nominado-bidon-oro.html"
-   },
-   {
-    "id": "1114be58faf5",
-    "tema": "Premios",
-    "titular": "Jordi Ramos: «La participación de España en Eurovisión en 2028 la daría por segura»",
-    "resumen": "El periodista de RAC1 especializado en Eurovisión considera que un Gobierno de PP y Vox facilitaría el regreso de RTVE al festival, aunque advierte de los obstáculos legales y de los ajustados plazos ...",
-    "medio": "La Vanguardia",
-    "fecha": "2026-12-03T11:43:00.000Z",
-    "url": "https://www.lavanguardia.com/videos/claves-del-dia/20261203/11700293/jordi-ramos-participacion-espana-eurovision-2028-daria-segura.html"
-   },
-   {
-    "id": "281b9ee1bbff",
-    "tema": "Deporte",
-    "titular": "El Tour se 'inventa' un premio: ¿guiño a Seixas o antesala de un nuevo maillot?",
-    "resumen": "La organización de la 'Grande Boucle' reconocerá desde 2027 al mejor ciclista francés de cada etapa, tanto en categoría masculina como femenina ...",
-    "medio": "Marca",
-    "fecha": "2026-12-03T11:29:00.000Z",
-    "url": "https://www.marca.com/ciclismo/2026/12/03/tour-inventa-premio-guino-seixas-antesala-nuevo-maillot.html"
-   },
-   {
-    "id": "ca498962914d",
-    "tema": "Deporte",
-    "titular": "Los Kings, el peor equipo de la NBA, despiden al entrenador Doug Christie",
-    "resumen": "Los Kings han despedido a Doug Christie después de que el equipo firmara un aterrador inicio de 2-19, el peor de la NBA. Es el segundo entrenador que cae en la última semana tras la destitución de ...",
-    "medio": "Marca",
-    "fecha": "2026-12-03T10:48:00.000Z",
-    "url": "https://www.marca.com/baloncesto/nba/2026/12/03/kings-peor-equipo-nba-despiden-entrenador-doug-christie.html"
-   },
-   {
-    "id": "5530139dd2e1",
-    "tema": "Personalidades",
-    "titular": "Muere a los 65 años Kenneth 'Chi' McBride, actor en 'Hawai 5-0'. ‘Yo, robot’, ‘Dr. House’",
-    "resumen": "El intérprete consolidó una prolífica trayectoria cinematográfica y televisiva participando en producciones como Yo, Robot y la exitosa serie de televisión titulada Pushing Daisies ...",
-    "medio": "El Periódico",
-    "fecha": "2026-12-03T08:24:00.000Z",
-    "url": "https://www.elperiodico.com/es/gente/20261203/muere-actor-kenneth-chi-mcbride-yo-robot-house-137130460"
+    "titular": "MotoGP's new technical regulations make stunning debut in Valencia",
+    "resumen": "The new era of MotoGP has officially begun, with the new bikes taking to the track for their first 2027 test in Valencia on Tuesday – and the close timesheets give fans lots to get excited about.",
+    "medio": "MotoGP",
+    "fecha": "2026-12-03T16:00:00.000Z",
+    "url": "https://www.motogp.com/en/news/2026/12/04/motogps-new-technical-regulations-make-stunning-debut-in-valencia/1269958"
    }
   ],
   "espana": [
    {
-    "id": "39e99cfcb6b9",
+    "id": "ee7a1aac868d",
     "tema": "Deporte",
-    "titular": "Marc Márquez y su última fiesta de campeones con sus amigos de 59 títulos",
-    "resumen": "Por eso, Marc está encantado de ver la Gala de la FIM y cenar con Bou y García, y con sus respectivas parejas. Si el leridano se quedó en 10; Toni lleva ya 40 y Josep, 9. En total, 59. Será su última cena de campeones juntos.",
-    "medio": "Marca",
-    "fecha": "2026-12-03T21:17:00.000Z",
-    "url": "https://www.marca.com/motor/motogp/2026/12/04/marc-marquez-ultima-fiesta-campeones-amigos-59-titulos.html"
-   },
-   {
-    "id": "07af3498b0d7",
-    "tema": "Deporte",
-    "titular": "FC Barcelona hoy: LaLiga EA Sports, Champions de fútbol sala, Liga Asobal y Segunda RFEF",
-    "resumen": "Este fin de semana del viernes 4 al domingo 6 de diciembre se juega el Barcelona - Celta de Vigo de LaLiga EA Sports. Además, se jugará el Barça de fútbol sala - ...",
+    "titular": "Gemma Pinto, novia de Marc Márquez, 29 años: \"Sigo a rajatabla su dieta. Es muy básica, todo es proteína y a la plancha que acompañamos de legumbres, patata, ensalada o ...",
+    "resumen": "Marc Márquez ya es leyenda del deporte mundial. Su carrera le coloca como uno de los mejores pilotos de motociclismo de toda la historia, y en los últimos días vivió ...",
     "medio": "Mundo Deportivo",
-    "fecha": "2026-12-03T14:17:00.000Z",
-    "url": "https://www.mundodeportivo.com/horarios/20261203/1004258711/fc-barcelona-hoy-laliga-ea-sports-champions-futbol-sala-liga-asobal-segunda-rfef.html"
+    "fecha": "2026-12-04T05:31:00.000Z",
+    "url": "https://www.mundodeportivo.com/running/20261204/1004258844/gemma-pinto-novia-marc-marquez-29-anos-sigo-rajatabla-dieta-basica-proteina-plancha-acompanamos-legumbres-patata-ensalada-boniato-rtn-dct.html"
    },
    {
-    "id": "7656dd8e9c39",
+    "id": "c6455b01c696",
     "tema": "Música",
-    "titular": "Carín León desembarca en Madrid con su festival La Cura Fest, que reunirá a Morat, Taburete y Grupo Frontera",
-    "resumen": "La llegada del festival a Madrid supone un nuevo paso en la trayectoria internacional de Carín León, que el pasado septiembre se convirtió en el primer artista hispanohablante en protagonizar una ...",
-    "medio": "Europa Press",
-    "fecha": "2026-12-03T11:01:00.000Z",
-    "url": "https://www.europapress.es/cultura/musica-00129/noticia-carin-leon-desembarca-madrid-festival-cura-fest-reunira-morat-taburete-grupo-frontera-20261203190150.html"
+    "titular": "Degusta Fest Armilla suma a The Waterboys, Son Volt, Los Zigarros y The Molotovs a su cuidada propuesta de música y gastronomía",
+    "resumen": "El festival, que se celebrará los días 4 y 5 de junio en Fermasa, apuesta por una selección musical que cruza escenas y generaciones y una propuesta gastronómica basada en la calidad y la diversidad | ...",
+    "medio": "Cadena SER",
+    "fecha": "2026-12-04T03:23:00.000Z",
+    "url": "https://cadenaser.com/andalucia/2026/12/04/degusta-fest-armilla-suma-a-the-waterboys-son-volt-los-zigarros-y-the-molotovs-a-su-cuidada-propuesta-de-musica-y-gastronomia-radio-granada/"
    },
    {
-    "id": "bc5bba037bad",
+    "id": "ddfd4645e5f6",
     "tema": "Deporte",
-    "titular": "Alcaraz, Jódar y Davidovich, entre los destacados del 2026 con Sinner y Zverev",
-    "resumen": "Carlos Alcaraz, Rafael Jódar y Alejandro Davidovich figuran entre los jugadores más destacados del 2026, en diversas categorías establecidas por la ATP, al igual que ...",
+    "titular": "La Liga Endesa rompe el marcador",
+    "resumen": "La ACB es la competición de Europa más anotadora (92,5 puntos) con el Breogán (105,4) como líder de las grandes ligas.",
+    "medio": "AS",
+    "fecha": "2026-12-04T03:23:00.000Z",
+    "url": "https://as.com/baloncesto/acb/la-liga-endesa-rompe-el-marcador-f202612-n/"
+   },
+   {
+    "id": "cb5a1eefd218",
+    "tema": "Deporte",
+    "titular": "Max Verstappen empieza fuerte ante Ferrari; Sainz, 11º en una sesión sin Fernando Alonso",
+    "resumen": "Cuando Max Verstappen empieza bien un fin de semana, arriba en los Libres 1, es sinónimo de que estará en la batalla. Y en el GP de Abu Dhabi de F1, el neerlandés ...",
     "medio": "Mundo Deportivo",
-    "fecha": "2026-12-03T09:05:00.000Z",
-    "url": "https://www.mundodeportivo.com/tenis/20261203/1004258875/alcaraz-jodar-davidovich-destacados-2026-sinner-zverev.html"
+    "fecha": "2026-12-04T03:10:00.000Z",
+    "url": "https://www.mundodeportivo.com/motor/f1/20261204/1004259104/max-verstappen-empieza-fuerte-ferrari-sainz-11o-sesion-fernando-alonso.html"
+   },
+   {
+    "id": "4089b7deff13",
+    "tema": "Música",
+    "titular": "Lavándose los dientes, con rulos y vestida del Barça: el peculiar mensaje de Rosalía para agradecer el apoyo a sus fans en Spotify",
+    "resumen": "Con una broma sobre 'La perla' y su nominación a los Grammy por 'Lux', Rosalía cierra un 2026 marcado por el éxito de su último disco y su gira.",
+    "medio": "20minutos",
+    "fecha": "2026-12-04T02:30:00.000Z",
+    "url": "https://www.20minutos.es/gente/lavandose-los-dientes-con-rulos-vestida-barca-peculiar-mensaje-rosalia-para-agradecer-apoyo-sus-fans-spotify_7069690_0.html"
    },
    {
     "id": "e369005b6282",
@@ -122,15 +131,6 @@
     "medio": "El Español",
     "fecha": "2026-12-03T08:34:00.000Z",
     "url": "https://www.elespanol.com/eldigitalcastillalamancha/cultura/20261203/moda-leire-martinez-alcala-norte-encabezaran-cartel-festial-alcazar-san-juan/1003744482948_0.html"
-   },
-   {
-    "id": "645c6c60ac84",
-    "tema": "Música",
-    "titular": "Rels B anuncia su regreso a Barcelona en 2027 con un concierto en el Palau Sant Jordi dentro de su gira mundial",
-    "resumen": "La cita de la capital será una de las tres oportunidades para ver al artista en directo en España dentro de esta gira internacional, que confirma su proyección más allá del mercado nacional Otras noti ...",
-    "medio": "El Español",
-    "fecha": "2026-12-03T05:40:00.000Z",
-    "url": "https://metropoliabierta.elespanol.com/vivir-en-barcelona/20261203/rels-anuncia-regreso-barcelona-concierto-palau-sant-jordi-dentro-gira-mundial/1003742817435_0.html"
    },
    {
     "id": "5cae8f3776e8",
@@ -153,6 +153,33 @@
   ],
   "belgica": [
    {
+    "id": "05f88033300b",
+    "tema": "País",
+    "titular": "3 spectacles et événements magiques à découvrir cet hiver en Wallonie",
+    "resumen": "Pendant plus d’un mois, Dinant s’illumine complètement à l’approche des fêtes. Depuis le 28 novembre, la Fille ...",
+    "medio": "RTBF",
+    "fecha": "2026-12-04T06:02:00.000Z",
+    "url": "https://www.rtbf.be/article/3-spectacles-et-evenements-magiques-a-decouvrir-cet-hiver-en-wallonie-11825266"
+   },
+   {
+    "id": "a1c0b0f806f2",
+    "tema": "Arte y libros",
+    "titular": "Que faire ce week-end pour se réchauffer ?",
+    "resumen": "Cet hiver encore, Bruxelles s’illumine et vous invite à vivre la magie de Noël à travers son fameux marché de Noël avec 257 chalets, la patinoire, la grande roue, le mapping vidéo et plein d’autres ...",
+    "medio": "Le Soir",
+    "fecha": "2026-12-04T06:00:00.000Z",
+    "url": "https://soirmag.lesoir.be/786659/article/2026-12-04/que-faire-ce-week-end-pour-se-rechauffer"
+   },
+   {
+    "id": "b3b165a3518d",
+    "tema": "Deporte",
+    "titular": "Deux titres mais aussi une tentative de putsch : voici comment Anderlecht a réagi à ses éliminations au premier tour de la Coupe de Belgique",
+    "resumen": "Anderlecht a un week-end de libre vu son élimination au premier tour de la Coupe de Belgique : les cinq humiliations précédentes ont eu un effet ...",
+    "medio": "DH",
+    "fecha": "2026-12-04T00:58:00.000Z",
+    "url": "https://www.dhnet.be/sports/football/division-1a/anderlecht/2026/12/04/deux-titres-mais-aussi-une-tentative-de-putsch-voici-comment-anderlecht-a-reagi-a-ses-eliminations-au-premier-tour-de-la-coupe-de-belgique-IU7MQ5INOVDUJKSKKHTQ56IPBA/"
+   },
+   {
     "id": "f8ee83f3c00d",
     "tema": "País",
     "titular": "What to do in Brussels this weekend: 4 - 6 December",
@@ -162,13 +189,13 @@
     "url": "https://www.brusselstimes.com/what-s-on/2431542/what-to-do-in-brussels-this-weekend-4-6-december/"
    },
    {
-    "id": "543ff732ba89",
+    "id": "5f8ac3137f2e",
     "tema": "País",
     "titular": "Double Santa: Why Belgium celebrates Christmas twice",
     "resumen": "Belgium has multiple governments, three official languages and a talent for making simple arrangements gloriously complicated. So perhaps it was inevitable that, when it came to Christmas, one Santa ...",
     "medio": "The Brussels Times",
     "fecha": "2026-12-03T16:00:00.000Z",
-    "url": "https://www.brusselstimes.com/news/magazine/2434341/double-santa-why-belgium-celebrates-christmas-twice/"
+    "url": "https://www.brusselstimes.com/magazine/2434341/double-santa-why-belgium-celebrates-christmas-twice"
    },
    {
     "id": "8eb5a1a95644",
@@ -180,15 +207,6 @@
     "url": "https://www.rtbf.be/article/l-union-saint-gilloise-s-en-sort-toujours-bien-en-pro-league-et-ce-sont-les-chiffres-qui-le-disent-11825009"
    },
    {
-    "id": "f356bb8e25dd",
-    "tema": "País",
-    "titular": "Bruxelles : quels sont les défis du nouveau patron de la Stib, Bernard Belvaux ?",
-    "resumen": "Bernard Belvaux va succéder à Brieuc de Meeûs à la tête de la Stib dès le 1er février 2027. L’ancien patron d’Alstom Benelux devra composer avec un budget resserré pour les prochaines années. Voici le ...",
-    "medio": "Le Soir",
-    "fecha": "2026-12-03T08:52:00.000Z",
-    "url": "https://www.lesoir.be/786467/article/2026-12-03/bruxelles-quels-sont-les-defis-du-nouveau-patron-de-la-stib-bernard-belvaux"
-   },
-   {
     "id": "5e9a8bf079be",
     "tema": "Música",
     "titular": "Bergs, Collignon, Blockx... La raquette belge a la cote, qui sponsorise nos tennismen belges ?",
@@ -198,34 +216,61 @@
     "url": "https://www.lalibre.be/sports/tennis/2026/12/03/bergs-collignon-blockx-la-raquette-belge-a-la-cote-qui-sponsorise-nos-tennismen-belges-4MBVCXM2XFG4XBYAEBIF65XOCE/"
    },
    {
-    "id": "436a6deafd0c",
-    "tema": "Premios",
-    "titular": "Clémentine Mélois, finaliste du Goncourt : \"Le jour de la remise du prix, j'étais en prison\"",
-    "resumen": "La vocation de Clémentine Mélois ne date pas d'hier et deux archives en attestent. D'abord, une photo d'elle, à neuf ans, entourée de 365 ouvrages reçus en cadeau pour avoir ...",
-    "medio": "La Libre",
-    "fecha": "2026-12-03T00:51:00.000Z",
-    "url": "https://www.lalibre.be/culture/livres-bd/2026/12/03/clementine-melois-finaliste-du-goncourt-le-jour-de-la-remise-du-prix-jetais-en-prison-YKPTCKTZTBDYRBD2CC6Y6OFEXQ/"
-   },
-   {
-    "id": "c7bd0d4d2539",
-    "tema": "Arte y libros",
-    "titular": "Que faire ce week-end en Belgique ? Notre agenda des 5 et 6 décembre",
-    "resumen": "On fait quoi ce week-end ? Le Vif Weekend vous donne des idées pour passer du bon temps, à Bruxelles et en Wallonie. Bon amusement !",
-    "medio": "Le Vif",
-    "fecha": "2026-12-02T16:00:00.000Z",
-    "url": "https://weekend.levif.be/voyage/belgique-alentours/agenda-week-end-3/"
-   },
-   {
-    "id": "d7c962b75d92",
+    "id": "4a65353490ee",
     "tema": "Deporte",
-    "titular": "Jupiler Pro League - Anderlecht enregistre une perte de 13,7 millions d'euros sur la saison 2025-2026",
-    "resumen": "Le RSC Anderlecht a enregistré une perte de 13,7 millions d'euros sur la saison 2025-2026, a communiqué le club mercredi après l'approbation des ...",
-    "medio": "DH",
-    "fecha": "2026-12-02T07:05:00.000Z",
-    "url": "https://www.dhnet.be/dernieres-depeches/2026/12/02/jupiler-pro-league-anderlecht-enregistre-une-perte-de-137-millions-deuros-sur-la-saison-2025-2026-MOZQAV7VWZD77EEQBIWGOUB2V4/"
+    "titular": "Axel Witsel déplore le \"mi-temps\" pris par Thibaut Courtois chez les Diables Rouges : \"Je ne suis pas pour ce genre de plan\"",
+    "resumen": "D'ordinaire plutôt discret dans les médias, Axel Witsel a accordé un long entretien à nos confrères de DAZN. Il ...",
+    "medio": "RTBF",
+    "fecha": "2026-12-02T06:34:00.000Z",
+    "url": "https://www.rtbf.be/article/axel-witsel-deplore-le-mi-temps-pris-par-thibaut-courtois-chez-les-diables-rouges-je-ne-suis-pas-pour-ce-genre-de-plan-11824290"
    }
   ],
   "marcas": [
+   {
+    "id": "9d73b35b0a87",
+    "tema": "Campañas y eventos",
+    "titular": "\"La inclusión no es fácil... es mejor\", así es la nueva campaña de sensibilización del Grupo Social ONCE",
+    "resumen": "Recorre cinco historias reales en las que la discapacidad llega a la familia, al empleo, a la educación o al ocio… y transforma la realidad | Cadena SER ...",
+    "medio": "Cadena SER",
+    "fecha": "2026-12-04T04:24:00.000Z",
+    "url": "https://cadenaser.com/nacional/2026/12/04/la-inclusion-no-es-facil-es-mejor-asi-es-la-nueva-campana-de-sensibilizacion-del-grupo-social-once-cadena-ser/"
+   },
+   {
+    "id": "8fea0b114b45",
+    "tema": "Marcas en España",
+    "titular": "Mercadona confirma el origen de los limones que vende este año en sus supermercados",
+    "resumen": "La compañía valenciana aclara la procedencia de estos cítricos cuya temporada nacional finaliza a comienzos de verano",
+    "medio": "ABC",
+    "fecha": "2026-12-04T03:56:00.000Z",
+    "url": "https://www.abc.es/espana/comunidad-valenciana/mercadona-confirma-origen-limones-vende-ano-supermercados-20261204065030-nt.html"
+   },
+   {
+    "id": "cde721faeb59",
+    "tema": "Marcas globales",
+    "titular": "Lvmh Moet Hennessy Louis Vuitton SE",
+    "resumen": "All markets data located on FT.com is subject to the FT Terms & Conditions All content on FT.com is for your general information and use only and is not intended to address your particular ...",
+    "medio": "Financial Times",
+    "fecha": "2026-12-04T00:56:00.000Z",
+    "url": "https://markets.ft.com/data/equities/tearsheet/summary?s=MOH0:FRA"
+   },
+   {
+    "id": "e5ed1d0b8979",
+    "tema": "Campañas y eventos",
+    "titular": "Don’t just make a joke that lands in B2B, make it travel",
+    "resumen": "B2B buying rarely falls to just one person, so don’t treat humour as a private interaction with just one individual.",
+    "medio": "Marketing Week",
+    "fecha": "2026-12-03T23:25:00.000Z",
+    "url": "https://www.marketingweek.com/joke-b2b-travel/"
+   },
+   {
+    "id": "dc65bc02e876",
+    "tema": "Campañas y eventos",
+    "titular": "Tesco pulls ahead on Christmas ad recognition as M&S remains public favourite",
+    "resumen": "Tesco’s ad starring Roisin Conaty and Anna Maxwell Martin leads on visibility, while McDonald’s Home Alone-inspired ad is the most persuasive, data finds.",
+    "medio": "Marketing Week",
+    "fecha": "2026-12-03T22:49:00.000Z",
+    "url": "https://www.marketingweek.com/tesco-christmas-ad-recognition/"
+   },
    {
     "id": "b507e433e615",
     "tema": "Marcas globales",
@@ -234,24 +279,6 @@
     "medio": "The New York Times",
     "fecha": "2026-12-03T21:30:00.000Z",
     "url": "https://www.nytimes.com/athletic/7750966/2026/12/04/adidas-super-shoe-marathon-running/"
-   },
-   {
-    "id": "e18253a9e10b",
-    "tema": "Marcas en España",
-    "titular": "Brillo, hidratación y nuevo packaging: Mercadona renueva sus cuatro gamas de labiales por dentro y por fuera",
-    "resumen": "La renovada Barra Mate combina alta pigmentación y aplicación cremosa y envolvente. Esto se traduce en un color intenso de una sola pasada y un acabado aterciopelado. Su fórmula incorpora aceite de semilla de frambuesa y la paleta reúne ocho tonalidades:…",
-    "medio": "20minutos",
-    "fecha": "2026-12-03T21:00:00.000Z",
-    "url": "https://www.20minutos.es/bc/brillo-hidratacion-nuevo-packaging-mercadona-renueva-sus-cuatro-gamas-labiales-por-dentro-por-fuera_7063767_5.html"
-   },
-   {
-    "id": "19027fc4d32b",
-    "tema": "Marcas en España",
-    "titular": "Inditex adjudicará a grupos logísticos la operativa de sus mega almacenes de Sagunto",
-    "resumen": "La compañía textil maneja en torno a media docena de candidatos para los dos centros de distribución que levanta en la localidad valenciana ...",
-    "medio": "Cinco Días",
-    "fecha": "2026-12-03T16:00:00.000Z",
-    "url": "https://cincodias.elpais.com/companias/2026-12-04/inditex-adjudicara-a-grupos-logisticos-la-operativa-de-sus-mega-almacenes-de-sagunto.html"
    },
    {
     "id": "d09fd58ddc11",
@@ -263,43 +290,34 @@
     "url": "https://www.elmundo.es/yodona/moda/2026/12/04/6b11609ae9cf4a1b538b45ac.html"
    },
    {
-    "id": "05f445de7185",
-    "tema": "Campañas y eventos",
-    "titular": "Why the Best Brand Partnerships Earn Relevance, Not Just Reach",
-    "resumen": "Partnerships are stronger when the content reflects something the brand already stands for, helping strengthen its connection with audiences. This requires closer collaboration between agencies, ...",
-    "medio": "Adweek",
-    "fecha": "2026-12-03T12:46:00.000Z",
-    "url": "https://www.adweek.com/sponsored/why-the-best-brand-partnerships-earn-relevance-not-just-reach/"
-   },
-   {
-    "id": "cb2ce000b605",
-    "tema": "Campañas y eventos",
-    "titular": "Quince, Listerine, and Snap's Specs Will Make Their Super Bowl Debuts",
-    "resumen": "In a press conference at Disney’s New York headquarters on Dec. 1, the ESPN parent company named Quince, Listerine, and Snap’s augmented reality glasses, Specs, as three of its first-time Super Bowl ...",
-    "medio": "Adweek",
-    "fecha": "2026-12-03T11:07:00.000Z",
-    "url": "https://www.adweek.com/brand-marketing/quince-listerine-snap-specs-super-bowl-ads/"
-   },
-   {
-    "id": "fa367c4e6d9c",
-    "tema": "Marcas globales",
-    "titular": "‘Kennedy’: Netflix Series About Iconic American Family Sets Release Date, Drops First Look Photos",
-    "resumen": "Kennedy,” Netflix‘s upcoming drama series about the Kennedy family, has set its official release date. The series will debut its first eight-episode season on March 25, 2027, at the streamer. Netflix ...",
-    "medio": "Variety",
-    "fecha": "2026-12-03T10:15:00.000Z",
-    "url": "https://variety.com/2026/tv/news/kennedy-netflix-series-release-date-first-look-photos-1236964607/"
-   },
-   {
-    "id": "2e1f65927bba",
-    "tema": "Campañas y eventos",
-    "titular": "Why ‘Know Me, Show Me’ Is Thorne’s Brand Rule ft. Mary Beech",
-    "resumen": "Mary Beech has a simple view on marketing leadership: Your title matters less than what you actually own. In this episode of Marketing Vanguard, Jenny Rooney sits down with Mary, chief growth officer ...",
-    "medio": "Adweek",
-    "fecha": "2026-12-03T08:30:00.000Z",
-    "url": "https://www.adweek.com/brand-marketing/why-know-me-show-me-is-thornes-brand-rule-ft-mary-beech/"
+    "id": "355752207861",
+    "tema": "Marcas en España",
+    "titular": "El ‘hub’ de innovación de Repsol, Iberia y ArcelorMittal valida cinco tecnologías para descarbonizar la industria",
+    "resumen": "Los proyectos, desarrollados por ‘start-ups’ y centros tecnológicos, superan ensayos piloto en plantas reales dentro del programa de All4Zero ...",
+    "medio": "Cinco Días",
+    "fecha": "2026-12-03T05:09:00.000Z",
+    "url": "https://cincodias.elpais.com/companias/2026-12-03/el-hub-de-innovacion-de-repsol-iberia-y-arcelormittal-valida-cinco-tecnologias-para-descarbonizar-la-industria.html"
    }
   ],
   "comunicacion": [
+   {
+    "id": "8d6b43528312",
+    "tema": "Empresa",
+    "titular": "Help Leaders See the Bigger Picture",
+    "resumen": "Find new ideas and classic advice on strategy, innovation and leadership, for global leaders from the world's best business and management experts.",
+    "medio": "Harvard Business Review",
+    "fecha": "2026-12-04T02:00:00.000Z",
+    "url": "https://hbr.org/?term=dollar+chain+brief"
+   },
+   {
+    "id": "2b469311aba9",
+    "tema": "Empresa",
+    "titular": "Why Skills Determine Who Controls AI in Financial Services",
+    "resumen": "Skills offer one answer. A “skill” is a reusable set of instructions that encodes the data sources, methodology, and standards for a defined task, making that knowledge available to an AI agent when ...",
+    "medio": "Harvard Business Review",
+    "fecha": "2026-12-03T07:37:00.000Z",
+    "url": "https://hbr.org/sponsored/2026/12/why-skills-determine-who-controls-ai-in-financial-services"
+   },
    {
     "id": "e9c9cbf65d38",
     "tema": "Empresa",
@@ -310,49 +328,31 @@
     "url": "https://hbr.org/2026/12/research-how-companies-are-organizing-work-around-agents"
    },
    {
-    "id": "c953acc0d40d",
-    "tema": "Empresa",
-    "titular": "What Warren Buffett Taught Us About Management",
-    "resumen": "Six articles from the HBR archive that explore his unique approach to leadership, investing for the long term, and writing to shareholders in plain English. Sign up for HBR Executive Agenda - for ...",
-    "medio": "Harvard Business Review",
-    "fecha": "2026-12-03T04:43:00.000Z",
-    "url": "https://wp.hbr.org/2026/11/the-10-most-popular-hbr-articles-of-november-2026?ab=HP-latest-6"
-   },
-   {
-    "id": "5ec0946484c5",
-    "tema": "Empresa",
-    "titular": "Innovation Summit 2026: HCLTech’s C Vijayakumar on Pivoting for the AI Era",
-    "resumen": "A conversation with the leader of a multinational tech firm about how AI systems can enable companies to do more with less. In this special bonus episode, recorded live at HBR’s Innovation Summit, C ...",
-    "medio": "Harvard Business Review",
-    "fecha": "2026-12-03T03:05:00.000Z",
-    "url": "https://hbr.org/podcast/2026/12/innovation-summit-2026-hcltechs-c-vijayakumar-on-pivoting-for-the-ai-era"
-   },
-   {
-    "id": "c555ad796d10",
+    "id": "1777f5966546",
     "tema": "Comunicación",
-    "titular": "Imagina convierte la tendencia ‘Matcha Girl’ en una experiencia de marca internacional para Tea Shop",
-    "resumen": "POR REDACCIÓN, 3 DE DICIEMBRE DE 2026 Imagina ha liderado la estrategia y la gestión en redes sociales de Matcha Experience, la campaña con la que Tea Shop ha trasladado la tendencia “Matcha Girl” del entorno digital al punto de venta, conectando el universo…",
+    "titular": "¿Qué hace que una marca siga siendo elegida?",
+    "resumen": "POR REDACCIÓN, 4 DE DICIEMBRE DE 2026 Premio Cinco Estrellas ha organizado la primera edición de sus Charlas Cinco Estrellas, una mesa redonda protagonizada por expertos en marca y experiencia de consumidor. La conversación se formó alrededor de la pregunta:…",
     "medio": "Top Comunicación",
-    "fecha": "2026-12-03T12:10:58.000Z",
-    "url": "https://www.topcomunicacion.com/imagina-matcha-girl-tea-shop/"
+    "fecha": "2026-12-04T12:32:48.000Z",
+    "url": "https://www.topcomunicacion.com/que-hace-que-una-marca-siga-siendo-elegida/"
    },
    {
-    "id": "9ce465d98fea",
+    "id": "0358a7b15e4b",
     "tema": "Comunicación",
-    "titular": "Los Internal Comms Awards amplían el plazo de presentación de candidaturas hasta el 11 de diciembre",
-    "resumen": "POR REDACCIÓN, 3 DE DICIEMBRE DE 2026 Los Internal Comms Awards amplían el plazo de presentación de candidaturas para su tercera edición hasta el viernes 11 de diciembre de 2026 a las 15:00 h. Los premios reconocen la innovación y las buenas prácticas en…",
+    "titular": "Turismo de Islas Canarias lleva uno de los mejores cielos del mundo a Roblox",
+    "resumen": "POR REDACCIÓN, 4 DE DICIEMBRE DE 2026 Turismo de Islas Canarias da un nuevo paso en su estrategia de innovación con el lanzamiento de La Palma Star Island, una experiencia digital interactiva en Roblox que traslada al universo del gaming uno de los grandes…",
     "medio": "Top Comunicación",
-    "fecha": "2026-12-03T12:09:01.000Z",
-    "url": "https://www.topcomunicacion.com/los-internal-comms-awards/"
+    "fecha": "2026-12-04T12:12:57.000Z",
+    "url": "https://www.topcomunicacion.com/turismo-de-islas-canarias-lleva-uno-de-los-mejores-cielos-del-mundo-a-roblox/"
    },
    {
-    "id": "4017a083daed",
+    "id": "83b54c3d2355",
     "tema": "Comunicación",
-    "titular": "Algunas tendencias que marcarán la comunicación en 2027",
-    "resumen": "POR REDACCIÓN, 3 DE DICIEMBRE DE 2026 Karmina, Utopiq y Criterio han publicado el informe 27 tendencias en comunicación 2027, que recoge perspectivas y reflexiones de profesionales de diferentes disciplinas de la comunicación, la creatividad y las marcas para…",
+    "titular": "Hispanitas transforma los residuos del calzado en un parque infantil inclusivo en Petrer",
+    "resumen": "POR REDACCIÓN, 4 DE DICIEMBRE DE 2026 Hispanitas pone en marcha el proyecto RESIDUO CERO, una iniciativa que busca cerrar el ciclo de nuestra producción transformando los residuos generados en nuestras fábricas en algo con nuevo propósito: un espacio de juego…",
     "medio": "Top Comunicación",
-    "fecha": "2026-12-03T12:01:59.000Z",
-    "url": "https://www.topcomunicacion.com/algunas-tendencias-que-marcaran-la-comunicacion-en-2027/"
+    "fecha": "2026-12-04T11:32:38.000Z",
+    "url": "https://www.topcomunicacion.com/hispanitas-transforma-los-residuos-del-calzado-en-un-parque-infantil-inclusivo-en-petrer/"
    }
   ]
  }
