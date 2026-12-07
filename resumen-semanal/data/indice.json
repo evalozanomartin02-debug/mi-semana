@@ -1,6 +1,11 @@
 {
  "dias": [
   {
+   "id": "2026-12-07",
+   "titulo": "lunes, 7 de diciembre",
+   "noticias": 35
+  },
+  {
    "id": "2026-12-06",
    "titulo": "domingo, 6 de diciembre",
    "noticias": 32
