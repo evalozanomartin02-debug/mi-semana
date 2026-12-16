@@ -1,26 +1,71 @@
 {
  "id": "2026-12-16",
  "titulo": "miércoles, 16 de diciembre",
- "publicado": "2026-12-16T00:57:26.978Z",
+ "publicado": "2026-12-16T15:51:39.043Z",
  "secciones": {
   "mundo": [
    {
-    "id": "1583e856e329",
-    "tema": "Deporte",
-    "titular": "Juan Ayuso: “Si estoy bien, puedo luchar por el podio del Tour”",
-    "resumen": "El de Jávea (24 años) habla con los medios españoles, entre ellos AS, antes de iniciar su segunda temporada en el Lidl-Trek. Irá al Tour y La Vuelta.",
-    "medio": "AS",
-    "fecha": "2026-12-15T16:00:00.000Z",
-    "url": "https://as.com/ciclismo/juan-ayuso-si-estoy-bien-puedo-luchar-por-el-podio-del-tour-f202612-n/"
+    "id": "449eaade73bf",
+    "tema": "Música",
+    "titular": "Super Bowl Halftime Show 2027: Setlist, special guests and every rumor about the Jay-Z performance",
+    "resumen": "Jay-Z is confirmed to headline Super Bowl LXI, but speculation is growing over whether Beyonce, Alicia Keys or other major names could join him onstage ...",
+    "medio": "Marca",
+    "fecha": "2026-12-16T06:43:00.000Z",
+    "url": "https://www.marca.com/en/nfl/super-bowl/2026/12/16/super-bowl-halftime-show-2027-setlist-special-guests-and-every-rumor-about-the-jay-z-performance.html"
    },
    {
-    "id": "6f9dda78a72c",
+    "id": "e918125f5908",
+    "tema": "Personalidades",
+    "titular": "Muere el director teatral Miquel Gorriz",
+    "resumen": "Entre sus proyectos más inmediatos destacaba la dirección de 'El botí' en el Teatre Romea en enero del 2027, con Pere Arquillué al frente del reparto ...",
+    "medio": "La Vanguardia",
+    "fecha": "2026-12-16T06:16:00.000Z",
+    "url": "https://www.lavanguardia.com/cultura/20261216/11710128/muere-director-teatral-miquel-gorriz.html"
+   },
+   {
+    "id": "ebe212fc9223",
+    "tema": "Cine y series",
+    "titular": "Microbudgets, documentaries and YouTubers: how 2026 rewrote box office rules",
+    "resumen": "While The Odyssey and Spider-Man might have ruled up top, Hollywood’s huge comeback year also saw a wide variety of record-breaking hits ...",
+    "medio": "The Guardian",
+    "fecha": "2026-12-16T06:14:00.000Z",
+    "url": "https://www.theguardian.com/film/2026/dec/16/biggest-movies-box-office-hits"
+   },
+   {
+    "id": "c7d976411c43",
+    "tema": "Deporte",
+    "titular": "Eat my F sharp, punk! Welcome to the Cumbia Keyboardist World Cup, the craziest contest in global music",
+    "resumen": "This weekend Buenos Aires plays host to a very different kind of World Cup final: one where ivories-bashing cumbia musicians battle each other. Its organisers explain their hard-won cultural phenomeno ...",
+    "medio": "The Guardian",
+    "fecha": "2026-12-16T03:08:00.000Z",
+    "url": "https://www.theguardian.com/music/2026/dec/16/argentina-keyboardist-world-cup-cumbia-mundial-de-los-tecladistas"
+   },
+   {
+    "id": "9150e9aa4c24",
     "tema": "Premios",
-    "titular": "‘The Odyssey’ lidera las listas preliminares de los Óscar con presencia de ‘Digger’, ‘La bola negra’ y Taylor Swift",
-    "resumen": "'The Odyssey' lidera con 7 las listas preliminares de los Óscar, anunciadas por la Academia en 12 categorías de cara a las nominaciones.",
-    "medio": "EFE",
-    "fecha": "2026-12-15T13:20:00.000Z",
-    "url": "https://efe.com/cultura/2026-12-15/premios-oscar-listas-preliminares-nominaciones-2027/"
+    "titular": "¿Ha quedado descartada 'La bola negra' para el Óscar a mejor película? Lo que significa que el filme haya superado el primer corte en cinco categorías de doce",
+    "resumen": "Este martes 15 de diciembre fue un día redondo -otro más- para 'La bola negra'. El filme de Los Javis, Javier Calvo y Javier Ambrossi, logró 20 nominaciones a ...",
+    "medio": "Mundo Deportivo",
+    "fecha": "2026-12-16T01:36:00.000Z",
+    "url": "https://www.mundodeportivo.com/elotromundo/television/20261216/1004263695/quedado-descartada-bola-negra-oscar-mejor-pelicula-significa-filme-haya-superado-primer-corte-cinco-categorias-doce-dct.html"
+   },
+   {
+    "id": "456b63c3d30b",
+    "tema": "Deporte",
+    "titular": "UEFA Women's Champions League knockout phase draw: Where is it, when is it, who is involved?",
+    "resumen": "When is it? Which teams are involved? When are the fixtures? All you need to know about the 2026/27 UEFA Women's Champions League knockout phase draw.",
+    "medio": "UEFA",
+    "fecha": "2026-12-16T01:00:00.000Z",
+    "url": "https://www.uefa.com/womenschampionsleague/news/02ac-224bc8cf9707-b59fe43d179a-1000--uefa-women-s-champions-league-knockout-phase-draw-where-is/"
+   },
+   {
+    "id": "ac6d2f3c2fdf",
+    "tema": "Deporte",
+    "titular": "Cooper Flagg supera a LeBron James y establece un nuevo récord en la NBA",
+    "resumen": "El jugador de Dallas Mavericks llegó a 23 partidos con al menos 25 puntos, cinco rebotes y cinco asistencias antes de cumplir 20 años.",
+    "medio": "AS",
+    "fecha": "2026-12-15T21:27:00.000Z",
+    "url": "https://as.com/us/baloncesto/cooper-flagg-supera-a-lebron-james-y-establece-un-nuevo-record-en-la-nba-f202612-n/"
    },
    {
     "id": "0ff93017c307",
@@ -30,107 +75,62 @@
     "medio": "El Mundo",
     "fecha": "2026-12-15T12:30:00.000Z",
     "url": "https://www.elmundo.es/la-lectura/2026/12/15/6b1c5b4521efa0e1218b45b2.html"
-   },
-   {
-    "id": "0b01bb15e587",
-    "tema": "Premios",
-    "titular": "El mercado confirma el desplome de Vini",
-    "resumen": "El bajón de rendimiento que ha dado Vinicius Junior desde que no fue galardonado con el Balón de Oro en octubre de 2024 es una realidad. El extremo brasileño fue el ...",
-    "medio": "Mundo Deportivo",
-    "fecha": "2026-12-15T11:52:00.000Z",
-    "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261215/1004263540/mercado-confirma-desplome-vini.html"
-   },
-   {
-    "id": "6e8a43642f31",
-    "tema": "Música",
-    "titular": "Estrella Morente anuncia la fecha de lanzamiento de su nuevo álbum, 'De Estrella a Estrella'",
-    "resumen": "La cantaora rendirá homenaje a grandes voces femeninas de la música como Chavela Vargas, Mercedes Sosa, Édith Piaf, Aretha Franklin y Mina a través de versiones inéditas en castellano ...",
-    "medio": "Marca",
-    "fecha": "2026-12-15T08:12:00.000Z",
-    "url": "https://www.marca.com/tiramillas/musica/2026/12/15/estrella-morente-anuncia-fecha-lanzamiento-nuevo-album-estrella-estrella.html"
-   },
-   {
-    "id": "e1a75b9d48ad",
-    "tema": "Música",
-    "titular": "When is Super Bowl 2027? Date, who's predicted to go and more details about the game and Halftime Show",
-    "resumen": "The countdown to Super Bowl LXI is gathering momentum, with the San Francisco 49ers and Buffalo Bills emerging as leading contenders to contest the NFL's biggest game. Although th ...",
-    "medio": "Marca",
-    "fecha": "2026-12-15T06:59:00.000Z",
-    "url": "https://www.marca.com/en/nfl/super-bowl/2026/12/15/when-is-the-super-bowl-2027-date-who-s-predicted-to-go-and-more-details-about-the-game-and-halftime-show.html"
-   },
-   {
-    "id": "00b8f1c1c775",
-    "tema": "Deporte",
-    "titular": "Norway names World Cup chant ‘ro!’ word of the year",
-    "resumen": "Country’s language council says term, meaning ‘row!’, has acquired a new meaning far from water and boats",
-    "medio": "The Guardian",
-    "fecha": "2026-12-15T05:15:00.000Z",
-    "url": "https://www.theguardian.com/world/2026/dec/15/norway-world-cup-chant-ro-word-of-the-year"
-   },
-   {
-    "id": "84ad06a6dbde",
-    "tema": "Personalidades",
-    "titular": "Muere Gerry Roslie, cantante de la influente banda de garaje The Sonics",
-    "resumen": "El músico tenía 82 años. \"El mundo se ha vuelto mucho más silencioso\" ha dicho Jordan Albertsen, director de un documental sobre el origen del grupo ...",
-    "medio": "elDiario.es",
-    "fecha": "2026-12-15T02:05:00.000Z",
-    "url": "https://www.eldiario.es/cultura/muere-gerry-roslie-cantante-influente-banda-garaje-the-sonics_1_13736400.html"
    }
   ],
   "espana": [
    {
-    "id": "617df4738cba",
-    "tema": "Música",
-    "titular": "David Asensio valora los adelantos de las canciones del Benidorm Fest: \"En este festival nunca se sabe\"",
-    "resumen": "Control Central viene más musical que nunca para repasar lo más destacado de RTVE y analizar todos los detalles del adelanto de las canciones del próximo Benidorm Fest junto al periodista de RNE, Davi ...",
-    "medio": "RTVE",
-    "fecha": "2026-12-15T12:06:00.000Z",
-    "url": "https://www.rtve.es/play/noticias/20261215/david-asensio-valora-adelantos-canciones-del-benidorm-fest-este-festival-nunca-se-sabe/17359100.shtml"
+    "id": "9be9aeb6f9f1",
+    "tema": "Premios",
+    "titular": "La reflexión del Miguel Delibes, premio Cervantes: \"La felicidad perpetua creo que no existe más que en la insensibilidad de los tontos\"",
+    "resumen": "El escritor Miguel Delibes, nacido en Valladolid en 1920, fue un novelista, periodista y miembro de la Real Academia Española, considerado una de las figuras clave de ...",
+    "medio": "El Mundo",
+    "fecha": "2026-12-16T05:56:00.000Z",
+    "url": "https://www.elmundo.es/cultura/2026/12/16/6b21567de4d4d8636c8b45b3.html"
    },
    {
-    "id": "388538973ff8",
-    "tema": "Deporte",
-    "titular": "Luis Enrique pone a Alcaraz como ejemplo y lanza un aviso antes de la final ante el Mamelodi",
-    "resumen": "Luis Enrique compareció antes de la final de la Copa Intercontinental ante el Mamelodi Sundowns con un mensaje claro: nada de confianzas. El entrenador del Paris ...",
-    "medio": "Mundo Deportivo",
-    "fecha": "2026-12-15T10:25:00.000Z",
-    "url": "https://www.mundodeportivo.com/futbol/copa-intercontinental/20261215/1004263524/luis-enrique-pone-alcaraz-ejemplo-lanza-aviso-final-mamelodi.html"
+    "id": "f3a1450d5d94",
+    "tema": "Música",
+    "titular": "Taburete, Lori Meyers y Los Secretos lideran el cartel del Mar de Jávea 2027",
+    "resumen": "El festival celebrará su cuarta edición los días 26 y 27 de marzo en el recinto de La Fontana de Xàbia, con 18 horas de música en directo y una previsión de 20.000 asistentes | Cadena SER ...",
+    "medio": "Cadena SER",
+    "fecha": "2026-12-16T05:33:00.000Z",
+    "url": "https://cadenaser.com/comunitat-valenciana/2026/12/16/taburete-lori-meyers-y-los-secretos-lideran-el-cartel-del-mar-de-javea-2027-radio-denia/"
    },
    {
-    "id": "ab24b2ecae7a",
+    "id": "418a0798de98",
     "tema": "Música",
-    "titular": "Lucho RK, el artista canario que arrasa en España, anuncia concierto en La Palma",
-    "resumen": "Lucho RK actuará el 7 de agosto de 2027 en el ResisTIME Live Fest de El Paso. Las entradas salen a la venta este jueves a las 18:00 horas ...",
+    "titular": "Antonio José y Andrés Calamaro, dos conciertos más para las noches de Tío Pepe Festival 2027",
+    "resumen": "Antonio José y Andrés Calamaro protagonizarán dos de las grandes citas musicales de la XIII edición de Veranea en la Bodega. El artista cordobés llegará el 17 de julio a Tío Pepe Festival con 'Luces C ...",
+    "medio": "ABC",
+    "fecha": "2026-12-16T04:40:00.000Z",
+    "url": "https://www.abc.es/sevilla/cultura/antonio-jose-andres-calamaro-dos-conciertos-noches-20261216134048-nts.html"
+   },
+   {
+    "id": "9c226ddae37d",
+    "tema": "Música",
+    "titular": "Leti, tras casi 50 horas con la mano pegada a un coche en A Coruña: \"Lo veo como un logro y una prueba de valentía\"",
+    "resumen": "Leti consiguió el cuarto puesto en el reto 'La última mano gana' de Coruña The Style Outlets Puede interesarte: Termina el reto de Coruña The Style Outlets tras casi 53 horas: tres mujeres acuerdan ve ...",
     "medio": "El Español",
-    "fecha": "2026-12-15T10:23:00.000Z",
-    "url": "https://diariodeavisos.elespanol.com/2026/12/lucho-rk-la-palma-2027-entradas/"
+    "fecha": "2026-12-16T02:33:00.000Z",
+    "url": "https://www.elespanol.com/quincemil/vivir/20261216/leti-horas-mano-pegada-coche-coruna-veo-logro-prueba-valentia-trt/1003744496632_0.html"
+   },
+   {
+    "id": "c10e4c9e1753",
+    "tema": "Cine y series",
+    "titular": "94 expertos en cine de todo el mundo eligen las 10 mejores películas de 2026: ‘La bola negra’ está entre ellas",
+    "resumen": "94 críticos internacionales de cine eligen las 10 mejores películas de 2026 y 'La bola negra' de Los Javis está entre ellas ...",
+    "medio": "AS",
+    "fecha": "2026-12-16T01:01:00.000Z",
+    "url": "https://as.com/meristation/cine/94-expertos-en-cine-de-todo-el-mundo-eligen-las-10-mejores-peliculas-de-2026-la-bola-negra-esta-entre-ellas-f202612-n/"
    },
    {
     "id": "a83ad242134d",
     "tema": "Deporte",
     "titular": "Marc Márquez se despide de Ducati en Bolonia y confiesa que su \"2027 debe ser un año de tranquilidad\"",
-    "resumen": "Marc Márquez y Niccolo Bulega, los campeones con Ducati de los Mundiales de MotoGP y Superbike, respectivamente, han sido protagonistas de una rueda de prensa en la ...",
+    "resumen": "Marc Márquez y Niccolo Bulega, los campeones con Ducati de los Mundiales de MotoGP y Superbike, respectivamente, han sido protagonistas de una rueda de prensa en la",
     "medio": "Mundo Deportivo",
     "fecha": "2026-12-15T10:21:00.000Z",
     "url": "https://www.mundodeportivo.com/motor/motogp/20261215/1004263518/marc-marquez-despide-ducati-bolonia-confiesa-2027-debe-ano-tranquilidad.html"
-   },
-   {
-    "id": "b2c6a3451071",
-    "tema": "Música",
-    "titular": "Rosalía desvela el motivo que le hizo cambiar de look por completo: \"Me quedé ratacalva\"",
-    "resumen": "La intérprete revela en sus redes sociales varias curiosidades personales tras las preguntas de sus seguidores",
-    "medio": "Marca",
-    "fecha": "2026-12-15T09:50:00.000Z",
-    "url": "https://www.marca.com/tiramillas/musica/2026/12/15/rosalia-desvela-motivo-le-hizo-cambiar-look-completo-me-quede-ratacalva.html"
-   },
-   {
-    "id": "1bc34617e9df",
-    "tema": "Premios",
-    "titular": "Premios Goya 2027: lista completa de nominados por categorías",
-    "resumen": "Consulta el listado completo de los nominados a la 41 edición de los Premios Goya, que tendrá lugar el próximo 6 de febrero en el Navarra Arena de Pamplona",
-    "medio": "ABC",
-    "fecha": "2026-12-15T05:54:00.000Z",
-    "url": "https://www.abc.es/play/cine/noticias/premios-goya-2027-lista-completa-nominados-categorias-20261215113256-nt.html"
    },
    {
     "id": "3021efa9835b",
@@ -140,17 +140,71 @@
     "medio": "El Confidencial",
     "fecha": "2026-12-15T05:40:00.000Z",
     "url": "https://www.vanitatis.elconfidencial.com/famosos/2026-12-15/santi-cazorla-mujer-hijos-lesion-bacteria-pueblo-asturias_4484722/"
+   },
+   {
+    "id": "51ac2aaa3c42",
+    "tema": "Deporte",
+    "titular": "García Pierna alerta sobre la crisis del ciclismo: “Siento que se está muriendo, no es sostenible”",
+    "resumen": "El corredor español pone voz a la inquietud de un pelotón que encara 2027 con equipos fuera del WorldTour, patrocinadores que se retiran y carreras que desaparecen del calendario ...",
+    "medio": "Marca",
+    "fecha": "2026-12-15T01:52:00.000Z",
+    "url": "https://www.marca.com/ciclismo/2026/12/15/garcia-pierna-alerta-sobre-crisis-ciclismo-siento-muriendo-sostenible.html"
    }
   ],
   "belgica": [
    {
-    "id": "9b80d0519b55",
+    "id": "3fc778010115",
+    "tema": "Deporte",
+    "titular": "Pro League : Anderlecht va en appel de la perte de son point contre le FC Bruges",
+    "resumen": "Anderlecht a interjeté appel auprès de la Cour belge d'arbitrage pour le sport (CBAS) contre la décision du Conseil disciplinaire pour le football professionnel de retirer un point aux \"Mauves et Blan ...",
+    "medio": "RTBF",
+    "fecha": "2026-12-16T07:41:00.000Z",
+    "url": "https://www.rtbf.be/article/pro-league-anderlecht-va-en-appel-de-la-perte-de-son-point-contre-le-fc-bruges-11831176"
+   },
+   {
+    "id": "54279da98320",
     "tema": "País",
-    "titular": "Fewer working hours in Belgium are being lost to sick leave",
-    "resumen": "Working hours lost to long-term sick leave are declining in Belgium, suggesting that government reforms may be delivering their stated results.",
+    "titular": "La Wallonie reconnaît les intempéries de mai 2026 comme calamité naturelle publique",
+    "resumen": "Les intempéries des 30 et 31 mai 2026 sont officiellement reconnues comme calamité naturelle par le gouvernement wallon depuis le 12 novembre. Une décision qui ouvre la voie à une aide financière pour ...",
+    "medio": "RTBF",
+    "fecha": "2026-12-16T06:27:00.000Z",
+    "url": "https://www.rtbf.be/article/la-wallonie-reconnait-les-intemperies-de-mai-2926-comme-calamite-naturelle-publique-11830928"
+   },
+   {
+    "id": "0daa6c2b7fdf",
+    "tema": "País",
+    "titular": "3 balades revigorantes à faire cet hiver en Wallonie",
+    "resumen": "La Vallée de la Molignée est un cadre pittoresque, presque féerique, où se balader. En hiver, la neige vient sublimer les paysages et leur donner des airs de décor de conte, transportant les ...",
+    "medio": "RTBF",
+    "fecha": "2026-12-16T04:00:00.000Z",
+    "url": "https://www.rtbf.be/article/3-balades-revigorantes-a-faire-cet-hiver-en-wallonie-11830662"
+   },
+   {
+    "id": "9e30bd759695",
+    "tema": "Arte y libros",
+    "titular": "Fréquentation en hausse pour Bozar : que réserve l'institution bruxelloise pour 2027 ?",
+    "resumen": "Bozar a accueilli plus de 761.000 visiteurs en 2026, a annoncé mercredi l'institution bruxelloise. Un chiffre qui confirme les résultats atteints en 2025, année où le musée avait reçu 751.000 personne ...",
+    "medio": "La Libre",
+    "fecha": "2026-12-16T03:15:00.000Z",
+    "url": "https://www.lalibre.be/culture/arts/2026/12/16/frequentation-en-hausse-pour-bozar-que-reserve-linstitution-bruxelloise-pour-2027-SVVPRZFDXVAPPCX6ONWLPCC3DQ/"
+   },
+   {
+    "id": "edd32012a4b7",
+    "tema": "Premios",
+    "titular": "\"La solitude des professeurs est infinie\", Yannick Haenel met des mots sur le malaise enseignant",
+    "resumen": "Dans \"À l'Affiche !\", Natacha Vesnitch reçoit l'écrivain Yannick Haenel pour son roman \"La solitude des professeurs est infinie\", récompensé par le prix Femina 2026 début novembre.",
+    "medio": "France 24",
+    "fecha": "2026-12-16T01:59:00.000Z",
+    "url": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261216-la-solitude-des-professeurs-est-infinie-yannick-haenel-met-des-mots-sur-le-malaise-enseignant"
+   },
+   {
+    "id": "872f2b36b153",
+    "tema": "País",
+    "titular": "Bozar welcomed more than 761,000 visitors this year",
+    "resumen": "The Brussels arts centre Bozar welcomed more than 761,000 visitors in 2026 – confirming the museum’s positive visitor figures recorded in recent years. This year, Bozar presented 11 exhibitions, more ...",
     "medio": "The Brussels Times",
     "fecha": "2026-12-15T16:00:00.000Z",
-    "url": "https://www.brusselstimes.com/business/2445778/fewer-working-hours-in-belgium-are-being-lost-to-sick-leave"
+    "url": "https://www.brusselstimes.com/brussels/2452666/bozar-welcomed-more-than-761000-visitors-this-year"
    },
    {
     "id": "9c00999afd52",
@@ -162,15 +216,6 @@
     "url": "https://www.lesoir.be/788667/article/2026-12-15/le-goncourt-des-detenus-sylvain-prudhomme"
    },
    {
-    "id": "3d5b81503e85",
-    "tema": "Deporte",
-    "titular": "Nouveau rebondissement dans l’affaire Benito Raman : l’ancien joueur du Standard et d’Anderlecht va être présenté devant un juge d’instruction",
-    "resumen": "L’ancien joueur du Standard, d’Anderlecht et de Malines sera présenté à un juge d’instruction, tout comme les cinq autres suspects interpellés dans le cadre de cette enquête.",
-    "medio": "Le Soir",
-    "fecha": "2026-12-15T09:35:00.000Z",
-    "url": "https://www.lesoir.be/788634/article/2026-12-15/nouveau-rebondissement-dans-laffaire-benito-raman-lancien-joueur-du-standard-et"
-   },
-   {
     "id": "0dc08c323c46",
     "tema": "Deporte",
     "titular": "Après le Club, la ville de Bruges veut acheter un terrain pour le nouveau stade du Cercle : pourquoi Marc Coucke aura son mot à dire dans ce dossier",
@@ -178,163 +223,136 @@
     "medio": "DH",
     "fecha": "2026-12-15T09:00:00.000Z",
     "url": "https://www.dhnet.be/sports/football/division-1a/2026/12/15/apres-le-club-la-ville-de-bruges-veut-acheter-un-terrain-pour-le-nouveau-stade-du-cercle-pourquoi-marc-coucke-aura-son-mot-a-dire-dans-ce-dossier-RUXYGTFH6ZHBJAP2APHDHHNJWQ/"
-   },
-   {
-    "id": "bebcc9c728e3",
-    "tema": "País",
-    "titular": "Les 5 marches Adeps du dimanche 20 décembre en Wallonie",
-    "resumen": "Le club de tennis de table de Mont-Godinne (PCBV Mont) a le plaisir de vous inviter à sa troisième organisation Point Vert Adeps ce dimanche 20 décembre au départ de son local. \" Vous pourrez choisir ...",
-    "medio": "RTBF",
-    "fecha": "2026-12-15T06:30:00.000Z",
-    "url": "https://www.rtbf.be/article/les-5-marches-adeps-du-dimanche-20-decembre-en-wallonie-11830563"
-   },
-   {
-    "id": "0f3b24370e63",
-    "tema": "Deporte",
-    "titular": "Voici pourquoi, preuves à l'appui, la deuxième mi-temps d'Anderlecht contre Charleroi était la meilleure de la saison",
-    "resumen": "Les statistiques peuvent être trompeuses. Surtout après cette première mi-temps. Au Lotto Park, dimanche sur le coup de 14 h 15, personne n'aurait nié que les Zèbres avaient l'ascendant sur les Mauves ...",
-    "medio": "DH",
-    "fecha": "2026-12-14T21:43:00.000Z",
-    "url": "https://www.dhnet.be/sports/football/division-1a/anderlecht/2026/12/15/voici-pourquoi-preuves-a-lappui-la-deuxieme-mi-temps-danderlecht-contre-charleroi-etait-la-meilleure-de-la-saison-Z6YNXS6O55BRNE42LZV4TB4YPM/"
-   },
-   {
-    "id": "6892e261d328",
-    "tema": "País",
-    "titular": "Birds and Rivers: European Central Bank locks in new euro banknote designs",
-    "resumen": "ECB President Lagarde said that the chosen design, featuring birds in vibrant colors, received by far the most positive responses.",
-    "medio": "The Brussels Times",
-    "fecha": "2026-12-14T16:00:00.000Z",
-    "url": "https://www.brusselstimes.com/2451092/birds-and-rivers-european-central-bank-locks-in-new-euro-banknote-designs"
    }
   ],
   "marcas": [
    {
-    "id": "64262291f893",
+    "id": "f92e4d1b4740",
+    "tema": "Marcas globales",
+    "titular": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+    "resumen": "Samsung is preparing to spend roughly TK billion dollars on sites for 11 U.S. chip plants as Texas fab race heats up.",
+    "medio": "CNBC",
+    "fecha": "2026-12-16T07:15:00.000Z",
+    "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+   },
+   {
+    "id": "8ce46e128f89",
     "tema": "Marcas en España",
-    "titular": "Estos son los 8 vestidos satinados que recomiendo de Mango y Zara para Navidad y Nochevieja: elegantes, favorecedores y fáciles de combinar",
-    "resumen": "Si tienes dudas sobre qué ponerte para los eventos de Navidad o en Nochevieja, deberías fichar estos 8 vestidos satinados que tienen Mango y Zara porque son unos modelos ...",
+    "titular": "La imparable vocación internacional del sector vinícola",
+    "resumen": "Pese a la impronta local que le confiere al vino el hecho de haberse elaborado en una región concreta de nuestro país, si algo caracteriza al sector vitivinícola de nuestro país es la relevancia que h ...",
+    "medio": "La Vanguardia",
+    "fecha": "2026-12-16T06:54:00.000Z",
+    "url": "https://www.lavanguardia.com/vida/junior-report/20261216/11710131/imparable-vocacion-internacional-sector-vinicola.html"
+   },
+   {
+    "id": "991fd999948a",
+    "tema": "Campañas y eventos",
+    "titular": "Saucony Owner Taps Droga5 to Build on Brand Momentum",
+    "resumen": "In hiring Droga5, Saucony wanted to capitalize on the momentum of what Kula called a “phenomenal year.” Saucony’s third-quarter revenue jumped 19.4% year-over-year to $158.9 million, making it ...",
+    "medio": "Adweek",
+    "fecha": "2026-12-16T06:00:00.000Z",
+    "url": "https://www.adweek.com/agencies/saucony-owner-taps-droga5-to-build-on-brand-momentum/?itm_source=homepage&itm_medium=the-latest-left&itm_campaign=1"
+   },
+   {
+    "id": "82faf3d302a5",
+    "tema": "Marcas en España",
+    "titular": "Inditex destrona a LVMH, el dueño de Louis Vuitton, y se convierte en la empresa de moda más valiosa de Europa",
+    "resumen": "Inditex le ha arrebatado este miércoles a LVMH, el conglomerado francés propietario de Louis Vuitton y Dior, el título de compañía de moda más valiosa de las bolsas ...",
     "medio": "El Mundo",
-    "fecha": "2026-12-15T15:01:00.000Z",
-    "url": "https://www.elmundo.es/yodona/moda/2026/12/16/6b1ee1f9fdddff037b8b457a.html"
+    "fecha": "2026-12-16T05:22:00.000Z",
+    "url": "https://www.elmundo.es/economia/empresas/2026/12/16/6b227d5ffdddff30428b45cd.html"
    },
    {
-    "id": "b4b452470e95",
-    "tema": "Marcas globales",
-    "titular": "Max Verstappen’s race engineer GianPiero Lambiase to join McLaren early after Red Bull gardening leave",
-    "resumen": "McLaren confirmed that Lambiase will start work with the team on July 1 after holding talks with Red Bull in recent months.",
-    "medio": "The New York Times",
-    "fecha": "2026-12-15T08:51:00.000Z",
-    "url": "https://www.nytimes.com/athletic/7865557/2026/12/15/gianpiero-lambiase-mclaren-start-date/"
-   },
-   {
-    "id": "27c98c3acd66",
+    "id": "36e003034124",
     "tema": "Campañas y eventos",
-    "titular": "Glow Recipe Goes Wide With Ulta as Shoppers Demand Skincare Science",
-    "resumen": "Glow Recipe, a skincare brand built upon Korean Beauty principles, expanded its reach in the US beauty market with the launch of its products at Ulta Beauty.",
-    "medio": "Adweek",
-    "fecha": "2026-12-15T08:48:00.000Z",
-    "url": "https://www.adweek.com/brand-marketing/glow-recipe-goes-wide-with-ulta-as-shoppers-demand-skincare-science/"
-   },
-   {
-    "id": "2e24161cd51a",
-    "tema": "Marcas globales",
-    "titular": "iOS 27.3—Apple Just Gave iPhone Users 130 Reasons To Update Now",
-    "resumen": "Apple's iOS 27.3 includes a bunch of new iPhone features and fixes over 130 security bugs. Here's what you need to know.",
-    "medio": "Forbes",
-    "fecha": "2026-12-15T07:35:00.000Z",
-    "url": "https://www.forbes.com/sites/kateoflahertyuk/2026/12/15/ios-273-apple-just-gave-iphone-users-130-reasons-to-update-now/"
-   },
-   {
-    "id": "eb2cdf4857f4",
-    "tema": "Campañas y eventos",
-    "titular": "OpenAI's New Ads Turn a Single Day Into a Movie Trailer to Humanize ChatGPT",
-    "resumen": "Shot on 35mm film with real actors on location, the campaign relies on traditional cinematic craft to ground the technology in lived-in, human moments.",
-    "medio": "Adweek",
-    "fecha": "2026-12-15T07:31:00.000Z",
-    "url": "https://www.adweek.com/creativity/openais-new-ads-turn-a-single-day-into-a-movie-trailer-to-humanize-chatgpt/"
-   },
-   {
-    "id": "7f155e49fcf7",
-    "tema": "Campañas y eventos",
-    "titular": "Compare the Market’s chief customer officer departs for Wise",
-    "resumen": "Compare the Market’s chief customer officer has departed the company for the top marketing job at international payments platform Wise.",
+    "titular": "The Week in Tech: OpenAI lays out the future of advertising in the UK",
+    "resumen": "Marketing Week’s weekly round-up of the technology stories that impact the marketing sector: from AI to martech, regulation to public perceptions.",
     "medio": "Marketing Week",
-    "fecha": "2026-12-15T05:22:00.000Z",
-    "url": "https://www.marketingweek.com/compare-the-market-cmo-wise/"
+    "fecha": "2026-12-16T05:01:00.000Z",
+    "url": "https://www.marketingweek.com/week-in-tech-openai-advertising-uk/"
    },
    {
-    "id": "1f717237140c",
+    "id": "1ec0f056623e",
     "tema": "Marcas en España",
-    "titular": "ONLOGIST amplía su actividad en España con el transporte de vehículos en camión y crece un 84% en Iberia respecto al año anterior",
-    "resumen": "Tras los buenos resultados obtenidos en Alemania desde su lanzamiento en junio de 2026, el servicio se ha trasladado al mercado español y ya está en vigor ...",
-    "medio": "El Periódico",
-    "fecha": "2026-12-15T02:14:00.000Z",
-    "url": "https://www.elperiodico.com/es/motor/20261215/onlogist-amplia-actividad-espana-137496580"
+    "titular": "Xacobeo 2027 y Estrella Galicia impulsan las gastronomías del Camino de Santiago a nivel internacional",
+    "resumen": "Apoyar el conocimiento y la universalización del Camino de Santiago a través de la gastronomía a nivel internacional. Con este objetivo, Estrella Galicia presentó ...",
+    "medio": "Mundo Deportivo",
+    "fecha": "2026-12-16T04:42:00.000Z",
+    "url": "https://www.mundodeportivo.com/actualidad/20261216/1004263812/xacobeo-2027-estrella-galicia-impulsan-gastronomias-camino-santiago-nivel-internacional-dct.html"
    },
    {
-    "id": "d99981c06def",
-    "tema": "Marcas en España",
-    "titular": "Mercadona vende canapés y platos preparados para Nochebuena y Navidad: cuestan menos de 20 euros en sus supermercados",
-    "resumen": "La cadena de distribución presidida por Juan Roig confirma los únicos días que comercializa estos productos navideños listos para comer ...",
-    "medio": "ABC",
-    "fecha": "2026-12-15T01:42:00.000Z",
-    "url": "https://www.abc.es/espana/comunidad-valenciana/mercadona-vende-navidad-canapes-platos-preparados-nochebuena-20261215104251-nt.html"
+    "id": "6fa55e9ded73",
+    "tema": "Campañas y eventos",
+    "titular": "Tylenol Tells Pain to 'Shut Up' as It Launches New Drug",
+    "resumen": "Amid the release of a new pain-fighting product, Tylenol is showing how the difference between pain and relief can be night and day.",
+    "medio": "Adweek",
+    "fecha": "2026-12-16T03:46:00.000Z",
+    "url": "https://www.adweek.com/creativity/tylenol-tells-pain-to-shut-up-as-it-launches-new-drug/"
+   },
+   {
+    "id": "ab84f88280bf",
+    "tema": "Marcas globales",
+    "titular": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
+    "resumen": "Serious’ privacy concerns raised about features including Live Rewind, which allows transcripts of last 15 seconds of conversations to be saved ...",
+    "medio": "The Guardian",
+    "fecha": "2026-12-15T21:45:00.000Z",
+    "url": "https://www.theguardian.com/technology/2026/dec/16/apple-watch-release-series-12-ultra-4-live-rewind-siri-summaries-transcripts-privacy"
    }
   ],
   "comunicacion": [
    {
-    "id": "72d74f4d9445",
+    "id": "541ff9e62ce4",
     "tema": "Empresa",
-    "titular": "How “Identity Intelligence” Can Solve a Perennial Data Problem",
-    "resumen": "The identity question in data is a perennial problem. Unidentified and mismatched identity data creates confusion in the very systems that are supposed to provide clarity. It’s also an expensive one.",
+    "titular": "Research: Feedback Can Backfire When It’s Too Specific",
+    "resumen": "Leaders and managers are often told that to give meaningful feedback, they need to be specific. But a new study of 1,718 white-collar employees at a European e-commerce company found that while being ...",
     "medio": "Harvard Business Review",
-    "fecha": "2026-12-15T05:35:00.000Z",
-    "url": "https://hbr.org/2026/12/how-identity-intelligence-can-solve-a-perennial-data-problem"
+    "fecha": "2026-12-16T05:24:00.000Z",
+    "url": "https://hbr.org/2026/12/research-feedback-can-backfire-when-its-too-specific"
    },
    {
-    "id": "2bba5e8f2c98",
+    "id": "95768f259d57",
     "tema": "Empresa",
-    "titular": "Grieving a Career You No Longer Have",
-    "resumen": "Losing a career you once loved can bring a profound sense of grief, disrupting your identity, sense of purpose, and vision for the future. Yet this kind of loss often goes unrecognized, leaving people ...",
+    "titular": "Companies Can’t Just Adopt AI. They Need to Rethink How They’re Organized.",
+    "resumen": "As AI makes information processing and managerial coordination cheaper and more scalable, competitive advantage will increasingly hinge on companies’ ability to translate intelligence into action and ...",
     "medio": "Harvard Business Review",
-    "fecha": "2026-12-15T05:04:00.000Z",
-    "url": "https://hbr.org/2026/12/grieving-a-career-you-no-longer-have"
+    "fecha": "2026-12-16T05:15:00.000Z",
+    "url": "https://hbr.org/2026/12/companies-cant-just-adopt-ai-they-need-to-rethink-how-theyre-organized"
    },
    {
-    "id": "e17129ffffe9",
+    "id": "48a7a2f9e92f",
     "tema": "Empresa",
-    "titular": "When AI Is (and Isn’t) the Right Tool for Understanding Employee Feedback",
-    "resumen": "HR leaders most want AI to read employee comments, find themes, and turn them into a story for managers. Those are the tasks where AI is least reliable. The gap matters because a comment like “we need ...",
+    "titular": "The Comments on Your Social Media Ads Are Costing You Money",
+    "resumen": "Brands spend billions on social media ads but almost nothing on managing the comment sections beneath them, where spam, slurs, and trolling tend to pollute the conversation. Across two field ...",
     "medio": "Harvard Business Review",
-    "fecha": "2026-12-14T05:15:00.000Z",
-    "url": "https://hbr.org/2026/12/when-ai-is-and-isnt-the-right-tool-for-understanding-employee-feedback"
+    "fecha": "2026-12-16T05:05:00.000Z",
+    "url": "https://hbr.org/2026/12/the-comments-on-your-social-media-ads-are-costing-you-money"
    },
    {
-    "id": "b9e8852e018a",
+    "id": "0e3f674018bd",
     "tema": "Comunicación",
-    "titular": "Bruselas, un museo al aire libre donde el arte se encuentra en la calle",
-    "resumen": "POR REDACCIÓN, 15 D EDICIEMBRE DE 2026 Más de 500 edificios repartidos por la ciudad y la región de Bruselas dan forma a uno de los legados arquitectónicos más destacados de Europa. El Art Nouveau, convertido en una de las señas de identidad de la capital…",
+    "titular": "Las 4 tendencias que redefinirán la comunicación y el marketing en 2027",
+    "resumen": "POR REDACCIÓN, 16 DE DICIEMBRE DE 2026 2027 llega con una paradoja. Muchas empresas revisan sus presupuestos con cautela y, al mismo tiempo, la comunicación gana peso como palanca de negocio. Los asistentes de IA beben de los medios para responder, las…",
     "medio": "Top Comunicación",
-    "fecha": "2026-12-15T11:16:29.000Z",
-    "url": "https://www.topcomunicacion.com/bruselas-un-museo-al-aire-libre-donde-el-arte-se-encuentra-en-la-calle/"
+    "fecha": "2026-12-16T12:26:42.000Z",
+    "url": "https://www.topcomunicacion.com/l4-tendencias-comunicacion-marketing-2027/"
    },
    {
-    "id": "305345c2df5c",
+    "id": "e5b38a51f859",
     "tema": "Comunicación",
-    "titular": "Dircom pone en marcha su primer Consejo de Jóvenes Profesionales y una Comisión Deontológica",
-    "resumen": "POR REDACCIÓN, 15 DE DICIEMBRE DE 2026 Dircom, la Asociación de Directivos de Comunicación y Asuntos Corporativos, ha puesto en marcha el Consejo de Jóvenes Profesionales y la Comisión Deontológica, dos nuevos órganos consultivos con los que amplía la…",
+    "titular": "PrideCom avanza en conciliación y obtiene el certificado efr Proactiva B+",
+    "resumen": "16 DE DICIEMBRE DE 2026 La agencia-consultora especializada en comunicación interna y employer branding ha obtenido la categoría Proactiva B+ del certificado efr (Equilibrio, Flexibilidad y Responsabilidad) de Fundación Másfamilia, lo que mejora su…",
     "medio": "Top Comunicación",
-    "fecha": "2026-12-15T11:03:59.000Z",
-    "url": "https://www.topcomunicacion.com/dircom-pone-en-marcha-su-primer-consejo-de-jovenes-profesionales-y-una-comision-deontologica/"
+    "fecha": "2026-12-16T12:08:11.000Z",
+    "url": "https://www.topcomunicacion.com/pridecom-conciliacion-certificado-efr-proactiva-b/"
    },
    {
-    "id": "b16691f8ddde",
+    "id": "e4307ef8813f",
     "tema": "Comunicación",
-    "titular": "LLYC dedica un especial de UNO a la Licencia Social para Operar en sectores clave como minería y centros de datos",
-    "resumen": "POR REDACCIÓN, 15 DE DICIEMBRE DE 2026 En un entorno marcado por la polarización, el ruido político y la desinformación, la solvencia técnica y el impacto económico positivo no garantizan por sí solos la viabilidad de un proyecto de centro de datos o minería,…",
+    "titular": "¿Qué fue lo más impactante en medios en España en 2026?",
+    "resumen": "POR REDACCIÓN, 16 DE DICIEMBRE DE 2026 La actualidad deportiva, política y social ha marcado el 2026 en España, siendo la victoria de España en el Mundial de Fútbol, las elecciones generales y la visita del Papa León XIV lo más mediático de 2026, según el…",
     "medio": "Top Comunicación",
-    "fecha": "2026-12-15T10:49:06.000Z",
-    "url": "https://www.topcomunicacion.com/llyc-dedica-un-especial-de-uno-a-la-licencia-social/"
+    "fecha": "2026-12-16T10:54:43.000Z",
+    "url": "https://www.topcomunicacion.com/que-fue-lo-mas-impactante-en-medios-en-espana-en-2026/"
    }
   ]
  }
