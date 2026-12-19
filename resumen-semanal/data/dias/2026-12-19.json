@@ -1,0 +1,341 @@
+{
+ "id": "2026-12-19",
+ "titulo": "sábado, 19 de diciembre",
+ "publicado": "2026-12-19T10:31:19.355Z",
+ "secciones": {
+  "mundo": [
+   {
+    "id": "0a3c254865c3",
+    "tema": "Premios",
+    "titular": "A Booker Prize Winner Confronts His Greatest Fear: Contentment",
+    "resumen": "For 60 years, M. John Harrison has written mind-bending fiction fueled by his rage. Now he’s been welcomed by the literary establishment.",
+    "medio": "The New York Times",
+    "fecha": "2026-12-19T02:01:00.000Z",
+    "url": "https://www.nytimes.com/2026/12/19/books/review/m-john-harrison-booker-prize-profile.html"
+   },
+   {
+    "id": "467d77dec678",
+    "tema": "Premios",
+    "titular": "Julián Quiñones recibe mención especial de Balón de Oro tras superar récord de Hugol",
+    "resumen": "J ulián Quiñones se ha convertido en uno de los delanteros referentes de la Selección Mexicana tras su destacada participación en el Mundial 2026 de Norteamérica donde su gol ante Ecuador está ...",
+    "medio": "Marca",
+    "fecha": "2026-12-18T16:00:00.000Z",
+    "url": "https://www.marca.com/mx/futbol/mexicanos-mundo/2026/12/19/julian-quinones-recibe-mencion-especial-balon-oro-superar-record-hugol.html"
+   },
+   {
+    "id": "0a2ed5945fe8",
+    "tema": "Personalidades",
+    "titular": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+    "resumen": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career ...",
+    "medio": "The Guardian",
+    "fecha": "2026-12-18T14:02:00.000Z",
+    "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead"
+   },
+   {
+    "id": "8b575fe3ab58",
+    "tema": "Cine y series",
+    "titular": "Más de 9 millones de visualizaciones en Netflix en una semana: una película española emocionante y entrentenida que está arrasando",
+    "resumen": "El director de cine catalán Oriol Paulo ya es todo un referente en el thriller. Conocido por títulos como Contratiempo (2016), Durante la tormenta (2018) o Los renglones ...",
+    "medio": "El Mundo",
+    "fecha": "2026-12-18T11:00:00.000Z",
+    "url": "https://www.elmundo.es/cultura/cine/2026/12/18/6b254e25e85ece835a8b4587.html"
+   },
+   {
+    "id": "58258a55b704",
+    "tema": "Música",
+    "titular": "Stray Kids, Corridos del Rey con Mike Bahía y más: Tu Guía de Nueva Música",
+    "resumen": "Stray Kids, Corridos del Rey, Mike Bahía y Herencia de Grandes en Tu Guía de Nueva Música de Billboard esta semana.",
+    "medio": "Billboard",
+    "fecha": "2026-12-18T10:41:00.000Z",
+    "url": "https://www.billboard.com/espanol/musica/stray-kids-corridos-del-rey-mike-bahia-tu-guia-de-nueva-musica-1236410225/"
+   },
+   {
+    "id": "23bb62e4099a",
+    "tema": "Deporte",
+    "titular": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+    "resumen": "About an hour after the Nasdaq – the American electronic stock exchange - closed on Thursday, Fifa and Netflix sent out a press release announcing that the American streaming giant had won the rights ...",
+    "medio": "BBC",
+    "fecha": "2026-12-18T10:24:00.000Z",
+    "url": "https://www.bbc.com/sport/football/articles/cqx2e20mdg6ko"
+   },
+   {
+    "id": "1e7e12c6789e",
+    "tema": "Premios",
+    "titular": "Tercera edición del 'Eurovisión Navideño' de 'La Tarde de COPE', Niña Pastori gana y destrona a David Bisbal: \"Me alegro mucho por ella, porque no ha sido fácil destronar ...",
+    "resumen": "La artista se impone con su villancico 'Palillos y panderos' en la tercera edición del concurso, superando al almeriense que buscaba su ...",
+    "medio": "COPE",
+    "fecha": "2026-12-18T10:21:00.000Z",
+    "url": "https://www.cope.es/programas/la-tarde/noticias/tercera-edicion-eurovision-navideno-tarde-cope-nina-pastori-gana-destrona-david-bisbal-me-alegro-no-sido-facil-destronar-david-bisbal-20261218_3497118.html"
+   },
+   {
+    "id": "2053371cb4a2",
+    "tema": "Deporte",
+    "titular": "Isaac del Toro queda fuera del Tour de Francia 2027, la apuesta de mexicano para el próximo año",
+    "resumen": "Isaac del Toro no competirá en el Tour de Francia 2027 para enfocarse en el Giro de Italia 2027, en donde será el capitán de UAE Team Emirates – XRG, por lo que el mexicano volverá a esta competencia dos años después de quedarse a las puertas de ganar la edición de 2025.",
+    "medio": "Marca",
+    "fecha": "2026-12-18T10:04:00.000Z",
+    "url": "https://www.marca.com/mx/otros-deportes/2026/12/18/isaac-toro-queda-fuera-tour-francia-2027-apuesta-mexicano-proximo-ano.html"
+   }
+  ],
+  "espana": [
+   {
+    "id": "365bb0763740",
+    "tema": "Premios",
+    "titular": "YaTDijo Steven Spielberg: \"De eso va el cine, de jugar con nuestras emociones y manipularlas\"",
+    "resumen": "Era la primera vez que pisaba España. En septiembre de 1975, el director de cine Steven Spielberg, que este viernes cumplía 80 años, recaló en el Festival de San Sebastián para presentar 'Tiburón', la ...",
+    "medio": "RTVE",
+    "fecha": "2026-12-19T01:14:00.000Z",
+    "url": "https://www.rtve.es/noticias/20261219/yatdijo-steven-spielberg-cine-jugar-emociones-manipularlas/17366678.shtml"
+   },
+   {
+    "id": "de02f8a01afa",
+    "tema": "Deporte",
+    "titular": "Roser Alentà, madre de Marc Márquez: \"Desde el conflicto con Valentino Rossi, ya no he ido más a Italia a ver las carreras\"",
+    "resumen": "La madre del piloto de Ducati dio su opinión en 'El Partidazo de COPE', el programa que presenta Juanma Castaño ...",
+    "medio": "Sport",
+    "fecha": "2026-12-19T00:00:00.000Z",
+    "url": "https://www.sport.es/es/noticias/motor/moto-gp/madre-marc-marquez-valentino-rossi-137044467"
+   },
+   {
+    "id": "8f66bf80651e",
+    "tema": "Música",
+    "titular": "Los 10 mejores discos españoles de 2026: hay (mucha) vida más allá de Rosalía",
+    "resumen": "Los expertos de EL PERIÓDICO eligen los álbumes más destacados publicados aquí en el año que está a punto de concluir ...",
+    "medio": "El Periódico",
+    "fecha": "2026-12-18T22:01:00.000Z",
+    "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261219/10-mejores-discos-espanoles-2026-137646133"
+   },
+   {
+    "id": "be67f68150da",
+    "tema": "Música",
+    "titular": "Luz Casal, enamorada de una firma gallega: su idilio de estilo, look a look",
+    "resumen": "La cantante ha convertido a Boüret, la marca fundada por Vanessa Datorre que ya encandiló a la reina Letizia, en la nueva preferida de su armario. Analizamos look a look el idilio de Luz Casal con la ...",
+    "medio": "El Confidencial",
+    "fecha": "2026-12-18T21:00:00.000Z",
+    "url": "https://www.vanitatis.elconfidencial.com/estilo/moda/2026-12-19/luz-casal-cantante-marca-moda-gallega-looks-tendencia_4485912/"
+   },
+   {
+    "id": "43af9d5e3f9e",
+    "tema": "Personalidades",
+    "titular": "Muere la actriz Geneviève Bujold, nominada al Oscar por Ana de los mil días, a los 84 años",
+    "resumen": "La actriz Geneviève Bujold, nominada al Oscar por su Ana Bolena de Ana de los mil días, ha fallecido en Los Ángeles a los 84 años, según ha comunicado su familia.",
+    "medio": "El Mundo",
+    "fecha": "2026-12-18T12:40:00.000Z",
+    "url": "https://www.elmundo.es/cultura/cine/2026/12/18/6b258b4be4d4d885338b4594.html"
+   },
+   {
+    "id": "50912a5f8ef5",
+    "tema": "Música",
+    "titular": "Guitarricadelafuente, 29 años, sobre el talento de Rosalía: \"Es increíble, todo lo que toca se convierte en oro\"",
+    "resumen": "El cantante valenciano muestra su fascinación por el álbum de la catalana, que ha revolucionado el mundo entero: 'Yo considero 'Lux' una obra maestra” ...",
+    "medio": "El Periódico",
+    "fecha": "2026-12-18T11:09:00.000Z",
+    "url": "https://www.elperiodico.com/es/gente/20261218/guitarricadelafuente-rosalia-admiracion-lux-la-bola-negra-dv-137465274"
+   },
+   {
+    "id": "da1421921452",
+    "tema": "Deporte",
+    "titular": "Los premios ATP vuelven a premiar a Carlos Alcaraz y se estrena Rafa Jodar",
+    "resumen": "Los premios ATP, que se conceden a final de cada temporada según votación de la Asociación Internacional de Periodistas de Tenis (ITWA), han premiado a Carlos ...",
+    "medio": "Mundo Deportivo",
+    "fecha": "2026-12-18T10:01:00.000Z",
+    "url": "https://www.mundodeportivo.com/tenis/20261218/1004264724/premios-atp-vuelven-premiar-carlos-alcaraz-estrena-rafa-jodar.html"
+   },
+   {
+    "id": "83480884cb35",
+    "tema": "Deporte",
+    "titular": "El plan de Alcaraz para el Open de Australia: Six Kings Slam, vuela el 8 de enero y tres apariciones en pista",
+    "resumen": "El jueves 14 se medirá al ídolo local Alex de Miñaur ya conociendo el sorteo del cuadro del Abierto que se sorteará a primera hora de la mañana y donde será el segundo cabeza de serie detrás de Zverev ...",
+    "medio": "Marca",
+    "fecha": "2026-12-18T09:56:00.000Z",
+    "url": "https://www.marca.com/tenis/open-australia/2026/12/18/plan-alcaraz-open-australia-six-kings-slam-vuela-8-enero-tres-apariciones-pista.html"
+   }
+  ],
+  "belgica": [
+   {
+    "id": "d22771a82535",
+    "tema": "Deporte",
+    "titular": "Une mine dans ses propres filets : l’incroyable autobut de l’ancien gardien d’Anderlecht Maxime Dupé",
+    "resumen": "Pensionnaire de Ligue 3, le troisième échelon du football français, le FC Versailles 78 s’est hissé en seizièmes ...",
+    "medio": "RTBF",
+    "fecha": "2026-12-19T00:44:00.000Z",
+    "url": "https://www.rtbf.be/article/une-mine-dans-ses-propres-filets-l-incroyable-autobut-de-l-ancien-gardien-d-anderlecht-maxime-dupe-11832643"
+   },
+   {
+    "id": "9f241e4031a5",
+    "tema": "Deporte",
+    "titular": "Le coach d'Anderlecht Vitor Bruno se méfie de l'ambiance au Standard : \"Tu peux sentir la proximité du public dans ta chair\"",
+    "resumen": "Vitor Bruno a déjà connu les déplacements à Benfica lorsqu'il était à Porto, mais sait que le Clasico belge possède ses propres particularités.",
+    "medio": "DH",
+    "fecha": "2026-12-18T08:14:00.000Z",
+    "url": "https://www.dhnet.be/sports/football/division-1a/anderlecht/2026/12/18/le-coach-danderlecht-vitor-bruno-se-mefie-de-lambiance-au-standard-tu-peux-sentir-la-proximite-du-public-dans-ta-chair-LHROWFLWXJBTZHLVENW4AOMONM/"
+   },
+   {
+    "id": "fbd43864ac3c",
+    "tema": "Deporte",
+    "titular": "« On ne craint aucune équipe » : David Hubert lance le choc de dimanche entre l’Union et le Club de Bruges",
+    "resumen": "Le coach des Bruxellois s’est exprimé avant la venue de Bruges au stade Marien. Son message est clair : l’Union ne se surestime pas, alors qu’elle a l’occasion de faire un grand pas en avant au niveau ...",
+    "medio": "Le Soir",
+    "fecha": "2026-12-18T07:30:00.000Z",
+    "url": "https://www.lesoir.be/789249/article/2026-12-18/ne-craint-aucune-equipe-david-hubert-lance-le-choc-de-dimanche-entre-lunion-et"
+   },
+   {
+    "id": "f86836b3cbb1",
+    "tema": "País",
+    "titular": "EU pledges €12m to tackle child exclusion through sport and culture",
+    "resumen": "With grants up to €800,000, the EU aims to include children excluded from activities due to poverty or social disparities. Applications open until 2027.",
+    "medio": "The Brussels Times",
+    "fecha": "2026-12-17T16:00:00.000Z",
+    "url": "https://www.brusselstimes.com/2456820/eu-pledges-e12m-to-tackle-child-exclusion-through-sport-and-culture"
+   },
+   {
+    "id": "cb75c87aa398",
+    "tema": "País",
+    "titular": "The Guggenheim cuts staff in New York as Abu Dhabi branch opens",
+    "resumen": "New York’s Guggenheim Museum said on Friday it would cut 14% of its staff because of what it described as persistent financial challenges, on the same day its namesake museum in Abu Dhabi opened. In a ...",
+    "medio": "The Brussels Times",
+    "fecha": "2026-12-17T16:00:00.000Z",
+    "url": "https://www.brusselstimes.com/art-culture/2457316/the-guggenheim-cuts-staff-in-new-york-as-abu-dhabi-branch-opens"
+   },
+   {
+    "id": "b90f4478ca2a",
+    "tema": "País",
+    "titular": "What to do in Brussels this weekend: 18 – 20 December",
+    "resumen": "From running through your neighbourhood to appreciating a film about how Belgians pranked the Nazis, here are The Brussels Times top picks for this weekend.",
+    "medio": "The Brussels Times",
+    "fecha": "2026-12-17T16:00:00.000Z",
+    "url": "https://www.brusselstimes.com/2455093/what-to-do-in-brussels-this-weekend-18-20-december"
+   }
+  ],
+  "marcas": [
+   {
+    "id": "811dbdf2c7bf",
+    "tema": "Marcas en España",
+    "titular": "Del avión a las experiencias en destino: Iberia y Civitatis se alían para completar tus viajes",
+    "resumen": "Los pasajeros de Iberia podrán consultar visitas guiadas, excursiones y actividades de Civitatis desde la guía de destinos y el área de gestión de sus reservas.",
+    "medio": "El Periódico",
+    "fecha": "2026-12-18T13:01:00.000Z",
+    "url": "https://viajar.elperiodico.com/planes/avion-experiencias-destino-iberia-civitatis-137605592"
+   },
+   {
+    "id": "f5cdda0dfa1b",
+    "tema": "Marcas globales",
+    "titular": "Nike to Freeze Hiring, Cut Back on Travel in Effort to Offset Weak Sales",
+    "resumen": "Nike is planning a hiring freeze for the second half of its fiscal year ending in May, chief financial officer Dave Denton said during an all-hands meeting Thursday, following the release of ...",
+    "medio": "Business of Fashion",
+    "fecha": "2026-12-18T12:07:00.000Z",
+    "url": "https://www.businessoffashion.com/news/sports/nike-to-freeze-hiring-cut-back-on-travel-in-effort-to-offset-weak-sales/"
+   },
+   {
+    "id": "f2cc91e9d55f",
+    "tema": "Campañas y eventos",
+    "titular": "30,000 Papa John's Customers Sent In Pizza Pics. Here's What the Brand Learned.",
+    "resumen": "It was called “Snap a Pizza, Get a Free Pizza,” and produced informative—and plentiful—results. Papa John’s received more than 30,000 pizza photos from customers, according to global CMO Chris Lyn-Sue ...",
+    "medio": "Adweek",
+    "fecha": "2026-12-18T10:15:00.000Z",
+    "url": "https://www.adweek.com/brand-marketing/30000-papa-johns-customers-sent-in-pizza-pics-heres-what-the-brand-learned/"
+   },
+   {
+    "id": "d698e12e6a7a",
+    "tema": "Marcas globales",
+    "titular": "Apple convinces US judge to cut $110.7 million patent verdict to $2",
+    "resumen": "Apple has convinced a Delaware federal judge to reduce a $110.7 million ​verdict against it for infringing a wireless ‌communications patent to $2.",
+    "medio": "Reuters",
+    "fecha": "2026-12-18T07:32:00.000Z",
+    "url": "https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/"
+   },
+   {
+    "id": "d6a314befb04",
+    "tema": "Marcas en España",
+    "titular": "La emotiva campaña de Navidad de Iberia en la que cambian las reglas del desembarque: \"La prioridad, a veces, debería ser de otros\"",
+    "resumen": "'Desembarque prioritario' es el título del anuncio, que rinde homenaje a la importancia de ponerse en el lugar de los demás y reivindica la empatía y la generosidad de las personas.",
+    "medio": "20minutos",
+    "fecha": "2026-12-18T05:15:00.000Z",
+    "url": "https://www.20minutos.es/television/emotiva-campana-navidad-iberia-que-cambian-las-reglas-desembarque-prioridad-veces-deberia-ser-otros_7075357_0.html"
+   },
+   {
+    "id": "dd77aef73c8e",
+    "tema": "Marcas globales",
+    "titular": "‘Leanne’ Canceled at Netflix After Two Seasons",
+    "resumen": "Netflix has canceled its comedy series Leanne, starring Leanne Morgan, after two seasons. The show’s studio, though, is looking to find it a new home. Leanne’s cancellation at ...",
+    "medio": "The Hollywood Reporter",
+    "fecha": "2026-12-18T01:49:00.000Z",
+    "url": "https://www.hollywoodreporter.com/tv/tv-news/leanne-canceled-2-seasons-netflix-1236780152/"
+   },
+   {
+    "id": "1b1a26c65df5",
+    "tema": "Marcas en España",
+    "titular": "Mercadona subirá el sueldo a sus empleados más de un 6,5 % tras sus «buenos» resultados de 2026",
+    "resumen": "El Comité de Dirección de Mercadona ha acordado destinar 1.300 millones de euros para mejorar el poder adquisitivo de sus trabajadores tras los \"buenos\" resultados.",
+    "medio": "EFE",
+    "fecha": "2026-12-18T01:41:00.000Z",
+    "url": "https://efe.com/economia/2026-12-18/mercadona-subira-sueldo-empleados-mas-65-tras-buenos-resultados-2026/"
+   },
+   {
+    "id": "bcc71e3d2540",
+    "tema": "Campañas y eventos",
+    "titular": "The Most Effective Ads of 2026, According to EDO",
+    "resumen": "EDO measured every national TV ad of 2026 based on how effectively it drove consumer actions that predict future sales, such as brand searches and website visits. Because viewing, engagement, and ...",
+    "medio": "Adweek",
+    "fecha": "2026-12-17T03:00:00.000Z",
+    "url": "https://www.adweek.com/brand-marketing/the-most-effective-ads-of-2026-according-to-edo/"
+   }
+  ],
+  "comunicacion": [
+   {
+    "id": "4b33f3754519",
+    "tema": "Empresa",
+    "titular": "Striking the Optimal Balance Through Changing AI Token Economics",
+    "resumen": "As enterprise AI adoption scales from experimentation to widespread deployment, C-suite leaders are hitting an unexpected financial wall: rapidly rising token consumption. Different workloads have ...",
+    "medio": "Harvard Business Review",
+    "fecha": "2026-12-18T06:20:00.000Z",
+    "url": "https://hbr.org/sponsored/2026/12/striking-the-optimal-balance-through-changing-ai-token-economics?ab=HP-latest-sponsored-7"
+   },
+   {
+    "id": "9d0ace8cfefc",
+    "tema": "Empresa",
+    "titular": "Making It Safe to Speak Up About AI",
+    "resumen": "When leaders ask employees to use AI to challenge assumptions and rethink established ways of working, they’re asking people to take risks that can feel deeply personal. Employees may worry about ...",
+    "medio": "Harvard Business Review",
+    "fecha": "2026-12-18T05:25:00.000Z",
+    "url": "https://hbr.org/2026/12/making-it-safe-to-speak-up-about-ai"
+   },
+   {
+    "id": "dfb29fd045c7",
+    "tema": "Empresa",
+    "titular": "3 M&A Earnout Traps that Can Result in Litigation",
+    "resumen": "Earnouts—provisions that make part of an acquisition price contingent on achieving future milestones—are designed to align buyers’ and sellers’ interests. Yet nearly 30% of earnouts are formally ...",
+    "medio": "Harvard Business Review",
+    "fecha": "2026-12-18T05:15:00.000Z",
+    "url": "https://hbr.org/2026/12/3-ma-earnout-traps-that-can-result-in-litigation"
+   },
+   {
+    "id": "f3921b5fe334",
+    "tema": "Comunicación",
+    "titular": "Imagina impulsa el lanzamiento de LEPAS en España con una activación de influencer marketing",
+    "resumen": "18 DE DICIEMBRE DE 2026 La agencia digital ha liderado la estrategia y gestión de 30 creadores de contenido, además de la cobertura fotográfica y audiovisual del evento de presentación de la nueva marca de automoción del Grupo Chery. Imagina ha acompañado a…",
+    "medio": "Top Comunicación",
+    "fecha": "2026-12-18T13:25:31.000Z",
+    "url": "https://www.topcomunicacion.com/imagina-lanzamiento-lepas-influencer-marketing/"
+   },
+   {
+    "id": "e2bfb2bd9829",
+    "tema": "Comunicación",
+    "titular": "Dircom Norte visita EITB para conocer los retos del grupo audiovisual vasco ante la transformación del consumo de contenidos",
+    "resumen": "Un grupo de socios y socias de Dircom Norte ha visitado la sede de EITB en Bilbao, donde ha mantenido un encuentro con Andoni Aldekoa, director general del grupo audiovisual público vasco; Lontzo Sainz, director de Estrategia y Valor Público, e Isabel…",
+    "medio": "Dircom",
+    "fecha": "2026-12-18T11:05:45.000Z",
+    "url": "https://www.dircom.org/2026/12/18/dircom-norte-visita-eitb-para-conocer-los-retos-del-grupo-audiovisual-vasco-ante-la-transformacion-del-consumo-de-contenidos/"
+   },
+   {
+    "id": "1f3dd4764a0c",
+    "tema": "Comunicación",
+    "titular": "Raquel Ruiz Espinosa encabeza la dirección de marketing y comunicación de Bodegas Sanviver",
+    "resumen": "La compañía incorpora a una profesional con una sólida trayectoria en marketing y comunicación y una amplia experiencia en el sector vitivinícola Bodegas Sanviver, la compañía elaboradora de Zarro, el ...",
+    "medio": "El Publicista",
+    "fecha": "2026-12-18T02:44:00.000Z",
+    "url": "https://www.elpublicista.es/anunciantes/raquel-ruiz-espinosa-encabeza-direccion-marketing-comunicacion"
+   }
+  ]
+ }
+}
