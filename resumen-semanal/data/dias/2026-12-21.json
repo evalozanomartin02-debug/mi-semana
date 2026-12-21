@@ -1,0 +1,350 @@
+{
+ "id": "2026-12-21",
+ "titulo": "lunes, 21 de diciembre",
+ "publicado": "2026-12-21T12:44:55.470Z",
+ "secciones": {
+  "mundo": [
+   {
+    "id": "fdc2a0729b6c",
+    "tema": "Cine y series",
+    "titular": "Carmen Maura recibirá el Goya de Honor 2027 en el año en el que opta a su quinto premio de la Academia",
+    "resumen": "En el palmarés de Carmen Maura (Madrid, 1945) hay que apuntar cuatro Premios Goya, uno de mejor actriz en el Festival de Cannes, un Premio César como mejor actriz de reparto, ...",
+    "medio": "El Mundo",
+    "fecha": "2026-12-21T04:19:00.000Z",
+    "url": "https://www.elmundo.es/cultura/cine/2026/12/21/6b29093cfdddffe8338b458f.html"
+   },
+   {
+    "id": "67de27c75cb8",
+    "tema": "Deporte",
+    "titular": "The seven most intriguing NBA players ahead of trade deadline, 2027 playoffs",
+    "resumen": "As the calendar turns to the new year, we spotlight players who can push their teams over the edge with improved play -- and those who can improve themselves by changing addresses.",
+    "medio": "ESPN",
+    "fecha": "2026-12-21T04:00:00.000Z",
+    "url": "https://www.espn.com/nba/story/_/id/50819571/players-impact-title-race-edwards-davis-irving"
+   },
+   {
+    "id": "ead379920d0b",
+    "tema": "Música",
+    "titular": "David Bisbal llevará su gira mundial a las canteras de granito rosa de O Porriño (Pontevedra)",
+    "resumen": "Se trata de un festival boutique al aire libre desarrollado en las canteras de granito del municipio pontevedrés Podría interesarte: Milo J, Carolina Durante o Carlos Sadness: nuevas incorporaciones a ...",
+    "medio": "El Español",
+    "fecha": "2026-12-21T03:44:00.000Z",
+    "url": "https://www.elespanol.com/treintayseis/vivir/musica/20261221/david-bisbal-llevara-gira-mundial-canteras-granito-rosa-porrino-pontevedra/1003744502117_0.html"
+   },
+   {
+    "id": "38f5997be162",
+    "tema": "Deporte",
+    "titular": "Un ex de la NBA para Sergio Scariolo",
+    "resumen": "El entrenador italiano regresa a la Euroliga con el Hapoel, al que dirigirá mañana por primera vez. Jared Butler, fichaje de peso.",
+    "medio": "AS",
+    "fecha": "2026-12-21T03:42:00.000Z",
+    "url": "https://as.com/baloncesto/euroliga/un-ex-de-la-nba-para-sergio-scariolo-f202612-n/"
+   },
+   {
+    "id": "f733f7b9f65f",
+    "tema": "Deporte",
+    "titular": "La Fórmula 1 cierra una temporada 2026 histórica con récords de asistencia, audiencia digital y expansión comercial",
+    "resumen": "La Fórmula 1 ha publicado el balance oficial de la temporada 2026, confirmando otro año de cifras récord tanto dentro como fuera de la pista. En lo deportivo, el curso ...",
+    "medio": "Mundo Deportivo",
+    "fecha": "2026-12-21T03:17:00.000Z",
+    "url": "https://www.mundodeportivo.com/motor/f1/20261221/1004265558/formula-1-cierra-temporada-2026-historica-records-asistencia-audiencia-digital-expansion-comercial.html"
+   },
+   {
+    "id": "59d37f489d06",
+    "tema": "Personalidades",
+    "titular": "Muere Lance Henriksen, estrella de ‘Aliens’, ‘Terminator’",
+    "resumen": "El pasado 17 de diciembre murió a los 86 años el actor estadounidense Lance Henriksen, uno de los secundarios más reconocibles del cine y televisión, pero solo ahora se ha hecho público y ha ...",
+    "medio": "La Vanguardia",
+    "fecha": "2026-12-21T02:21:00.000Z",
+    "url": "https://www.lavanguardia.com/cultura/20261221/11713798/muere-lance-henriksen-estrella-aliens-terminator.html"
+   },
+   {
+    "id": "108317cc3252",
+    "tema": "Personalidades",
+    "titular": "Muere repentinamente a los 46 años Daniel Betancourth, cantante y 'coach' de 'La Voz'",
+    "resumen": "El cantante ecuatoriano había celebrado su cumpleaños apenas un mes antes de su inesperado fallecimiento en un hospital de Guayaquil ...",
+    "medio": "ABC",
+    "fecha": "2026-12-21T02:08:00.000Z",
+    "url": "https://www.abc.es/gente/muere-repentinamente-anos-daniel-betancourth-cantante-coach-20261221110705-nt.html"
+   },
+   {
+    "id": "d3ca820d1c40",
+    "tema": "Premios",
+    "titular": "Llega 'La bola negra' a Movistar Plus: cuándo se podrá ver la película de Los Javis candidata al Oscar en las plataformas",
+    "resumen": "La aclamada cinta, que aspira a todo en los premios de cine internacionales, llega a Movistar Plus+ tras arrasar en las salas de nuestro país ...",
+    "medio": "ABC",
+    "fecha": "2026-12-21T00:43:00.000Z",
+    "url": "https://www.abc.es/play/cine/noticias/llega-bola-negra-movistar-plus-podra-ver-20261221070000-nt.html"
+   }
+  ],
+  "espana": [
+   {
+    "id": "46291c28f0e3",
+    "tema": "Arte y libros",
+    "titular": "De Xàtiva al Prado y Bilbao: dos grandes exposiciones reivindicarán el legado de Ribera",
+    "resumen": "Dos exposiciones complementarias reunirán alrededor de 60 pinturas, además de dibujos y grabados del artista nacido en Xàtiva, procedentes de más de 30 instituciones europeas y norteamericanas | Caden ...",
+    "medio": "Cadena SER",
+    "fecha": "2026-12-21T03:13:00.000Z",
+    "url": "https://cadenaser.com/comunitat-valenciana/2026/12/21/de-xativa-al-prado-y-bilbao-dos-grandes-exposiciones-reivindicaran-el-legado-de-ribera-radio-xativa/"
+   },
+   {
+    "id": "c089e6d50868",
+    "tema": "Música",
+    "titular": "Raphael anuncia una gira para 2027: «Todavía tengo muchas cosas que compartir con mi público»",
+    "resumen": "Finalizada su gira 'Raphaelísimo' este fin de semana con su concierto en el Movistar Arena de Madrid, Raphael ha anunciado su nueva gira para 2027.",
+    "medio": "EFE",
+    "fecha": "2026-12-21T03:06:00.000Z",
+    "url": "https://efe.com/cultura/2026-12-21/raphael-anuncia-gira-2027-todavia-tengo-muchas-cosas-compartir-publico/"
+   },
+   {
+    "id": "126f8a846882",
+    "tema": "Personalidades",
+    "titular": "Muere a los 86 años Lance Henriksen, el androide Bishop de 'Aliens' y secundario de oro del cine de ciencia ficción",
+    "resumen": "El actor, protagonista de la serie 'Millennium', trabajó en más de 250 proyectos y obtuvo tres nominaciones a los Globos de Oro. Más información: Michael Caine, de comer sardinas en lata al lujo de Ho ...",
+    "medio": "El Español",
+    "fecha": "2026-12-21T03:01:00.000Z",
+    "url": "https://www.elespanol.com/el-cultural/cine/20261221/muere-anos-lance-henriksen-androide-bishop-aliens-secundario-oro-cine-ciencia-ficcion/1003744501975_0.html"
+   },
+   {
+    "id": "145992563073",
+    "tema": "Música",
+    "titular": "La octava edición del Festival de Flamenco de Palencia hará un guiño al centenario de la Generación del 27",
+    "resumen": "El certamen, que se desarrollará durante los meses de enero a abril, contará además con las actuaciones de Argentina, José Valencia, Gregorio Moya, Antonio Reyes, Olga Pericet y los dúos de Al-Blanco ...",
+    "medio": "Cadena SER",
+    "fecha": "2026-12-21T02:53:00.000Z",
+    "url": "https://cadenaser.com/castillayleon/2026/12/21/la-octava-edicion-del-festival-de-flamenco-de-palencia-hara-un-guino-al-centenario-de-la-generacion-del-27-radio-palencia/"
+   },
+   {
+    "id": "f8e48477fe27",
+    "tema": "Deporte",
+    "titular": "Gauff critica el duopolio del tenis masculino de Alcaraz y Sinner: \"Es aburrido. Siempre ganan los mismos\"",
+    "resumen": "\"Antes había más variedad entre los campeones\", añade la norteamericana Coco Gauff no ha tenido un año fácil en 2026. La norteamericana no ha podido ganar ningún torneo en todo el año, siendo finalist ...",
+    "medio": "Cadena SER",
+    "fecha": "2026-12-21T02:06:00.000Z",
+    "url": "https://cadenaser.com/nacional/2026/12/21/gauff-critica-el-duopolio-del-tenis-masculino-de-alcaraz-y-sinner-es-aburrido-siempre-ganan-los-mismos-cadena-ser/"
+   },
+   {
+    "id": "aa06479486b4",
+    "tema": "Deporte",
+    "titular": "Así está la clasificación de LaLiga Hypermotion tras los resultados de los partidos de la jornada 19 disputados hoy, domingo 20 de diciembre",
+    "resumen": "LaLiga Hypermotion sigue al rojo vivo y tras los partidos de la jornada 19 disputados hoy, domingo 20 de diciembre , así queda la clasificación. Los equipos de la zona noble de la clasificación siguen ...",
+    "medio": "La Vanguardia",
+    "fecha": "2026-12-20T15:00:00.000Z",
+    "url": "https://www.lavanguardia.com/deportes/futbol/20261220/0/laliga-segunda-division-2026-2027-resultado-clasificacion-ca-jornada-19-ctx.html"
+   },
+   {
+    "id": "0204e2d7a1b1",
+    "tema": "Música",
+    "titular": "Taylor Swift: \"Lux, de Rosalía, es un disco perfecto al que siempre vuelvo\"",
+    "resumen": "La primera vez que vio Toy Story tenía cinco años. Todavía guarda la cinta VHS de aquel ya lejano 1995. Tres décadas después, Taylor Swift ha dejado de mirar la caja ...",
+    "medio": "El Mundo",
+    "fecha": "2026-12-20T13:48:00.000Z",
+    "url": "https://www.elmundo.es/cultura/musica/2026/12/20/6b250580fc6c83b4088b45ba.html"
+   },
+   {
+    "id": "3702ad185eb8",
+    "tema": "Deporte",
+    "titular": "Marc Márquez conquista en Portugal su décimo mundial: supera a Rossi y rubrica una remontada histórica en 2026",
+    "resumen": "Marc Márquez conquista en Portugal su décimo mundial: supera a Rossi y rubrica una remontada histórica en 2026 ...",
+    "medio": "RTVE",
+    "fecha": "2026-12-20T13:08:00.000Z",
+    "url": "https://www.rtve.es/deportes/20261220/marc-marquez-conquista-portugal-decimo-mundial-supera-rossi-rubrica-remontada-historica-2026-motogp/17301772.shtml"
+   }
+  ],
+  "belgica": [
+   {
+    "id": "e4967b75d195",
+    "tema": "Cine y series",
+    "titular": "\"Kody Presque Normal\" : quand Kody s’emballe (un peu trop) pour la promo de sa série (VIDEO)",
+    "resumen": "Sur le papier, la mission avait tout d’une formalité : capter quelques images promotionnelles pour accompagner ...",
+    "medio": "RTBF",
+    "fecha": "2026-12-21T03:00:00.000Z",
+    "url": "https://www.rtbf.be/article/kody-presque-normal-quand-kody-s-emballe-un-peu-trop-pour-la-promo-de-sa-serie-video-11831785"
+   },
+   {
+    "id": "3d417f432095",
+    "tema": "Deporte",
+    "titular": "Les chiffres des Diables : Matias Fernandez-Pardo et Nicolas Raskin flambent, Senne Lammens s'enfonce dans la crise",
+    "resumen": "En Premier League, Youri Tielemans et Senne Lammens ont encore vécu un dimanche compliqué, puisqu'ils se sont inclinés 3-2 à Arsenal. Voilà Manchester United vingtième et dernier de la Premier League.",
+    "medio": "RTBF",
+    "fecha": "2026-12-21T02:31:00.000Z",
+    "url": "https://www.rtbf.be/article/les-chiffres-des-diables-matias-fernandez-pardo-et-nicolas-raskin-flambent-senne-lammens-s-enfonce-dans-la-crise-11833217"
+   },
+   {
+    "id": "019cc522b986",
+    "tema": "Deporte",
+    "titular": "Face au Club Bruges, le milieu de terrain de l'Union a ajouté cette touche technique à son jeu.",
+    "resumen": "Face à Bruges, Van de Perre a montré qu'il en était largement capable aux côtés d'Adem Zorgane, dont l'intelligence tactique lui offre cette liberté offensive. Auteur de son quatrième but avec l'Union ...",
+    "medio": "DH",
+    "fecha": "2026-12-21T02:08:00.000Z",
+    "url": "https://www.dhnet.be/sports/football/division-1a/union-saint-gilloise/2026/12/21/lavis-de-lexpert-ce-kamiel-van-de-perre-la-pourra-rapidement-pretendre-a-une-place-chez-les-diables-rouges-77R64P5Q5FFUPPTM3UTLMVFQ3Y/"
+   },
+   {
+    "id": "a77ee233cc0c",
+    "tema": "País",
+    "titular": "Les activités à faire pendant les vacances de Noël en Wallonie et à Bruxelles",
+    "resumen": "Cinéma/Enfants Cinémômes rend ses lettres de noblesse au cinéma des plus petits Et si on profitait des fêtes de ...",
+    "medio": "RTBF",
+    "fecha": "2026-12-21T01:08:00.000Z",
+    "url": "https://www.rtbf.be/article/les-activites-a-faire-pendant-les-vacances-de-noel-en-wallonie-et-a-bruxelles-11833246"
+   },
+   {
+    "id": "cc7b88fddf8c",
+    "tema": "País",
+    "titular": "The hijacking Brussels forgot: The extraordinary story of Sabena Flight 571",
+    "resumen": "On his 50th birthday in 1972, Sabena pilot Reginald Levy found himself at the centre of a hijacking that would involve two future Israeli prime ministers.",
+    "medio": "The Brussels Times",
+    "fecha": "2026-12-20T16:00:00.000Z",
+    "url": "https://www.brusselstimes.com/magazine/2451213/the-hijacking-brussels-forgot"
+   },
+   {
+    "id": "422b8be19ad5",
+    "tema": "Deporte",
+    "titular": "Anderlecht n'a pas détruit le Standard, il l'a maîtrisé",
+    "resumen": "On fait dire ce qu'on veut aux chiffres et Standard – Anderlecht a été un excellent rappel de ce que les statistiques ne sont pas tout dans le football, même moderne. À la fin du Clasico, les Rouches ...",
+    "medio": "La Libre",
+    "fecha": "2026-12-20T11:01:00.000Z",
+    "url": "https://www.lalibre.be/sports/football/2026/12/20/anderlecht-na-pas-detruit-le-standard-il-la-maitrise-5RA2UV3JJBGPTO2EZI244YPV4Y/"
+   },
+   {
+    "id": "99fbfd97a2d4",
+    "tema": "País",
+    "titular": "Students' new comic-inspired drawings adorn Antwerp streets",
+    "resumen": "Suske en Wiske album De Dulle Griet, and their drawings were given a permanent place on Willy Vandersteenplein in Antwerp’s Seefhoek district on Sunday. The project marks 60 years since De Dulle Griet ...",
+    "medio": "The Brussels Times",
+    "fecha": "2026-12-19T16:00:00.000Z",
+    "url": "https://www.brusselstimes.com/art-culture/2458837/students-new-comic-inspired-drawings-adorn-antwerp-streets"
+   },
+   {
+    "id": "f340dece6453",
+    "tema": "Cine y series",
+    "titular": "Kody: \"J'ai parfois connu des fans bizarres ou malaisants\"",
+    "resumen": "Dans \"Presque Normal\", le célèbre comédien belge du \"Grand Cactus\" ouvre les portes de sa \"vraie fausse\" vie presque ...",
+    "medio": "La Libre",
+    "fecha": "2026-12-19T03:08:00.000Z",
+    "url": "https://www.lalibre.be/culture/2026/12/19/kody-jai-parfois-connu-des-fans-bizarres-ou-malaisants-56GLGW5KWFCFJHBODEZV6D2PUY/"
+   }
+  ],
+  "marcas": [
+   {
+    "id": "e66335a4cc10",
+    "tema": "Marcas en España",
+    "titular": "SON Estrella Galicia reivindica las salas de conciertos gallegas tras un año con más de cien actuaciones",
+    "resumen": "El proyecto musical cervecero ha reunido en 2026 a más de 80 artistas nacionales e internacionales y ha reforzado su presencia en Galicia, con conciertos en A Coruña, Santiago, Vigo, Lugo y Ourense Te ...",
+    "medio": "El Español",
+    "fecha": "2026-12-21T03:20:00.000Z",
+    "url": "https://www.elespanol.com/quincemil/vivir/musica/20261221/estrella-galicia-reivindica-salas-conciertos-gallegas-ano-cien-actuaciones/1003744502073_0.html"
+   },
+   {
+    "id": "31ee0efef94a",
+    "tema": "Marcas en España",
+    "titular": "Mercadona confirma el origen del café que vende este año en sus supermercados",
+    "resumen": "La cadena de distribución valenciana presidida por Juan Roig aclara la procedencia de cada variedad disponible en sus tiendas ...",
+    "medio": "ABC",
+    "fecha": "2026-12-21T01:18:00.000Z",
+    "url": "https://www.abc.es/espana/comunidad-valenciana/mercadona-confirma-origen-cafe-vende-ano-supermercados-20261221101847-nt.html"
+   },
+   {
+    "id": "304ad0a2c9d6",
+    "tema": "Marcas en España",
+    "titular": "Mercadona subirá el sueldo un 6,5% a sus trabajadores en Extremadura",
+    "resumen": "Los empleados de la compañía en la región también se beneficiarán de una subida adicional vinculada al IPC y recibirán una gratificación extraordinaria de una mensualidad en marzo de 2027. | Cadena SE ...",
+    "medio": "Cadena SER",
+    "fecha": "2026-12-20T23:11:00.000Z",
+    "url": "https://cadenaser.com/extremadura/2026/12/21/mercadona-subira-el-sueldo-un-65-a-sus-trabajadores-en-extremadura-radio-extremadura/"
+   },
+   {
+    "id": "e7a359a56e47",
+    "tema": "Campañas y eventos",
+    "titular": "Being good at what you do counts for little if nobody knows about it",
+    "resumen": "The belief that certain industries have little need for advertising betrays a broader misunderstanding of marketing’s commercial value.",
+    "medio": "Marketing Week",
+    "fecha": "2026-12-20T23:03:00.000Z",
+    "url": "https://www.marketingweek.com/good-counts-little-nobody-knows/"
+   },
+   {
+    "id": "aeac78099853",
+    "tema": "Campañas y eventos",
+    "titular": "What should marketers focus on to grow their brands in 2027?",
+    "resumen": "Driving long-term growth is more about leaning into well-established levers and looking at your category differently, rather than simply tapping into trends.",
+    "medio": "Marketing Week",
+    "fecha": "2026-12-20T23:02:00.000Z",
+    "url": "https://www.marketingweek.com/focus-grow-brands-2027/"
+   },
+   {
+    "id": "7c8a0b930130",
+    "tema": "Marcas globales",
+    "titular": "LVMH Reorganization Moves Ahead as Arnaults Sidestep Final Regulatory Hurdle",
+    "resumen": "France’s financial markets authority, the AMF, has exempted the Arnault family from launching takeover bids for Christian Dior and… - Modaes Global ...",
+    "medio": "Modaes",
+    "fecha": "2026-12-20T22:36:00.000Z",
+    "url": "https://www.modaes.com/global/companies/the-arnaults-clear-the-final-regulatory-hurdle-to-restructure-lvmh-without-resorting-to-takeover-bids"
+   }
+  ],
+  "comunicacion": [
+   {
+    "id": "789ccd1908ab",
+    "tema": "Empresa",
+    "titular": "How McDonald’s Is Reinventing Its Strategy",
+    "resumen": "This week we’re sharing Management Tips based on HBR Executive Live events from the past year. In August, McDonald’s Chairman and CEO Chris Kempczinski shared how the company is navigating shifting ...",
+    "medio": "Harvard Business Review",
+    "fecha": "2026-12-20T16:00:00.000Z",
+    "url": "https://hbr.org/tip/2026/12/how-mcdonalds-is-reinventing-its-strategy"
+   },
+   {
+    "id": "2bba5e8f2c98",
+    "tema": "Empresa",
+    "titular": "Grieving a Career You No Longer Have",
+    "resumen": "Losing a career you once loved can bring a profound sense of grief, disrupting your identity, sense of purpose, and vision for the future. Yet this kind of loss often goes unrecognized, leaving people ...",
+    "medio": "Harvard Business Review",
+    "fecha": "2026-12-15T05:04:00.000Z",
+    "url": "https://hbr.org/2026/12/grieving-a-career-you-no-longer-have"
+   },
+   {
+    "id": "755c91b2cde7",
+    "tema": "Empresa",
+    "titular": "How CEOs Can Tell They’re Losing the Board’s Confidence",
+    "resumen": "Find new ideas and classic advice on strategy, innovation and leadership, for global leaders from the world's best business and management experts.",
+    "medio": "Harvard Business Review",
+    "fecha": "2026-12-14T23:39:00.000Z",
+    "url": "https://en.hbr.org/2026/12/is-fear-undermining-your-ai-transformation?ab=HP-topics-image-27"
+   },
+   {
+    "id": "a732dfc60b65",
+    "tema": "Comunicación",
+    "titular": "Terreno Barrio Hotel, galardonado por su diseño interior y su modelo de sostenibilidad",
+    "resumen": "POR REDACCIÓN, 21 DE DICIEMBRE DE 2026 Terreno Barrio Hotel se consolida como una de las propuestas más singulares de la nueva hotelería mediterránea tras recibir dos importantes galardones internacionales, por un lado, en el ámbito de la arquitectura y el…",
+    "medio": "Top Comunicación",
+    "fecha": "2026-12-21T11:20:46.000Z",
+    "url": "https://www.topcomunicacion.com/terreno-barrio-hotel-galardonado-por-su-diseno-interior-y-su-modelo-de-sostenibilidad/"
+   },
+   {
+    "id": "db2be2724359",
+    "tema": "Comunicación",
+    "titular": "WTTC Sevilla 2019: comunicación y eventos al servicio del posicionamiento de una ciudad",
+    "resumen": "POR PILAR MENA, SOCIA DIRECTORA DE EUROMEDIA COMUNICACIÓN / 21 DE DIDIEMBRE DE 2026 La Cumbre Mundial del WTTC reunió en Sevilla a 1.650 delegados y representantes de unas 140 corporaciones. Desde Euromedia Comunicación, donde participamos en la organización,…",
+    "medio": "Top Comunicación",
+    "fecha": "2026-12-21T08:14:29.000Z",
+    "url": "https://www.topcomunicacion.com/wttc-sevilla-2019-comunicacion-eventos/"
+   },
+   {
+    "id": "114ad0ea92a5",
+    "tema": "Medios",
+    "titular": "Tech News | Today's Latest Technology News | Reuters",
+    "resumen": "Find latest technology news from every corner of the globe at Reuters.com, your online source for breaking international news coverage.",
+    "medio": "Reuters",
+    "fecha": "2026-12-21T03:57:00.000Z",
+    "url": "https://www.reuters.com/technology/"
+   },
+   {
+    "id": "c262836e5eef",
+    "tema": "Comunicación",
+    "titular": "Christopher Aguilar (La Martinuca): \"Una marca se construye tomando muchas pequeñas decisiones con un criterio compartido\"",
+    "resumen": "Convertir un producto tan cotidiano como la tortilla de patatas en objeto de deseo y construir a su alrededor una marca aspiracional ha sido la apuesta de La Martinuca durante sus primeros cinco años ...",
+    "medio": "El Publicista",
+    "fecha": "2026-12-17T16:00:00.000Z",
+    "url": "https://www.elpublicista.es/entrevistas/christopher-aguilar-martinuca-marca-construye-tomando-muchas"
+   }
+  ]
+ }
+}
