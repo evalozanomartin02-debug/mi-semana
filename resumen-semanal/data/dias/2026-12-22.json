@@ -1,0 +1,350 @@
+{
+ "id": "2026-12-22",
+ "titulo": "martes, 22 de diciembre",
+ "publicado": "2026-12-22T12:29:05.302Z",
+ "secciones": {
+  "mundo": [
+   {
+    "id": "939b16824e1f",
+    "tema": "Deporte",
+    "titular": "In Orlando, the NBA’s G League Showcase and Florida’s largest anime convention meet",
+    "resumen": "ORLANDO — Every December, the halls of the Hyatt Regency Orlando and the Orange County Convention Center are full of costumed romantics trying to make their way. Some wear the uniforms and hoodies of ...",
+    "medio": "The New York Times",
+    "fecha": "2026-12-22T03:44:00.000Z",
+    "url": "https://www.nytimes.com/athletic/7881772/2026/12/22/nba-g-league-showcase-orlando-anime-convention/"
+   },
+   {
+    "id": "35d85a9b6a78",
+    "tema": "Deporte",
+    "titular": "Luka Doncic mete 39 puntos y suma 14 partidos este curso superando los 35, el tope en la NBA",
+    "resumen": "Luka Doncic firmó 39 puntos (5 triples), 6 rebotes y 7 asistencias para que los Lakers ganasen 109-108 a los Pacers para sumar su quinta victoria consecutiva. Es el decimocuarto partido de Doncic con ...",
+    "medio": "Marca",
+    "fecha": "2026-12-21T23:26:00.000Z",
+    "url": "https://www.marca.com/baloncesto/nba/2026/12/22/luka-doncic-mete-39-puntos-suma-14-partidos-curso-superando-35-tope-nba-video.html"
+   },
+   {
+    "id": "27446835cc98",
+    "tema": "Personalidades",
+    "titular": "Muere Richard Portnow, actor de ‘Los soprano’, ‘Seven’ y eterna estrella invitada",
+    "resumen": "Ha fallecido Richard Portnow, conocido por su papel en 'Los soprano' y por ser estrella invitada en 'Seven' y muchas series.",
+    "medio": "AS",
+    "fecha": "2026-12-21T22:29:00.000Z",
+    "url": "https://as.com/meristation/series/muere-richard-portnow-actor-de-los-soprano-seven-y-eterna-estrella-invitada-f202612-n/"
+   },
+   {
+    "id": "f1837f9545be",
+    "tema": "Personalidades",
+    "titular": "Frankie Valli, Four Seasons frontman and the inspiration behind Jersey Boys, dies aged 92",
+    "resumen": "Leader of band whose chart-topping story became Jersey Boys musical was a powerful vocalist known for hits such as Working My Way Back to You and Walk Like a Man ...",
+    "medio": "The Guardian",
+    "fecha": "2026-12-21T20:31:00.000Z",
+    "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92"
+   },
+   {
+    "id": "a313da466f2c",
+    "tema": "Premios",
+    "titular": "Pearl S. Buck, Premio Nobel de Literatura: “El propio crecimiento contiene el germen de la felicidad, porque avanzar y transformarse también forma parte de una vida plena”",
+    "resumen": "La escritora estadounidense, galardonada con el Nobel de Literatura en 1938, defendía una visión de la felicidad vinculada al desarrollo personal, el aprendizaje y la capacidad de evolucionar ...",
+    "medio": "El Confidencial",
+    "fecha": "2026-12-21T19:00:00.000Z",
+    "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-22/pearl-s-buck-premio-nobel-de-literatura_4488954/"
+   },
+   {
+    "id": "979e0adf7210",
+    "tema": "Deporte",
+    "titular": "Alberto Contador (44 años), dos veces ganador del Tour de Francia: \"Yo echaba la Primitiva y la Bonoloto con mi paga para intentar comprar una bicicleta, porque la que tenía ...",
+    "resumen": "El de Pinto recordó algunas de las anécdotas que marcaron su juventud y sus inicios en el mundo del ciclismo en una reciente entrevista concedida al canal de YouTube 'La Obsesión Ciclista de Fred' ...",
+    "medio": "Sport",
+    "fecha": "2026-12-21T16:00:00.000Z",
+    "url": "https://www.sport.es/es/noticias/ciclismo/alberto-contador-ganador-tour-francia-primitiva-bonoloto-137613462"
+   },
+   {
+    "id": "fd20a2699107",
+    "tema": "Cine y series",
+    "titular": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+    "resumen": "Brand New Day in first few days as Dune: Part Three helps drive the biggest weekend in North American box office history ...",
+    "medio": "The Guardian",
+    "fecha": "2026-12-21T13:25:00.000Z",
+    "url": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office"
+   },
+   {
+    "id": "e1c02eaa865b",
+    "tema": "Personalidades",
+    "titular": "Muere Daniel Betancourth, cantante ecuatoriano, a los 46 años",
+    "resumen": "El cantante pop ecuatoriano Daniel Betancourth falleció a los 46 años tras sufrir un paro cardíaco en Guayaquil.",
+    "medio": "Billboard",
+    "fecha": "2026-12-21T11:44:00.000Z",
+    "url": "https://www.billboard.com/espanol/noticias/muere-daniel-betancourth-cantante-ecuatoriano-46-anos-1236411335/"
+   }
+  ],
+  "espana": [
+   {
+    "id": "2cd70a35d9c2",
+    "tema": "Deporte",
+    "titular": "Nick Kyrgios: \"Alcaraz tiene la mentalidad de Nadal, el talento de Federer y la capacidad de Novak para rendir en los momentos decisivos, y puede ser muy sólido siempre\"",
+    "resumen": "Kyrgios ve en Alcaraz una combinación de la mentalidad de Rafa Nadal, el talento de Roger Federer y la capacidad de Novak Djokovic para responder en los momentos más complicados. Una mezcla que, en su ...",
+    "medio": "Sport",
+    "fecha": "2026-12-22T04:06:00.000Z",
+    "url": "https://www.sport.es/es/noticias/tenis/nick-kyrgios-alcaraz-mentalidad-nadal-137747075"
+   },
+   {
+    "id": "ad7ae3dff983",
+    "tema": "Premios",
+    "titular": "Aurora Rodríguez Osorio y Abigail Sañaba Mangue han cantado el segundo cuarto premio, el 63042",
+    "resumen": "El primero de los dos cuartos premios de la Lotería de Navidad 2026, dotado con 20.000 euros al décimo, ha recaído en el número 83256.",
+    "medio": "RTVE",
+    "fecha": "2026-12-22T03:05:00.000Z",
+    "url": "https://www.rtve.es/rtve/20261222/cuartos-premios-loteria-navidad-2026-donde-tocado/17364666.shtml"
+   },
+   {
+    "id": "e908fe176924",
+    "tema": "Arte y libros",
+    "titular": "El Museo del Prado celebra en Buenos Aires (Argentina) un encuentro presencial con seguidores de sus redes sociales",
+    "resumen": "El Museo del Prado ha celebrado en Buenos Aires su segundo encuentro presencial con seguidores de sus redes sociales fuera de España, según ha informado el Museo.",
+    "medio": "Europa Press",
+    "fecha": "2026-12-22T02:19:00.000Z",
+    "url": "https://www.europapress.es/cultura/exposiciones-00131/noticia-museo-prado-celebra-buenos-aires-argentina-encuentro-presencial-seguidores-redes-sociales-20261222101939.html"
+   },
+   {
+    "id": "7551f198354d",
+    "tema": "Deporte",
+    "titular": "Carlos Alcaraz (23 años): \"No he necesitado mucho para ser feliz. Crecí en un entorno cariñoso y sé que las pequeñas cosas marcan la diferencia: tenía el sueño de ser ...",
+    "resumen": "Nació en El Palmar, una pedanía de Murcia. Es hijo de Carlos Alcaraz González, que también fue tenista y llegó a ser el 9 63º clasificado de la ATP, y Virginia Garfia Escandón. Tiene un hermano mayor, ...",
+    "medio": "Sport",
+    "fecha": "2026-12-22T01:00:00.000Z",
+    "url": "https://www.sport.es/es/noticias/tenis/carlos-alcaraz-23-anos-he-137735324"
+   },
+   {
+    "id": "af26745f333c",
+    "tema": "Deporte",
+    "titular": "Lorenzo y por qué sí iría a una cena con Marc Márquez, Rossi y Agostini",
+    "resumen": "Jorge Lorenzo ha vuelto a estar de actualidad... debido a las constantes declaraciones de Valentino Rossi sobre 2015. El pentacampeón mundial, de nuevo, se ha visto envuelto en los ataques del de Tavu ...",
+    "medio": "Marca",
+    "fecha": "2026-12-22T00:10:00.000Z",
+    "url": "https://www.marca.com/motor/motogp/2026/12/22/lorenzo-iria-cena-marc-marquez-rossi-agostini.html"
+   },
+   {
+    "id": "59085bdeb5a1",
+    "tema": "Música",
+    "titular": "Así suenan las propuestas de Isabel Aaiún y Vicco para el Benidorm Fest 2027: dónde escuchar las otras 16",
+    "resumen": "Las 18 canciones del Benidorm Fest ya se pueden escuchar en plataformas digitales: explicamos cómo disfrutar de todas estas propuestas de manera gratuita.",
+    "medio": "AS",
+    "fecha": "2026-12-21T23:04:00.000Z",
+    "url": "https://as.com/tikitakas/musica/asi-suenan-las-propuestas-de-isabel-aaiun-y-vicco-para-el-benidorm-fest-2027-donde-escuchar-las-otras-16-f202612-n/"
+   },
+   {
+    "id": "3b4e122d7ddd",
+    "tema": "Personalidades",
+    "titular": "Muere a los 84 años el periodista Manuel Rodríguez Mora, con una larga trayectoria en EFE",
+    "resumen": "El periodista y escritor ciudadrealeño Manuel Rodríguez Mora falleció a los 84 años el pasado jueves en Madrid.",
+    "medio": "EFE",
+    "fecha": "2026-12-21T10:56:00.000Z",
+    "url": "https://efe.com/cultura/2026-12-21/muere-periodista-manuel-rodriguez-mora-efe/"
+   },
+   {
+    "id": "6d70527c8736",
+    "tema": "Premios",
+    "titular": "La Academia de Cine lo hace oficial: Carmen Maura recibirá el Goya de Honor en los Premios Goya 2027",
+    "resumen": "Carmen Maura ya tiene su Goya de Honor. La actriz madrileña, de 81 años, recibirá el reconocimiento de la Academia de Cine el próximo 6 de febrero en el Navarra Arena ...",
+    "medio": "Mundo Deportivo",
+    "fecha": "2026-12-21T10:15:00.000Z",
+    "url": "https://www.mundodeportivo.com/elotromundo/television/20261221/1004265739/academia-cine-oficial-carmen-maura-recibira-goya-honor-premios-goya-2027-dct.html"
+   }
+  ],
+  "belgica": [
+   {
+    "id": "d7df88174d1e",
+    "tema": "Premios",
+    "titular": "Pierre Lemaître, vainqueur du Prix Goncourt en 2013, appelle «les gens de sa génération» à voter LFI",
+    "resumen": "Soutien affirmé de La France Insoumise depuis quatorze ans, l’écrivain Pierre Lemaître, Prix Goncourt en 2013 pour Au revoir là-haut, a publié ce week-end une tribune dans les colonnes du journal Le M ...",
+    "medio": "Le Figaro",
+    "fecha": "2026-12-22T01:07:00.000Z",
+    "url": "https://video.lefigaro.fr/figaro/politique/pierre-lemaitre-vainqueur-du-prix-gonocourt-en-2013-appelle-les-gens-de-sa-generation-a-voter-lfi-20261222"
+   },
+   {
+    "id": "796c87c89b23",
+    "tema": "Deporte",
+    "titular": "Bruxelles : des coups de feu signalés près d’une station de métro à Anderlecht",
+    "resumen": "Des coups de feu ont été tirés lundi soir près de la station de métro Clemenceau, à Anderlecht. La police s’est rendue sur place pour constater les faits.",
+    "medio": "Le Soir",
+    "fecha": "2026-12-21T23:11:00.000Z",
+    "url": "https://www.lesoir.be/789770/article/2026-12-22/bruxelles-des-coups-de-feu-signales-pres-dune-station-de-metro-anderlecht"
+   },
+   {
+    "id": "8e0013a45d0b",
+    "tema": "Deporte",
+    "titular": "Un an plus tard, Anderlecht retrouve la troisième place et rêve… de la deuxième",
+    "resumen": "Cela faisait un an que le RSCA n’avait plus été sur le podium en Pro League. Aujourd’hui troisième du championnat alors qu’il était largué à sept unités du top 3 il y a deux mois à peine, Anderlecht c ...",
+    "medio": "Le Soir",
+    "fecha": "2026-12-21T11:00:00.000Z",
+    "url": "https://www.lesoir.be/789723/article/2026-12-21/un-plus-tard-anderlecht-retrouve-la-troisieme-place-et-reve-de-la-deuxieme"
+   },
+   {
+    "id": "cac3f9df8677",
+    "tema": "Deporte",
+    "titular": "L'Union Saint-Gilloise peut nourrir des regrets face au Club Bruges : une occasion manquée de frapper un grand coup dans la course au titre",
+    "resumen": "Dominants et par deux fois devant au score, les Saint-Gillois ont dû se contenter d'un partage (2-2) face aux Brugeois. Ils conservent quatre ...",
+    "medio": "La Libre",
+    "fecha": "2026-12-20T23:28:00.000Z",
+    "url": "https://www.lalibre.be/sports/football/2026/12/21/lunion-saint-gilloise-peut-nourrir-des-regrets-face-au-club-bruges-une-occasion-manquee-de-frapper-un-grand-coup-dans-la-course-au-titre-6DL3AUKZ2FEQTJMJ4UVXMPDLDU/"
+   },
+   {
+    "id": "9ca55c92c79f",
+    "tema": "País",
+    "titular": "Fourth Century mosaic uncovered in Greece",
+    "resumen": "Archaeologists uncover a 150-square-metre mosaic in northern Greece at the royal gymnasium where Alexander the Great was educated.",
+    "medio": "The Brussels Times",
+    "fecha": "2026-12-20T16:00:00.000Z",
+    "url": "https://www.brusselstimes.com/art-culture/2460258/fourth-century-mosaic-uncovered-in-greece"
+   },
+   {
+    "id": "6852ade8c6cf",
+    "tema": "País",
+    "titular": "€500m EU-backed aid unveiled for Portuguese businesses hit by Storm Kristin",
+    "resumen": "Portuguese firms hit by 2026 storms to benefit from €500m funding for recovery and future-proofing against extreme weather.",
+    "medio": "The Brussels Times",
+    "fecha": "2026-12-20T16:00:00.000Z",
+    "url": "https://www.brusselstimes.com/2460009/e500m-eu-backed-aid-unveiled-for-portuguese-businesses-hit-by-storm-kristin"
+   },
+   {
+    "id": "770d152484e3",
+    "tema": "País",
+    "titular": "EIB grants €73m loan to La Rioja in Spain for major revamp of public services",
+    "resumen": "EU-backed investment in La Rioja includes energy-efficient buildings and expanded healthcare facilities, signalling renewed focus on transition region improvement.",
+    "medio": "The Brussels Times",
+    "fecha": "2026-12-20T16:00:00.000Z",
+    "url": "https://www.brusselstimes.com/eu-affairs/2459995/eib-grants-e73m-loan-to-la-rioja-in-spain-for-major-revamp-of-public-services/"
+   }
+  ],
+  "marcas": [
+   {
+    "id": "1a03ad15634e",
+    "tema": "Campañas y eventos",
+    "titular": "Fotocasa lleva el portal de Belén a las calles de Madrid en su nueva campaña de Navidad",
+    "resumen": "Fotocasa lleva el espíritu de la Navidad a las calles de Madrid con una nueva campaña publicitaria, elaborada junto a la agencia Coyote, que convierte el tradicional portal de Belén en una invitación ...",
+    "medio": "Europa Press",
+    "fecha": "2026-12-22T04:17:00.000Z",
+    "url": "https://www.europapress.es/comunicados/empresas-00908/noticia-comunicado-fotocasa-lleva-portal-belen-calles-madrid-nueva-campana-navidad-20261222121849.html"
+   },
+   {
+    "id": "fd66c615d9a3",
+    "tema": "Marcas en España",
+    "titular": "De icono surcoreano a proyecto 100% español: vuelve Galloper, la marca que popularizó el Mitsubishi Montero",
+    "resumen": "Impulsada por capital 100% español y el fabricante asiático Anhui Coronet, la histórica firma del 4x4 regresa al mercado español con dos modelos puros: el todoterreno Gredos y la 'pick-up' Anayet ...",
+    "medio": "El Confidencial",
+    "fecha": "2026-12-22T00:03:00.000Z",
+    "url": "https://www.elconfidencial.com/motor/2026-12-22/galloper-renace-en-espana-todoterrenos-1hms_4485321/"
+   },
+   {
+    "id": "34fb42ac679e",
+    "tema": "Marcas globales",
+    "titular": "Kevin Durant ‘Shocked And Saddened’ That Nike Ended Lifetime Deal",
+    "resumen": "Durant confirmed that Nike ended its business relationship with him because he has invested in a new youth basketball circuit that competes with Nike’s youth programs.",
+    "medio": "Forbes",
+    "fecha": "2026-12-21T19:18:00.000Z",
+    "url": "https://www.forbes.com/sites/markmedina/2026/12/21/kevin-durant-shocked-and-saddened-that-nike-ended-lifetime-deal/"
+   },
+   {
+    "id": "f82a777d8933",
+    "tema": "Marcas en España",
+    "titular": "Movistar se suma a la iniciativa 'Algoritmo Seguro Ya' de UNICEF España",
+    "resumen": "Movistar se ha adherido a la iniciativa 'Algoritmo Seguro Ya', impulsada por UNICEF España para promover entornos digitales seguros para niños, niñas y adolescentes y fomentar una conversación social ...",
+    "medio": "Europa Press",
+    "fecha": "2026-12-21T15:23:00.000Z",
+    "url": "https://www.europapress.es/epsocial/responsables/noticia-movistar-suma-iniciativa-algoritmo-seguro-ya-unicef-espana-20261222132349.html"
+   },
+   {
+    "id": "718298fffd46",
+    "tema": "Campañas y eventos",
+    "titular": "Virtual Vanguard: Beyond the North Star with Michael Ventura",
+    "resumen": "We spent an hour with speaker, author, and founder of Equalls Michael Ventura dissecting what we do next. Michael’s foremost provocation on life after north stars is this: purpose isn’t one fixed ...",
+    "medio": "Adweek",
+    "fecha": "2026-12-21T13:35:00.000Z",
+    "url": "https://www.adweek.com/brand-marketing/virtual-vanguard-beyond-the-north-star-with-michael-ventura/"
+   },
+   {
+    "id": "3ada9855f6db",
+    "tema": "Marcas globales",
+    "titular": "Galaxy S27 Ultra Release Date: Samsung’s Price Problem Gets Worse",
+    "resumen": "The Galaxy S27 Ultra is tipped to cost more but miss a key speed upgrade, while the cheaper Galaxy S27 Pro reportedly gets the Ultra's display. Here's what changes.",
+    "medio": "Forbes",
+    "fecha": "2026-12-21T12:37:00.000Z",
+    "url": "https://www.forbes.com/sites/jaymcgregor/2026/12/21/samsung-galaxy-s27-ultra-ram-storage-price-galaxy-s27-pro-display/"
+   },
+   {
+    "id": "51f01a8b71a8",
+    "tema": "Marcas globales",
+    "titular": "Netflix’s Best New Show Has A 97% Rotten Tomatoes Score And Elizabeth Olsen",
+    "resumen": "Netflix has a new show with a 97% critic score and a 93% audience score, starring Scarlet Witch herself, Elizabeth Olsen.",
+    "medio": "Forbes",
+    "fecha": "2026-12-21T08:31:00.000Z",
+    "url": "https://www.forbes.com/sites/paultassi/2026/12/21/netflixs-best-new-show-has-a-97-rotten-tomatoes-score-and-elizabeth-olsen/"
+   },
+   {
+    "id": "93e644520171",
+    "tema": "Campañas y eventos",
+    "titular": "Stagwell Sells Brands Ads Only Bots Will Read",
+    "resumen": "A Mobian partnership lets advertisers put brand facts in front of AI agents, giving publishers a way to make money from bot traffic.",
+    "medio": "Adweek",
+    "fecha": "2026-12-21T05:00:00.000Z",
+    "url": "https://www.adweek.com/media/stagwell-agent-ads-brands-advertise-ai-mobian/"
+   }
+  ],
+  "comunicacion": [
+   {
+    "id": "569a9c21129d",
+    "tema": "Empresa",
+    "titular": "Don’t Postpone Happiness for Professional Success",
+    "resumen": "This week we’re sharing Management Tips based on HBR Executive Live events from the past year. It’s easy to convince yourself that you’ll reclaim your personal life after the next professional ...",
+    "medio": "Harvard Business Review",
+    "fecha": "2026-12-21T21:02:00.000Z",
+    "url": "https://hbr.org/tip/2026/12/dont-postpone-happiness-for-professional-success"
+   },
+   {
+    "id": "e34d3a18ed23",
+    "tema": "Empresa",
+    "titular": "When Green Means Cheaper, Faster, and Better",
+    "resumen": "The backlash against data centers illustrates the dangers of allowing shifting political and public attitudes to dictate corporate sustainability strategies. When it comes to climate change, the ...",
+    "medio": "Harvard Business Review",
+    "fecha": "2026-12-21T05:25:00.000Z",
+    "url": "https://hbr.org/2026/12/when-green-means-cheaper-faster-and-better"
+   },
+   {
+    "id": "a4c39d4ef164",
+    "tema": "Empresa",
+    "titular": "2026: The Year of Overwork and Overwhelm",
+    "resumen": "Keeping up with work has become increasingly difficult as employees face heavier workloads, fewer resources, and new demands fueled by AI. Throughout 2026, HBR explored the many dimensions of overwork ...",
+    "medio": "Harvard Business Review",
+    "fecha": "2026-12-21T05:05:00.000Z",
+    "url": "https://hbr.org/2026/12/2026-the-year-of-overwork-and-overwhelm"
+   },
+   {
+    "id": "902c4e346d13",
+    "tema": "Comunicación",
+    "titular": "KREAB adquiere Sthlm Urban Advisors",
+    "resumen": "POR REDACCIÓN, 22 DE DICIEMBRE DE 2026 KREAB ha firmado un acuerdo para adquirir Sthlm Urban Advisors, consultora sueca especializada en servicios de asesoramiento en desarrollo urbano, sector inmobiliario, infraestructuras y turismo. Sthlm Urban Advisors…",
+    "medio": "Top Comunicación",
+    "fecha": "2026-12-22T09:22:11.000Z",
+    "url": "https://www.topcomunicacion.com/kreab-adquiere-sthlm-urban-advisors/"
+   },
+   {
+    "id": "00007c143049",
+    "tema": "Comunicación",
+    "titular": "La reputación de las instituciones públicas: ¿Cuánto cuesta un indulto?",
+    "resumen": "La concesión del indulto parcial al exfiscal general del Estado, Álvaro García Ortiz, por parte del Gobierno en funciones de ...",
+    "medio": "PRNoticias",
+    "fecha": "2026-12-21T16:00:00.000Z",
+    "url": "https://prnoticias.com/2026/12/22/la-reputacion-de-las-instituciones-publicas-cuanto-cuesta-un-indulto/"
+   },
+   {
+    "id": "702eb85a42a9",
+    "tema": "Comunicación",
+    "titular": "Nieves Rey llama a superar la ‘trampa de la productividad’ y aprovechar la IA para reforzar el valor estratégico",
+    "resumen": "Nieves Rey comparte con los asociados de Dircom Canarias las conclusiones del estudio sobre IA y los retos de su aplicación en Comunicación.",
+    "medio": "Dircom",
+    "fecha": "2026-12-20T23:30:00.000Z",
+    "url": "https://www.dircom.org/2026/12/21/nieves-rey-llama-a-superar-la-trampa-de-la-productividad-y-aprovechar-la-ia-para-reforzar-el-valor-estrategico/"
+   }
+  ]
+ }
+}
