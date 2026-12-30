@@ -1,0 +1,305 @@
+{
+ "id": "2026-12-30",
+ "titulo": "miércoles, 30 de diciembre",
+ "publicado": "2026-12-30T12:37:42.463Z",
+ "secciones": {
+  "mundo": [
+   {
+    "id": "04033ef81b06",
+    "tema": "Deporte",
+    "titular": "NBA Power Rankings: Where all 30 teams stand entering 2027",
+    "resumen": "Cooper Flagg celebrated turning 20 by winning his first Western Conference Player of the Week award after he averaged 36.3 points, 7.3 rebounds, 12.3 assists, 1.3 blocks and 1.0 steals per game to ...",
+    "medio": "ESPN",
+    "fecha": "2026-12-30T04:00:00.000Z",
+    "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027"
+   },
+   {
+    "id": "2e95a6fdfbc8",
+    "tema": "Deporte",
+    "titular": "Carlos Sastre, ganador del Tour de Francia, compara la forma de vivir el ciclismo en España, Francia e Italia: \"El Tour es mucho más serio y clásico, es mucho más grande ...",
+    "resumen": "La comparación tiene interés porque no convierte las tres pruebas en versiones de una misma carrera. Hay prestigio, pero también emociones distintas. Correr en casa o sentirse acompañado por una ...",
+    "medio": "Sport",
+    "fecha": "2026-12-30T03:00:00.000Z",
+    "url": "https://www.sport.es/es/noticias/ciclismo/carlos-sastre-ganador-tour-francia-137925807"
+   },
+   {
+    "id": "218aacfc11d0",
+    "tema": "Deporte",
+    "titular": "‘It still shocks me to think about’: Kathryn Nesbitt on making World Cup history with all-female referee crew",
+    "resumen": "The chemist turned soccer official had an eventful year, headlined by her work at this summer’s men’s World Cup. She reflects on a career spent breaking barriers ...",
+    "medio": "The Guardian",
+    "fecha": "2026-12-30T02:00:00.000Z",
+    "url": "https://www.theguardian.com/football/2026/dec/30/kathryn-nesbitt-world-cup-female-referees"
+   },
+   {
+    "id": "f2d13a2f03b5",
+    "tema": "Personalidades",
+    "titular": "Muere Carlos Robles, actor en 'Aguila Roja', tras precipitarse desde el tejado de una nave industrial en Pepino (Toledo)",
+    "resumen": "El trabajador de 46 años que falleció el pasado lunes tras caer desde una altura de 10 metros en el polígono industrial de Pepino (Toledo) ha resultado ser Carlos Robles, actor de acción que participó ...",
+    "medio": "La Vanguardia",
+    "fecha": "2026-12-30T00:37:00.000Z",
+    "url": "https://www.lavanguardia.com/gente/20261230/11719278/muere-actor-carlos-robles-precipitarse-tejado-nave-industrial-pepino-toledo.html"
+   },
+   {
+    "id": "80a27191e688",
+    "tema": "Cine y series",
+    "titular": "Confirmado por Netflix: Luis Zahera vuelve con su serie más divertida este 1 de enero",
+    "resumen": "La comedia de Netflix recibió un espaldarazo inmediato de la plataforma roja, que la renovó por dos temporadas más tras su estreno.",
+    "medio": "20minutos",
+    "fecha": "2026-12-29T23:41:00.000Z",
+    "url": "https://www.20minutos.es/cinemania/series/animal-netflix-luis-zahera-serie-divertida-estreno-enero_7078123_0.html"
+   },
+   {
+    "id": "1b8ccb44c8b4",
+    "tema": "Premios",
+    "titular": "¿Escándalo científico? La IA destapa casi un millar de estudios con datos sospechosos, algunos firmados por premios Nobel",
+    "resumen": "Varias investigaciones independientes han detectado cientos de publicaciones con números inventados, imágenes duplicadas y varios errores técnicos ...",
+    "medio": "El Periódico",
+    "fecha": "2026-12-29T09:59:00.000Z",
+    "url": "https://www.elperiodico.com/es/sociedad/20261229/escandalo-cientifico-ia-destapa-fraude-estudios-cientificos-polemica-137911840"
+   },
+   {
+    "id": "dc899fecda68",
+    "tema": "Premios",
+    "titular": "TVE saca la artillería en el último 'Telediario' del año: ganadoras de premios Oscar, Goya y Princesa de Asturias, en el resumen de Del Amor",
+    "resumen": "Carmen Machi, Fernando Tejero, J.A. Bayona, Alejandro Amenábar y Carla Simón encabezan la entrega de este jueves 31 de diciembre en ambos 'Telediarios' ...",
+    "medio": "El Confidencial",
+    "fecha": "2026-12-29T06:29:00.000Z",
+    "url": "https://www.elconfidencial.com/television/programas-tv/2026-12-29/telediario-resumen-del-ano-carlos-del-amor-invitados-la1-tve_4495644/"
+   },
+   {
+    "id": "382a455fb066",
+    "tema": "Premios",
+    "titular": "El ‘no Balón de Oro’ de Raúl cumple 25 años ¿Cuánto costaría fichar hoy al eterno ‘7’?",
+    "resumen": "El 17 de diciembre de 2001, Owen le ‘arrebató’ un seguramente más mereció galardón. Un análisis de ‘Betfair’ sitúa el valor actual que tendría Raúl en 115M€ ...",
+    "medio": "AS",
+    "fecha": "2026-12-29T06:04:00.000Z",
+    "url": "https://as.com/futbol/el-no-balon-de-oro-de-raul-cumple-25-anos-cuanto-costaria-fichar-hoy-al-eterno-7-f202612-n/"
+   }
+  ],
+  "espana": [
+   {
+    "id": "b5daac68d7fb",
+    "tema": "Deporte",
+    "titular": "La petición de Cucurella para el próximo derbi: \"Nos iríamos expulsados los dos\"",
+    "resumen": "La Selección Española de Fútbol ha compartido en sus redes sociales un divertido vídeo en el que Cucurella, Pedro Porro, David Raya y Álex Baena participan en el tradicional amigo invisible. Las risas ...",
+    "medio": "Marca",
+    "fecha": "2026-12-30T03:33:00.000Z",
+    "url": "https://www.marca.com/futbol/seleccion/2026/12/30/peticion-cucurella-proximo-derbi-iriamos-expulsados-dos-video.html"
+   },
+   {
+    "id": "f95f31808667",
+    "tema": "Música",
+    "titular": "Polo Nández, el dentista que representa a León en el Benidorm Fest con 'A golpes'",
+    "resumen": "El artista leonés concursa por tercera vez en el certamen, esta vez a dúo con el peruano Sebastián, sobrino de Vargas Llosa, con un tema pop ...",
+    "medio": "COPE",
+    "fecha": "2026-12-30T01:49:00.000Z",
+    "url": "https://www.cope.es/emisoras/castilla-y-leon/leon-provincia/leon/noticias/polo-nandez-dentista-representa-leon-benidorm-fest-golpes-20261230_3500994.html"
+   },
+   {
+    "id": "0f2c55d58278",
+    "tema": "Deporte",
+    "titular": "Mick Doohan, sobre Marc Márquez: \"Los demás piensan que no le pueden ganar. No sé si lo hace intencionadamente, pero se ocupa de destrozar la moral de los rivales\"",
+    "resumen": "Ya en 2014, sin títulos mundiales a sus espaldas, el expiloto australiano supo advertir del potencial de Marc en la categoría reina del motociclismo ...",
+    "medio": "Sport",
+    "fecha": "2026-12-30T00:00:00.000Z",
+    "url": "https://www.sport.es/es/noticias/motor/moto-gp/mick-doohan-marc-marquez-rivales-motogp-136228854"
+   },
+   {
+    "id": "35cce7deffbc",
+    "tema": "Arte y libros",
+    "titular": "El viaje de Rilke a los paisajes del Greco",
+    "resumen": "A través de la exposición Rainer Maria Rilke y el arte español , el Museo Nacional del Prado ofrece un singular viaje que va de los vertiginosos acantilados de Duino, en el Adriático austrohúngaro, a ...",
+    "medio": "La Vanguardia",
+    "fecha": "2026-12-29T22:00:00.000Z",
+    "url": "https://www.lavanguardia.com/cultura/20261230/11719054/viaje-rilke-paisajes-greco.html"
+   },
+   {
+    "id": "9210952b08c7",
+    "tema": "Personalidades",
+    "titular": "Muere el actor Carlos Robles (‘Águila Roja’) a los 46 años",
+    "resumen": "Tristes noticias para el cine y la televisión española: ha muerto el actor Carlos Robles a los 46 años. El lunes 28 de diciembre, fuentes del servicio de emergencias confirmaron el fallecimiento de un ...",
+    "medio": "AS",
+    "fecha": "2026-12-29T12:36:00.000Z",
+    "url": "https://as.com/meristation/cine/muere-el-actor-carlos-robles-aguila-roja-a-los-46-anos-f202612-n/"
+   },
+   {
+    "id": "b8d043a41c4b",
+    "tema": "Música",
+    "titular": "RTVE desvela el cartel completo de los artistas que actuarán por toda España antes de las campanadas",
+    "resumen": "‘La Casa de la Música’, uno de los grandes acontecimientos televisivos del año, vuelve esta Nochevieja a RTVE justo antes de las campanadas con Silvia Abril, Jesús ...",
+    "medio": "Mundo Deportivo",
+    "fecha": "2026-12-29T12:07:00.000Z",
+    "url": "https://www.mundodeportivo.com/elotromundo/television/20261229/1004268063/rtve-desvela-cartel-completo-artistas-actuaran-toda-espana-campanadas-dct.html"
+   },
+   {
+    "id": "6f103a2716f2",
+    "tema": "Deporte",
+    "titular": "Miguel Induráin: \"Ahora veo un ciclismo más corto y explosivo, manda mucho la televisión\"",
+    "resumen": "El astro navarro citó a Pogacar como el 'gran dominador' del ciclismo actual y tuvo también palabras de elogio para Van Aert, Vingegaard y Van der Poel.",
+    "medio": "El Periódico",
+    "fecha": "2026-12-29T12:07:00.000Z",
+    "url": "https://www.elperiodico.com/es/deportes/20261229/miguel-indurain-ahora-veo-ciclismo-137920650"
+   },
+   {
+    "id": "23fbaa780c39",
+    "tema": "Arte y libros",
+    "titular": "Del Greco a Sorolla: los cuadros del Museo del Prado que cuentan la trama de 'La bola negra'",
+    "resumen": "La pinacoteca despide el año con un vídeo que conecta las obras de grandes pintores con la película de Los Javis. Más información: 'La bola negra', un fenómeno sin precedentes: el gran hito de los Jav ...",
+    "medio": "El Español",
+    "fecha": "2026-12-29T04:46:00.000Z",
+    "url": "https://www.elespanol.com/el-cultural/arte/20261229/greco-sorolla-cuadros-museo-prado-cuentan-trama-bola-negra/1003744510041_0.html"
+   }
+  ],
+  "belgica": [
+   {
+    "id": "2678ce250b7d",
+    "tema": "Cine y series",
+    "titular": "Les Simpson braquent Anvers : la ville belge au cœur d’un épisode truffé de clins d’œil",
+    "resumen": "Braquages, bonnes blagues et détour par la ville flamande et son patrimoine sont au programme de cet épisode de la série animée.",
+    "medio": "RTBF",
+    "fecha": "2026-12-30T02:19:00.000Z",
+    "url": "https://www.rtbf.be/article/les-simpson-braquent-anvers-la-ville-belge-au-c-ur-d-un-episode-truffe-de-clins-d-il-11835826"
+   },
+   {
+    "id": "2dd75fdfe856",
+    "tema": "Deporte",
+    "titular": "\"Nous aurions pu les battre en prolongations\" : Brandon Mechele revient sur l'élimination des Diables rouges face à l'Espagne à la Coupe du monde",
+    "resumen": "Le défenseur est revenu sur la fin de la Coupe du monde, avec l'élimination en quart face au futur vainqueur avant la naissance de son premier enfant.",
+    "medio": "DH",
+    "fecha": "2026-12-30T01:10:00.000Z",
+    "url": "https://www.dhnet.be/sports/football/diablesrouges/2026/12/30/nous-aurions-pu-les-battre-en-prolongations-brandon-mechele-revient-sur-lelimination-face-a-lespagne-a-la-coupe-du-monde-YULPULR7S5GHDHY2R77N7HU6WA/"
+   },
+   {
+    "id": "1f60e29fb3c8",
+    "tema": "Arte y libros",
+    "titular": "Musées, expos, festival... ce qui va faire bouger le monde de l’art en Belgique en 2027",
+    "resumen": "Photographes, artistes contemporains et musées belges rythmeront 2027 avec PhotoBrussels, la rétrospective Charlotte Beaudry, Rachel Whiteread à Bozar et la réouverture du Musée d’Ixelles.",
+    "medio": "Le Soir",
+    "fecha": "2026-12-29T06:54:00.000Z",
+    "url": "https://www.lesoir.be/790792/article/2026-12-29/musees-expos-festival-ce-qui-va-faire-bouger-le-monde-de-lart-en-belgique-en"
+   },
+   {
+    "id": "8f15b7fb43fb",
+    "tema": "Deporte",
+    "titular": "Thibaut Courtois becomes investor and global face of Belgian fastfood chain",
+    "resumen": "Belchicken is targeting Spain and Latin America after securing investment from Thibaut Courtois, with the Real Madrid goalkeeper becoming its global face.",
+    "medio": "The Brussels Times",
+    "fecha": "2026-12-27T16:00:00.000Z",
+    "url": "https://www.brusselstimes.com/2465896/thibaut-courtois-becomes-investor-and-global-face-of-belgian-fastfood-chain"
+   }
+  ],
+  "marcas": [
+   {
+    "id": "ea80e720bf8d",
+    "tema": "Marcas en España",
+    "titular": "La nueva marca de Mango llega a Sevilla: abrirá una tienda de más de 300 metros cuadrados en Nervión Plaza",
+    "resumen": "La firma catalana transforma su conocida línea Mango Teen bajo el nombre de Rilly, ampliando su público hasta los 25 años y apostando por ...",
+    "medio": "ABC",
+    "fecha": "2026-12-30T04:37:00.000Z",
+    "url": "https://sevilla.abc.es/estilo/bulevarsur/noticias/moda/nueva-marca-mango-llega-sevilla-abrira-tienda-nervion-plaza/"
+   },
+   {
+    "id": "d0d00792d7fe",
+    "tema": "Marcas en España",
+    "titular": "Los 4 accesorios de efecto pelo de H&M y Mango inspirados en el estilo de Cayetana Álvarez de Toledo: perfectos para llevar con abrigos elegantes en invierno 2027",
+    "resumen": "Cayetana Álvarez de Toledo ha demostrado en más de una ocasión que un buen accesorio de efecto pelo puede ser la clave de un estilismo elegante e innovador. Te proponemos 4 opciones de Mango y H&M con ...",
+    "medio": "El Periódico",
+    "fecha": "2026-12-30T04:00:00.000Z",
+    "url": "https://woman.elperiodico.com/moda/accesorios-efecto-pelo-h-m-mango-cayetana-alvarez-toledo-abrigos-elegantes-invierno-2027-137916991"
+   },
+   {
+    "id": "734bf6bd1bde",
+    "tema": "Campañas y eventos",
+    "titular": "The Biggest Moments in Creator Marketing in 2026, Month by Month",
+    "resumen": "More than a dozen executives named the breakthroughs that defined creator marketing this year, from the World Cup to consequential changes to TikTok and Instagram.",
+    "medio": "Adweek",
+    "fecha": "2026-12-30T03:00:00.000Z",
+    "url": "https://www.adweek.com/social-marketing/biggest-moments-creator-marketing-2026-month-by-month/"
+   },
+   {
+    "id": "0fd3ccf08725",
+    "tema": "Marcas globales",
+    "titular": "Apple HomeView Upgrade I’ve Been Waiting For Incoming",
+    "resumen": "Schneider's new $129.95 PoE wall mount gives Apple's HomeView a cleaner, flush-mounted installation without messy power cables and it ships January 15.",
+    "medio": "Forbes",
+    "fecha": "2026-12-30T02:40:00.000Z",
+    "url": "https://www.forbes.com/sites/paullamkin/2026/12/30/apple-homeview-upgrade-ive-been-waiting-for-incoming/"
+   },
+   {
+    "id": "edb948fb4b15",
+    "tema": "Campañas y eventos",
+    "titular": "Salamanca se anuncia en el corazón de Madrid para conquistar a nuevos turistas: de la Gran Vía a Príncipe Pío",
+    "resumen": "Uno de los principales escenarios de la campaña será la plaza de Callao, uno de los lugares más concurridos de Madrid, donde cinco pantallas digitales del cine Palacio de la Prensa proyectarán un ...",
+    "medio": "Cadena SER",
+    "fecha": "2026-12-29T22:45:00.000Z",
+    "url": "https://cadenaser.com/castillayleon/2026/12/30/salamanca-se-anuncia-en-el-corazon-de-madrid-para-conquistar-a-nuevos-turistas-de-la-gran-via-a-principe-pio-radio-salamanca/"
+   },
+   {
+    "id": "df07736abc8a",
+    "tema": "Marcas en España",
+    "titular": "Movistar, Orange y Vodafone suben sus tarifas en enero: cuánto pagarás de más según tu compañía",
+    "resumen": "La llegada de 2027 traerá nuevas subidas en las facturas de telefonía e internet. Movistar, Orange y Vodafone encarecerán sus tarifas a partir de este enero, con incrementos medios que rondarán el 3%, ...",
+    "medio": "La Vanguardia",
+    "fecha": "2026-12-29T20:39:00.000Z",
+    "url": "https://www.lavanguardia.com/economia/20261230/11718700/movistar-orange-vodafone-suben-tarifas-enero-pagaras-mas-compania.html"
+   },
+   {
+    "id": "9c71b48358c3",
+    "tema": "Campañas y eventos",
+    "titular": "Las 12 Campañadas de 2026: doce meses, doce campañas que han dejado huella en el marketing y la publicidad",
+    "resumen": "El 2026 llega a su fin y, antes de que suenen las tradicionales doce campanadas, en PuroMarketing queremos despedir el año de una manera diferente: con nuestras propias 12 Campañadas.",
+    "medio": "Puro Marketing",
+    "fecha": "2026-12-29T16:00:00.000Z",
+    "url": "https://www.puromarketing.com/24/217981/campanadas-2026-doce-meses-doce-campanas-dejado-huella-marketing-publicidad"
+   },
+   {
+    "id": "fdb076474c7d",
+    "tema": "Marcas globales",
+    "titular": "Apple iPhone 18 Release Date: New Design Report Sheds Light On March 2027 Launch",
+    "resumen": "When the iPhone 18 was left out of the initial lineup, a spring release alongside the iPhone 18e became the expected plan. Early December reports suggested the anticipated March 2027 launch was under ...",
+    "medio": "Forbes",
+    "fecha": "2026-12-29T08:53:00.000Z",
+    "url": "https://www.forbes.com/sites/davidphelan/2026/12/29/apple-iphone-18-release-date-new-design-report-sheds-light-on-march-2027-launch/"
+   }
+  ],
+  "comunicacion": [
+   {
+    "id": "451e13ccf63a",
+    "tema": "Empresa",
+    "titular": "4 Ways to Successfully Launch a Breakthrough Product",
+    "resumen": "Introducing a breakthrough product requires a different approach than improving an existing one. Your customers need a compelling reason to abandon familiar solutions, and adopting your product may ...",
+    "medio": "Harvard Business Review",
+    "fecha": "2026-12-16T16:00:00.000Z",
+    "url": "https://hbr.org/tip/2026/12/4-ways-to-successfully-launch-a-breakthrough-product"
+   },
+   {
+    "id": "d50b87573d2d",
+    "tema": "Comunicación",
+    "titular": "Los dircom culminan su salto a la gobernanza y los asuntos corporativos",
+    "resumen": "El balance profesional de 2026 confirma una evolución estructural en el rol de la comunicación dentro de las organizaciones, que ...",
+    "medio": "PRNoticias",
+    "fecha": "2026-12-29T16:00:00.000Z",
+    "url": "https://prnoticias.com/2026/12/30/los-dircom-culminan-su-salto-a-la-gobernanza-y-los-asuntos-corporativos/"
+   },
+   {
+    "id": "a24fd5266ad7",
+    "tema": "Empresa",
+    "titular": "La Junta de Andalucía impulsa la industria agroalimentaria con una estrategia de 531M hasta 2028",
+    "resumen": "El sector representa el 20% del total nacional con 27.500 M de VAB. Se buscan empresas más grandes, más exportadoras y más digitalizadas. Más información: El olivar andaluz lanza un SOS a Bruselas por ...",
+    "medio": "El Español",
+    "fecha": "2026-12-29T08:33:00.000Z",
+    "url": "https://www.elespanol.com/invertia/economia/20261229/junta-andalucia-impulsa-industria-agroalimentaria-estrategia/1003744510548_0.html"
+   },
+   {
+    "id": "63a3017526c5",
+    "tema": "Comunicación",
+    "titular": "Tío Pepe lleva las firmas de Picasso, Sinatra y Lola Flores a una nueva tipografía",
+    "resumen": "La marca presenta Tío Pepe Font, una fuente creada a partir de las más de 2.098 rúbricas que visitantes ilustres han dejado en las botas de sus bodegas de Jerez durante casi 150 años Picasso, Frank Si ...",
+    "medio": "El Publicista",
+    "fecha": "2026-12-24T16:00:00.000Z",
+    "url": "https://www.elpublicista.es/anunciantes/tio-pepe-lleva-firmas-picasso-sinatra-lola-flores-nueva"
+   }
+  ]
+ }
+}
