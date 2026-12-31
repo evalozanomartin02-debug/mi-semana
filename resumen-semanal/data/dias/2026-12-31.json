@@ -1,0 +1,305 @@
+{
+ "id": "2026-12-31",
+ "titulo": "jueves, 31 de diciembre",
+ "publicado": "2026-12-31T12:55:20.703Z",
+ "secciones": {
+  "mundo": [
+   {
+    "id": "13e98be0d39d",
+    "tema": "Cine y series",
+    "titular": "Confirmado por Netflix: Luis Zahera vuelve con su serie más divertida este 1 de enero",
+    "resumen": "La comedia de Netflix recibió un espaldarazo inmediato de la plataforma roja, que la renovó por dos temporadas más tras su estreno.",
+    "medio": "20minutos",
+    "fecha": "2026-12-31T00:17:00.000Z",
+    "url": "https://www.20minutos.es/cinemania/series/animal-netflix-luis-zahera-serie-divertida-estreno-enero-temporada-2_7078123_0.html"
+   },
+   {
+    "id": "e0e19c0eb0bc",
+    "tema": "Deporte",
+    "titular": "Pogacar, contra el maleficio del sexto Tour",
+    "resumen": "El dominio de Jacques Anquetil dividió a Francia en los sesenta. Como deferencia a Poulidor, decidió no participar en 1965. Un año después, con 32 años, sí que probó el asalto pero su compañero Aimar, ...",
+    "medio": "La Vanguardia",
+    "fecha": "2026-12-30T22:00:00.000Z",
+    "url": "https://www.lavanguardia.com/deportes/20261231/11718978/pogacar-maleficio-sexto-tour.html"
+   },
+   {
+    "id": "522bb42574d3",
+    "tema": "Cine y series",
+    "titular": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
+    "resumen": "Industry lauds boom in revenue but is worried by fall in admissions as habits change and cost of living crisis bites ...",
+    "medio": "The Guardian",
+    "fecha": "2026-12-30T18:30:00.000Z",
+    "url": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue"
+   },
+   {
+    "id": "e36ea7ca2e10",
+    "tema": "Premios",
+    "titular": "José Saramago, Premio Nobel de Literatura, sobre el final de la vida: “Espero que no acaben de unirse todas las piezas”",
+    "resumen": "El escritor portugués habló de su infancia, de los recuerdos y de la sensación de que distintos momentos de su vida comenzaban a encajar ...",
+    "medio": "El Confidencial",
+    "fecha": "2026-12-30T08:21:00.000Z",
+    "url": "https://www.vanitatis.elconfidencial.com/vida-saludable/2026-12-30/jose-saramago-reflexion-final-vida-pieza-1qrt_4436957/"
+   },
+   {
+    "id": "8d6b12a2831d",
+    "tema": "Premios",
+    "titular": "In the Studio with Jorge Drexler Ahead of the 2027 Grammys: ‘I’m Very Proud of the Awards, But That’s Not My Starting Point’",
+    "resumen": "Just days before wrapping up a year of unexpected success with 'Taracá', Jorge Drexler welcomes Billboard to his workspace in Madrid.",
+    "medio": "Billboard",
+    "fecha": "2026-12-30T06:00:00.000Z",
+    "url": "https://www.billboard.com/music/latin/jorge-drexler-taraca-grammy-nominations-2027-interview-1236414595/"
+   },
+   {
+    "id": "cf3bf6f817fe",
+    "tema": "Personalidades",
+    "titular": "Muere Carlos Robles, el actor de Águila Roja que denunció la cara invisible de su profesión: \"Las facturas hay que pagarlas\"",
+    "resumen": "El actor Carlos Robles, conocido por sus intervenciones en series como 'Águila Roja', 'El internado' y 'Mar de plástico', ha fallecido a los ...",
+    "medio": "El Mundo",
+    "fecha": "2026-12-30T04:46:00.000Z",
+    "url": "https://www.elmundo.es/cultura/cine/2026/12/30/6b34c3a8e4d4d8c93c8b4586.html"
+   },
+   {
+    "id": "8cfa9d0275ff",
+    "tema": "Deporte",
+    "titular": "2026-27 NBA season: Biggest storylines, award predictions, projected standings",
+    "resumen": "Our NBA experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings.",
+    "medio": "ESPN",
+    "fecha": "2026-12-30T04:00:00.000Z",
+    "url": "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings"
+   }
+  ],
+  "espana": [
+   {
+    "id": "26e897bb9d01",
+    "tema": "Deporte",
+    "titular": "Sonia Bermúdez: \"Nos espera un 2027 apasionante\"",
+    "resumen": "La Federación Española de Fútbol compartió un mensaje de su seleccionadora, Sonia Bermúdez, quien destaca el crecimiento del equipo tras lograr la clasificación para el Mundial de Brasil ...",
+    "medio": "Sport",
+    "fecha": "2026-12-31T04:40:00.000Z",
+    "url": "https://www.sport.es/es/noticias/seleccion/sonia-bermudez-espera-2027-apasionante-137958179"
+   },
+   {
+    "id": "f061db589976",
+    "tema": "Cine y series",
+    "titular": "Las salas de cine resucitan y aumentan su asistencia un 31% empujadas por el éxito de ‘La bola negra’",
+    "resumen": "El año cinematográfico deja 85,5 millones de entradas vendidas y 613 millones de euros en España en 2026, una asistencia que alcanza su máximo de la década ...",
+    "medio": "elDiario.es",
+    "fecha": "2026-12-31T04:18:00.000Z",
+    "url": "https://www.eldiario.es/cultura/cine/salas-cine-resucitan-aumentan-asistencia-31-empujadas-exito-bola-negra_1_13767968.html"
+   },
+   {
+    "id": "d83cf052ef87",
+    "tema": "Música",
+    "titular": "Rosalía (34 años), sobre su exnovio, el cantante Rauw Alejandro: \"Sentí que tú no tenías miedo de querer y ser querido\"",
+    "resumen": "Rosalía (34 años) y Rauw Alejandro (33 años) fueron una de las parejas más famosas de la industria musical, tanto que llegaron a comprometerse y a enseñar su anillo en el videoclip de ' Beso ' uno de ...",
+    "medio": "El Periódico",
+    "fecha": "2026-12-31T04:04:00.000Z",
+    "url": "https://www.elperiodico.com/cuore/famosos/2026/12/31/rosalia-34-anos-exnovio-cantante-137701066"
+   },
+   {
+    "id": "3246b1079092",
+    "tema": "Deporte",
+    "titular": "Alcaraz sigue haciendo historia: Top-10 en semanas seguidas en el Top-3",
+    "resumen": "El tenista español logró igualar este lunes al sueco Stefan Edberg con 225 semanas situado entre los tres mejores del ranking en esta curiosa clasificación.",
+    "medio": "AS",
+    "fecha": "2026-12-31T03:43:00.000Z",
+    "url": "https://as.com/tenis/mas_tenis/alcaraz-sigue-haciendo-historia-top-10-en-semanas-seguidas-en-el-top-3-f202612-n/"
+   },
+   {
+    "id": "442676b1b40b",
+    "tema": "Arte y libros",
+    "titular": "Anna Maria Dalí, difamada en 'El universo freudiano de Dalí' en el Thyssen de Madrid",
+    "resumen": "La exposición del Thyssen-Bornemisza de Madrid reúne obras maestras de Dalí, pero atribuye a la relación con su hermana una dimensión incestuosa que la historiadora del arte considera carente de prueb ...",
+    "medio": "El Periódico",
+    "fecha": "2026-12-30T22:02:00.000Z",
+    "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261231/anna-maria-dali-difamada-universo-137948612"
+   },
+   {
+    "id": "949d024c9d76",
+    "tema": "Cine y series",
+    "titular": "2026: el año histórico para el cine español",
+    "resumen": "Tres películas en el concurso de Cannes, el triunfo en la meca de la animación, ‘La bola negra’ como la segunda película española más taquillera de la historia, una reconexión con el público nacional ...",
+    "medio": "El País",
+    "fecha": "2026-12-30T20:30:00.000Z",
+    "url": "https://elpais.com/cultura/cine/2026-12-31/2026-el-ano-historico-para-el-cine-espanol.html"
+   },
+   {
+    "id": "2f8052f774b8",
+    "tema": "Cine y series",
+    "titular": "España vuelve al cine: ¿se acabó la eterna pospandemia?",
+    "resumen": "Con más de 600 millones de euros recaudados y 85 millones de espectadores: los cines españoles mejoran más de un 30% los resultados de 2025. Más información: 'La bola negra', un fenómeno sin precedent ...",
+    "medio": "El Español",
+    "fecha": "2026-12-30T16:00:00.000Z",
+    "url": "https://www.elespanol.com/el-cultural/cine/20261231/espana-vuelve-cine-acabo-eterna-pospandemia/1003744511458_0.html"
+   },
+   {
+    "id": "529115b26f87",
+    "tema": "Deporte",
+    "titular": "El Joventut no sabe ganar fuera de Badalona en la Liga Endesa",
+    "resumen": "El UCAM Murcia, con 24 puntos de Dylan Ennis y otros 24 de Michael Forrest, venció por 83-78 al Asisa Joventut de Badalona para mantener intactas sus opciones de acceder a la Copa del Rey y se coloca ...",
+    "medio": "Marca",
+    "fecha": "2026-12-30T14:31:00.000Z",
+    "url": "https://www.marca.com/baloncesto/acb/2026/12/30/joventut-ganar-fuera-badalona-liga-endesa.html"
+   }
+  ],
+  "belgica": [
+   {
+    "id": "49533699eb16",
+    "tema": "Premios",
+    "titular": "Après son Goncourt, Jean-Baptiste Andrea rebondit en magicien",
+    "resumen": "Trois ans après avoir été couronné par le prix Goncourt, l'écrivain français Jean-Baptiste Andrea revient avec \"Le Grand Impérial\", un roman qui plonge un village dans le monde ensorcelant de la magie ...",
+    "medio": "France 24",
+    "fecha": "2026-12-30T23:58:00.000Z",
+    "url": "https://www.france24.com/fr/info-en-continu/20261231-apr%C3%A8s-son-goncourt-jean-baptiste-andrea-rebondit-en-magicien"
+   },
+   {
+    "id": "203c2d887b8e",
+    "tema": "Deporte",
+    "titular": "Mercato d'hiver : après De Bruyne et Lukaku, à qui le tour chez les Diables rouges ?",
+    "resumen": "Le mois de janvier devrait permettre à plusieurs Diables rouges de changer d'air. Ou de déjà faire grimper les enchères en vue de l'été prochain.",
+    "medio": "DH",
+    "fecha": "2026-12-30T21:45:00.000Z",
+    "url": "https://www.dhnet.be/sports/football/diablesrouges/2026/12/31/mercato-dhiver-apres-de-bruyne-et-lukaku-a-qui-le-tour-chez-les-diables-rouges-KD66QLF5B5AHPBADS2RWET7DOY/"
+   },
+   {
+    "id": "dc2709afe72b",
+    "tema": "Deporte",
+    "titular": "An introduction to the Belgian Armed Forces",
+    "resumen": "The Belgian army is delving into advanced technologies, rigorous recruitment drives, and hefty investments in cybersecurity as part of its commitments to NATO.",
+    "medio": "The Brussels Times",
+    "fecha": "2026-12-30T16:00:00.000Z",
+    "url": "https://www.brusselstimes.com/1146686/an-introduction-to-the-belgian-armed-forces"
+   },
+   {
+    "id": "de44c884164a",
+    "tema": "País",
+    "titular": "Where to celebrate New Year's Eve in Brussels in 2027",
+    "resumen": "Whether you prefer more relaxed festivities or welcoming the new years with a bang, we found events across the capital that will guarantee you start 2027 right.",
+    "medio": "The Brussels Times",
+    "fecha": "2026-12-30T16:00:00.000Z",
+    "url": "https://www.brusselstimes.com/2467623/where-to-celebrate-new-years-eve-in-brussels-in-2027"
+   },
+   {
+    "id": "a111ee57dee6",
+    "tema": "Premios",
+    "titular": "Paula Jacques, les livres, la radio et l’Egypte au cœur",
+    "resumen": "Elle avait obtenu le prix Femina en 1991 pour son roman « Deborah et les anges dissipés ». Elle est morte le 29 décembre à l’âge de 77 ans.",
+    "medio": "Le Monde",
+    "fecha": "2026-12-30T14:42:00.000Z",
+    "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/paula-jacques-les-livres-la-radio-et-l-egypte-au-c-ur_6826646_3382.html"
+   },
+   {
+    "id": "c080560f1080",
+    "tema": "Deporte",
+    "titular": "En rappelant Schreuder, le Club Bruges espère revivre le miracle de 2022",
+    "resumen": "Le FC Bruges a licencié Ivan Leko. Son successeur est Alfred Schreuder, qui avait déjà entraîné le Club durant six mois, en 2022. Bruges pense que le Néerlandais peut à nouveau le mener au succès, dan ...",
+    "medio": "Le Soir",
+    "fecha": "2026-12-30T11:01:00.000Z",
+    "url": "https://www.lesoir.be/790992/article/2026-12-30/en-rappelant-schreuder-le-club-bruges-espere-revivre-le-miracle-de-2022"
+   },
+   {
+    "id": "f2d328a48abb",
+    "tema": "Arte y libros",
+    "titular": "\"Jean Brusselmans – L’artiste au travail\" : une plongée dans le processus créatif du peintre belge méconnu",
+    "resumen": "Après le Palais des Beaux-Arts de Bruxelles (Bozar), c’est au tour des Musées Royaux des Beaux-Arts de Belgique ...",
+    "medio": "RTBF",
+    "fecha": "2026-12-30T07:20:00.000Z",
+    "url": "https://www.rtbf.be/article/jean-brusselmans-l-artiste-au-travail-une-plongee-dans-le-processus-creatif-du-peintre-belge-meconnu-11835820"
+   },
+   {
+    "id": "ffb967886b57",
+    "tema": "Cine y series",
+    "titular": "Ramdam Festival : Tipik vous offre une sortie complète entre restaurant et cinéma pour quatre personnes",
+    "resumen": "Le Ramdam Festival : le cinéma qui fait réfléchir et qui rassemble Du 15 au 25 janvier 2027, le Ramdam Festival ...",
+    "medio": "RTBF",
+    "fecha": "2026-12-29T23:30:00.000Z",
+    "url": "https://www.rtbf.be/article/ramdam-festival-tipik-vous-offre-une-sortie-complete-entre-restaurant-et-cinema-pour-quatre-personnes-11835255"
+   }
+  ],
+  "marcas": [
+   {
+    "id": "3c3f1ffa9e55",
+    "tema": "Marcas en España",
+    "titular": "De Inditex a Blue Banana y TK Maxx: las 10 noticias más leídas del negocio de la moda en 2026",
+    "resumen": "Los relevos en la cúpula de Zara, la entrada del dueño de Primor en Blue Banana y el desembarco de la estadounidense TK Maxx en España, entre ...",
+    "medio": "Modaes",
+    "fecha": "2026-12-30T16:00:00.000Z",
+    "url": "https://www.modaes.com/back-stage/de-inditex-a-blue-banana-y-tk-maxx-las-10-noticias-mas-leidas-del-negocio-de-la-moda-en-2026"
+   },
+   {
+    "id": "34c29e978ba7",
+    "tema": "Marcas en España",
+    "titular": "Movistar se consolida como líder en calidad de red 5G en España, según los últimos datos de la CNMC",
+    "resumen": "Telefónica, con su marca comercial, vuelve a situarse a la cabeza de las redes de telecomunicaciones en el país ...",
+    "medio": "El Español",
+    "fecha": "2026-12-30T16:00:00.000Z",
+    "url": "https://cronicaglobal.elespanol.com/global-content/20261231/movistar-consolida-lider-calidad-espana-ultimos-cnmc/1003742823766_0.html"
+   },
+   {
+    "id": "dbc83624837a",
+    "tema": "Marcas en España",
+    "titular": "No solo en fiestas: 7 prendas de Zara, Mango y Stradivarius con lentejuelas que siempre sientan bien",
+    "resumen": "Durante el mes de diciembre y, sobre todo, en Nochevieja, las lentejuelas \"son un clásico\", tal y como apunta la personal shopper Carolina de Souza. \"Las hay ...",
+    "medio": "El Mundo",
+    "fecha": "2026-12-30T15:05:00.000Z",
+    "url": "https://www.elmundo.es/yodona/moda/2026/12/31/6b32b45421efa0b90c8b459a.html"
+   },
+   {
+    "id": "7ec533cd73b8",
+    "tema": "Campañas y eventos",
+    "titular": "Retail Media Meets Merchandising: How Albertsons Media Collective and Razorfish Are Driving Sales",
+    "resumen": "Log in · Subscribe In this episode of Adspeak by ADWEEK, host senior commerce reporter Mitchell Parton hosts a live conversation at ADWEEK House with Dani Mariano, CEO at Razorfish, and Julian Mintz, ...",
+    "medio": "Adweek",
+    "fecha": "2026-12-30T09:04:00.000Z",
+    "url": "https://www.adweek.com/brand-marketing/retail-media-meets-merchandising-how-albertsons-media-collective-and-razorfish-are-driving-sales/"
+   }
+  ],
+  "comunicacion": [
+   {
+    "id": "b7497e631652",
+    "tema": "Empresa",
+    "titular": "Help Leaders See the Bigger Picture",
+    "resumen": "Find new ideas and classic advice on strategy, innovation and leadership, for global leaders from the world's best business and management experts.",
+    "medio": "Harvard Business Review",
+    "fecha": "2026-12-04T05:27:00.000Z",
+    "url": "https://wp.hbr.org/2026/03/when-using-ai-leads-to-brain-fry?ab=HP-bottom-popular-text-3"
+   },
+   {
+    "id": "36deca86e2a2",
+    "tema": "Comunicación",
+    "titular": "Organizar una convención para construir cultura y sentimiento de pertenencia",
+    "resumen": "POR POPIN_ , 5 DE ENERO DE 2027 LAS MEJORES CAMPAÑAS DE COMUNICACIÓN DE 2026 / En un momento de transformación cultural y de negocio, Adecco necesitaba reunir a más de 2.600 profesionales alrededor de una visión compartida. El desafío no consistía únicamente…",
+    "medio": "Top Comunicación",
+    "fecha": "2026-12-31T12:51:47.000Z",
+    "url": "https://www.topcomunicacion.com/organizar-convencion-construir-cultura-pertenencia/"
+   },
+   {
+    "id": "e75010624d25",
+    "tema": "Medios",
+    "titular": "Las marcas periodísticas duplican en credibilidad a redes sociales y chatbots",
+    "resumen": "El ecosistema mediático español cierra 2026 con señales de estabilización tras una década de deterioro, aunque atravesado por profundas brechas ...",
+    "medio": "PRNoticias",
+    "fecha": "2026-12-30T16:00:00.000Z",
+    "url": "https://prnoticias.com/2026/12/31/las-marcas-periodisticas-duplican-en-credibilidad-a-redes-sociales-y-chatbots/"
+   },
+   {
+    "id": "c36b3f0543e1",
+    "tema": "Comunicación",
+    "titular": "Ocho grandes desafíos que enfrentarán los profesionales de Asuntos Públicos en 2027",
+    "resumen": "La agenda de Asuntos Públicos en España durante 2026 estuvo marcada por la evolución del escenario político, los cambios regulatorios ...",
+    "medio": "PRNoticias",
+    "fecha": "2026-12-30T16:00:00.000Z",
+    "url": "https://prnoticias.com/2026/12/31/ocho-grandes-desafios-que-enfrentaran-los-profesionales-de-asuntos-publicos-en-2027/"
+   },
+   {
+    "id": "b5a036893a2a",
+    "tema": "Comunicación",
+    "titular": "El gran reto del ecommerce: cómo transmitir el valor de un producto que no se puede tocar",
+    "resumen": "POR ENRIQUE ARRILLAGA, CEO DE LUFE / 30 DE DICIEMBRE DE 2026 En el comercio electrónico, las marcas deben encontrar la manera de comunicar atributos que no siempre se perciben a través de una pantalla. En sectores como el mobiliario, explicar los materiales,…",
+    "medio": "Top Comunicación",
+    "fecha": "2026-12-30T15:28:43.000Z",
+    "url": "https://www.topcomunicacion.com/reto-del-ecommerce-producto-no-tocar/"
+   }
+  ]
+ }
+}
