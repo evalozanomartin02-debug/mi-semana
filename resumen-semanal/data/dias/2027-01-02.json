@@ -1,0 +1,269 @@
+{
+ "id": "2027-01-02",
+ "titulo": "sábado, 2 de enero",
+ "publicado": "2027-01-02T11:59:11.876Z",
+ "secciones": {
+  "mundo": [
+   {
+    "id": "e7b9a5ec5fc1",
+    "tema": "Premios",
+    "titular": "Alicia Keys to return as host of 2027 Grammy Awards",
+    "resumen": "Alicia Keys has been announced as the host of the 2027 Grammy Awards. The 69th edition of the ceremony is set to take place at the Crypto.com Arena in Los Angeles on Sunday February 7, with Keys ...",
+    "medio": "NME",
+    "fecha": "2027-01-02T03:35:00.000Z",
+    "url": "https://www.nme.com/news/music/alicia-keys-to-return-as-host-of-2027-grammy-awards-3980142"
+   },
+   {
+    "id": "647a4c9f7530",
+    "tema": "Deporte",
+    "titular": "De la Fórmula 1 a la Euroliga: el deporte mundial, pendiente del conflicto con Irán",
+    "resumen": "La ofensiva de Estados Unidos e Israel amenaza el calendario internacional de competiciones y afecta el protagonismo deportivo de Oriente Medio ...",
+    "medio": "Sport",
+    "fecha": "2027-01-02T03:25:00.000Z",
+    "url": "https://www.sport.es/es/noticias/deportes/formula-1-euroliga-deporte-mundial-137986227"
+   },
+   {
+    "id": "cc873819c5d4",
+    "tema": "Personalidades",
+    "titular": "Muere Raúl Cimas, cómico y actor de ‘Muchachada Nui’, a los 50 años",
+    "resumen": "El intérprete ha fallecido repentinamente este sábado en su domicilio de la provincia de Guadalajara, según ha confirmado El País.",
+    "medio": "AS",
+    "fecha": "2027-01-02T03:13:00.000Z",
+    "url": "https://as.com/tikitakas/famosos/muere-raul-cimas-comico-y-actor-de-muchachada-nui-a-los-50-anos-f202701-n/"
+   },
+   {
+    "id": "8a00863ada5f",
+    "tema": "Deporte",
+    "titular": "Pello Ruiz Cabestany (64 años), sobre el día que le obligaron a esperar a Perico Delgado en el Tour de Francia de 1985: \"Me entró una llorera terrible. Bajé muy despacio ...",
+    "resumen": "El exciclista desmintió uno de los episodios más célebres del ciclismo español en el Tour de Francia, en el que Perico consiguió su primera victoria en la 'Grande Boucle' ...",
+    "medio": "Sport",
+    "fecha": "2027-01-02T03:00:00.000Z",
+    "url": "https://www.sport.es/es/noticias/ciclismo/pello-ruiz-cabestany-perico-delgado-tour-1985-llorera-terrible-137885738"
+   },
+   {
+    "id": "a91a62910e80",
+    "tema": "Música",
+    "titular": "How much is Jay-Z paying the Super Bowl Halftime Show performers and what are the requirements to apply?",
+    "resumen": "According to a December 28 TMZ report and the official casting notice hosted by Backlit, temporary “Field Cast Member” hires at SoFi Stadium in Inglewood, California, receive $18.47 per hour, with ...",
+    "medio": "Marca",
+    "fecha": "2027-01-01T10:50:00.000Z",
+    "url": "https://www.marca.com/en/nfl/super-bowl/2027/01/01/how-much-is-jay-z-paying-the-super-bowl-halftime-show-performers-and-what-are-the-requirements-to-apply.html"
+   },
+   {
+    "id": "a363e4c5ab82",
+    "tema": "Deporte",
+    "titular": "Formula 1 2027 teams and drivers",
+    "resumen": "All you need to know about the Formula 1 teams and drivers in 2027, with the season due to start with the Bahrain Grand Prix from 12-14 March.",
+    "medio": "BBC",
+    "fecha": "2027-01-01T03:58:00.000Z",
+    "url": "https://www.bbc.co.uk/sport/formula1/articles/c98rrx4e42j3o"
+   }
+  ],
+  "espana": [
+   {
+    "id": "433e35cbdba9",
+    "tema": "Personalidades",
+    "titular": "Muere el actor y cómico español Raúl Cimas a los 50 años",
+    "resumen": "El actor y guionista español Raúl Cimas ha fallecido este sábado a los 50 años en su casa de Albalate de Zorita (Guadalajara). El Ayuntamiento de la localidad ha confirmado a la Agencia EFE la muerte ...",
+    "medio": "Cadena SER",
+    "fecha": "2027-01-02T03:15:00.000Z",
+    "url": "https://cadenaser.com/nacional/2027/01/02/muere-el-actor-y-comico-espanol-raul-cimas-a-los-50-anos-cadena-ser/"
+   },
+   {
+    "id": "87720388d84a",
+    "tema": "Deporte",
+    "titular": "Alcaraz vuelve a los entrenamientos con el estabilizador rotuliano",
+    "resumen": "Alcaraz se ha dejado ver por las pistas duras al aire libre de la Real Sociedad Club de Campo Murcia en El Palmar con el estabilizador rotuliano en la rodilla derecha que ya le acompañó en las ATP ...",
+    "medio": "Marca",
+    "fecha": "2027-01-02T02:55:00.000Z",
+    "url": "https://www.marca.com/tenis/2027/01/02/alcaraz-regresa-entrenamientos-estabilizador-rotuliano.html"
+   },
+   {
+    "id": "c0ba4485936b",
+    "tema": "Deporte",
+    "titular": "Canal Sur se cuela en la Navidad de Carlos Alcaraz y su familia",
+    "resumen": "Carlos Alcaraz ha aprovechado las fechas navideñas para disfrutar de tiempo junto a su familia en su Murcia natal. Ya en Nochebuena, el tenista posó junto al árbol de Navidad y aprovechó para ...",
+    "medio": "ABC",
+    "fecha": "2027-01-01T12:28:00.000Z",
+    "url": "https://www.abc.es/espana/andalucia/canal-sur-cuela-navidad-carlos-alcaraz-20270101212720-nts.html"
+   },
+   {
+    "id": "811ff66c89a5",
+    "tema": "Deporte",
+    "titular": "La sorprendente confesión de Stefan Bradl: \"Tenía mucha envidia de Marc Márquez\"",
+    "resumen": "El piloto alemán recuerda cómo vivió la llegada del español al equipo oficial de Honda y explica cómo evolucionó su relación | Cadena SER ...",
+    "medio": "Cadena SER",
+    "fecha": "2027-01-01T08:40:00.000Z",
+    "url": "https://cadenaser.com/nacional/2027/01/01/la-sorprendente-confesion-de-stefan-bradl-tenia-mucha-envidia-de-marc-marquez-cadena-ser/"
+   },
+   {
+    "id": "cb3e7a3b6a40",
+    "tema": "Música",
+    "titular": "La música en 2027: Karol G, Scorpions, U2 y el concierto 'Acojonante' de Hombres G",
+    "resumen": "El 2027 nos trae citas de grandes artistas en España, conciertos que reunirán a miles de fans de todas las edades. El 3 de julio, Hombres G convoca a su público para ...",
+    "medio": "Mundo Deportivo",
+    "fecha": "2026-12-31T22:00:00.000Z",
+    "url": "https://www.mundodeportivo.com/ocio/20270101/1004268395/musica-2027-karol-g-scorpions-u2-concierto-acojonante-hombres-g.html"
+   },
+   {
+    "id": "1e765d2c4e12",
+    "tema": "Cine y series",
+    "titular": "'Harry Potter': ¿cuándo se estrena el episodio 1x03 de la serie de HBO Max en España?",
+    "resumen": "Tras el estreno de los dos primeros episodios el pasado día de Navidad, la serie del joven mago continuará con una nueva entrega cuyo lanzamiento tendrá lugar en una fecha distinta.",
+    "medio": "20minutos",
+    "fecha": "2026-12-31T20:00:00.000Z",
+    "url": "https://www.20minutos.es/cinemania/series/harry-potter-cuando-se-estrena-episodio-1x03-serie-hbo-max-espana_7078701_0.html"
+   },
+   {
+    "id": "a3b7b472192c",
+    "tema": "Música",
+    "titular": "'Rosalía, universo creador', anatomía de la artista más grande de la historia de España",
+    "resumen": "Hasta hace nada se podía decir de forma subjetiva que Rosalía es la artista más importante de la historia de la música popular española. Pero ya hay datos concretos que permiten objetivar la ...",
+    "medio": "ABC",
+    "fecha": "2026-12-31T16:00:00.000Z",
+    "url": "https://www.abc.es/cultura/musica/rosalia-universo-creador-anatomia-artista-grande-historia-20261120004715-nt.html"
+   },
+   {
+    "id": "2d36226c0af8",
+    "tema": "Cine y series",
+    "titular": "2026, un año de récords para la cultura española: del cine español conquistando las salas a los grandes éxitos culturales",
+    "resumen": "El cine español registra su mejor dato desde el 2014 en un año en que la cultura y la reivindicación sacan pecho con el éxito de dar voz a las minorías | Cadena SER ...",
+    "medio": "Cadena SER",
+    "fecha": "2026-12-31T08:25:00.000Z",
+    "url": "https://cadenaser.com/nacional/2026/12/31/2026-un-ano-de-records-para-la-cultura-espanola-del-cine-espanol-conquistando-las-salas-a-los-grandes-exitos-culturales-cadena-ser/"
+   }
+  ],
+  "belgica": [
+   {
+    "id": "a57e7b63e8d4",
+    "tema": "Deporte",
+    "titular": "Comme d'habitude, les dirigeants saint-gillois ne devraient pas connaître un mercato trop mouvementé cet hiver.",
+    "resumen": "Comme d'habitude, les dirigeants saint-gillois ne devraient pas connaître un mercato trop mouvementé cet hiver.",
+    "medio": "DH",
+    "fecha": "2027-01-02T02:30:00.000Z",
+    "url": "https://www.dhnet.be/sports/football/division-1a/union-saint-gilloise/2027/01/02/le-mercato-de-lunion-une-solution-a-trouver-pour-ait-el-hadj-et-de-possibles-pepites-a-preparer-pour-le-futur-RWSDOIUOONC53C54EAMXNAAWQU/"
+   },
+   {
+    "id": "14a2aa0b51e3",
+    "tema": "Cine y series",
+    "titular": "Le roi Philippe et la reine Mathilde vont faire leur apparition dans une série belge (vidéo)",
+    "resumen": "Le roi Philippe (66 ans) et la reine Mathilde (53 ans) feront bientôt une apparition en tant qu’acteurs invités dans le feuilleton de VTM « Familie ». Il s’agit d’une première dans l’histoire de la fi ...",
+    "medio": "Le Soir",
+    "fecha": "2027-01-02T01:32:00.000Z",
+    "url": "https://soirmag.lesoir.be/791299/article/2027-01-02/le-roi-philippe-et-la-reine-mathilde-vont-faire-leur-apparition-dans-une-serie"
+   },
+   {
+    "id": "2f3af4cdc994",
+    "tema": "Deporte",
+    "titular": "Envies d’ailleurs, nouveau défi ou manque de temps de jeu : ces Diables qui pourraient changer d’air",
+    "resumen": "Depuis la Coupe du monde, Nathan Ngoy ne cesse d’impressionner et de progresser. Devenu l’un des patrons de la défense belge, le Lillois attise les convoitises de plusieurs cadors européens, mais ...",
+    "medio": "RTBF",
+    "fecha": "2027-01-01T16:00:00.000Z",
+    "url": "https://www.rtbf.be/article/envies-d-ailleurs-nouveau-defi-ou-manque-de-temps-de-jeu-ces-diables-qui-pourraient-changer-d-air-11836174"
+   },
+   {
+    "id": "4114e53d5b6f",
+    "tema": "País",
+    "titular": "Saudi executions fall by 30%, but drug offences still dominate",
+    "resumen": "At least 248 people were executed in 2026, with nearly six in 10 put to death for drug trafficking despite a sharp annual drop.",
+    "medio": "The Brussels Times",
+    "fecha": "2026-12-31T16:00:00.000Z",
+    "url": "https://www.brusselstimes.com/belgium/2469648/saudi-executions-fall-by-30-but-drug-offences-still-dominate"
+   },
+   {
+    "id": "944b9b887c38",
+    "tema": "Deporte",
+    "titular": "Diables Rouges - L'URBSFA met en garde contre un faux site de vente de tickets pour Belgique-Allemagne",
+    "resumen": "L'Union belge de football (URBSFA) a mis ses supporters en garde contre l'existence d'un site frauduleux qui vend des tickets pour les deux matches ...",
+    "medio": "DH",
+    "fecha": "2026-12-31T09:45:00.000Z",
+    "url": "https://www.dhnet.be/dernieres-depeches/2026/12/31/diables-rouges-lurbsfa-met-en-garde-contre-un-faux-site-de-vente-de-tickets-pour-belgique-allemagne-6FFJD3G3L5E65CISMMGHWECSCU/"
+   }
+  ],
+  "marcas": [
+   {
+    "id": "16aff09e8f4e",
+    "tema": "Marcas globales",
+    "titular": "Three Important Dates For Samsung’s Galaxy S27 Ultra",
+    "resumen": "Samsung’s next flagship faces a squeeze from a late launch date, competition at MWC and Apple’s strong spring lineup, leaving far less room for a quiet run at the top of the market.",
+    "medio": "Forbes",
+    "fecha": "2027-01-02T03:30:00.000Z",
+    "url": "https://www.forbes.com/sites/ewanspence/2027/01/01/samsung-galaxy-s27-ultra-release-date-apple-iphone-18-mwc/"
+   },
+   {
+    "id": "d233818343e3",
+    "tema": "Marcas en España",
+    "titular": "El sueldo que cobrarán los trabajadores de Mercadona en 2027",
+    "resumen": "La cadena de supermercados invertirá 1.300 millones de euros en mejorar las nóminas de su plantilla en España y Portugal.",
+    "medio": "AS",
+    "fecha": "2027-01-01T11:39:00.000Z",
+    "url": "https://as.com/actualidad/sociedad/el-sueldo-que-cobraran-los-trabajadores-de-mercadona-en-2027-f202701-n/"
+   },
+   {
+    "id": "8f6f98e7e5d0",
+    "tema": "Marcas globales",
+    "titular": "Everything Coming To Netflix In January 2027 — All The New Movies, TV Shows And More",
+    "resumen": "From ‘3 Body Problem’ Season 2 to ‘Blue Eye Samurai’ and a new Denzel Washington thriller, here's everything coming to Netflix in January 2027.",
+    "medio": "Forbes",
+    "fecha": "2027-01-01T11:35:00.000Z",
+    "url": "https://www.forbes.com/sites/erikkain/2027/01/01/everything-coming-to-netflix-january-2027/"
+   },
+   {
+    "id": "0513b7ebd156",
+    "tema": "Marcas en España",
+    "titular": "La surrealista cuenta de un bar de Galicia tras la visita de un grupo de amigos: más de 270 cañas en una mañana",
+    "resumen": "El grupo, formado por una veintena de personas y conocido como 'Las Viejas Glorias', consumió una media de alrededor de 13 cañas por cabeza. La cuenta se abonó poco antes de las 15.30 horas del día de ...",
+    "medio": "El Periódico",
+    "fecha": "2027-01-01T05:15:00.000Z",
+    "url": "https://www.elperiodico.com/es/vida-y-estilo/20270101/la-cerveceria-de-estrella-galicia-reto-viral-cervezas-bar-galicia-amigos-dv-137861498"
+   },
+   {
+    "id": "2ee8665e2ee7",
+    "tema": "Marcas en España",
+    "titular": "Iberia celebrará su centenario con red wifi en toda su flota y actos en España y América",
+    "resumen": "Iberia ha dado el pistoletazo de salida a su centenario, que celebrará con un amplio programa de actividades en España y América Latina.",
+    "medio": "EFE",
+    "fecha": "2026-12-31T23:06:00.000Z",
+    "url": "https://efe.com/economia/2027-01-01/iberia-celebrara-centenarion-red-wifi/"
+   }
+  ],
+  "comunicacion": [
+   {
+    "id": "64e441a25788",
+    "tema": "Empresa",
+    "titular": "What Leaders Get Wrong About Building Brand Communities",
+    "resumen": "Conventional wisdom holds that companies should create communities around their brands. But that gets the relationship between the two backward. Customers already inhabit “worlds”—self-organizing ...",
+    "medio": "Harvard Business Review",
+    "fecha": "2026-12-31T21:00:00.000Z",
+    "url": "https://hbr.org/2027/01/what-leaders-get-wrong-about-building-brand-communities"
+   },
+   {
+    "id": "a4fa51cd2123",
+    "tema": "Empresa",
+    "titular": "A Year of “Life’s Work” Interviews",
+    "resumen": "Every magazine issue, HBR interviews a successful person about their life’s work. In 2026, HBR executive editor Alison Beard interviewed Gayle King, Jimmy Wales, Jet Li, José Andrés, Dionne Warwick, ...",
+    "medio": "Harvard Business Review",
+    "fecha": "2026-12-30T05:05:00.000Z",
+    "url": "https://hbr.org/2026/12/a-year-of-lifes-work-interviews"
+   },
+   {
+    "id": "7ae9df8972a1",
+    "tema": "Empresa",
+    "titular": "HBR Subscribers’ Top Articles of 2026",
+    "resumen": "What captured HBR subscribers’ attention in 2026? This year-end countdown reveals the 10 articles they read most, covering topics from building high-performing teams and navigating organizational ...",
+    "medio": "Harvard Business Review",
+    "fecha": "2026-12-29T05:15:00.000Z",
+    "url": "https://hbr.org/2026/12/hbr-subscribers-top-articles-of-2026"
+   },
+   {
+    "id": "6e2e71bf2be0",
+    "tema": "Comunicación",
+    "titular": "De la nota de prensa a la IA: 20 años de comunicación en el sector moto",
+    "resumen": "30 DE DICIEMBRE DE 2026 Medis Grupo repasa dos décadas de transformación de la comunicación especializada y comparte las conclusiones de su estudio sobre marcas, medios y creadores, realizado entre 178 profesionales del sector. En 2006, el lanzamiento de una…",
+    "medio": "Top Comunicación",
+    "fecha": "2026-12-30T14:28:04.000Z",
+    "url": "https://www.topcomunicacion.com/20-anos-comunicacion-sector-moto/"
+   }
+  ]
+ }
+}
